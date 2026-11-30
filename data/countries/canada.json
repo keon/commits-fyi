@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Canada",
   "slug": "canada",
-  "generated_at": "2026-11-29T14:25:28.275Z",
+  "generated_at": "2026-11-30T16:59:33.459Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 409390,
-    "org_followers": 71765,
+    "org_followers": 71767,
     "user_stars": 1063756,
-    "org_stars": 1110433
+    "org_stars": 1110435
   },
   "queries": [
     {
@@ -2471,20 +2471,6 @@
       "total_stars": 51097
     },
     {
-      "login": "McGill-NLP",
-      "name": "McGill NLP",
-      "avatar_url": "https://avatars.githubusercontent.com/u/73149310?s=88&v=4",
-      "html_url": "https://github.com/McGill-NLP",
-      "followers": 333,
-      "following": 0,
-      "public_repos": 76,
-      "location": "Canada",
-      "bio": "Research group within McGill University and Mila focusing on various topics in natural language processing. ",
-      "company": null,
-      "created_at": "2020-10-20T02:01:21Z",
-      "total_stars": 5828
-    },
-    {
       "login": "clio",
       "name": "Clio",
       "avatar_url": "https://avatars.githubusercontent.com/u/30769?s=88&v=4",
@@ -2497,6 +2483,20 @@
       "company": null,
       "created_at": "2008-10-24T04:38:47Z",
       "total_stars": 508
+    },
+    {
+      "login": "McGill-NLP",
+      "name": "McGill NLP",
+      "avatar_url": "https://avatars.githubusercontent.com/u/73149310?s=88&v=4",
+      "html_url": "https://github.com/McGill-NLP",
+      "followers": 333,
+      "following": 0,
+      "public_repos": 76,
+      "location": "Canada",
+      "bio": "Research group within McGill University and Mila focusing on various topics in natural language processing. ",
+      "company": null,
+      "created_at": "2020-10-20T02:01:21Z",
+      "total_stars": 5828
     },
     {
       "login": "Sonarr",
@@ -2517,14 +2517,14 @@
       "name": "turbopuffer",
       "avatar_url": "https://avatars.githubusercontent.com/u/150932053?s=88&v=4",
       "html_url": "https://github.com/turbopuffer",
-      "followers": 327,
+      "followers": 329,
       "following": 0,
       "public_repos": 16,
       "location": "Canada",
       "bio": "search every byte",
       "company": null,
       "created_at": "2023-11-15T14:26:51Z",
-      "total_stars": 630
+      "total_stars": 632
     },
     {
       "login": "Data-Learn",
