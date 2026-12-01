@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Brazil",
   "slug": "brazil",
-  "generated_at": "2026-11-30T16:59:31.733Z",
+  "generated_at": "2026-12-01T23:56:43.471Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 729146,
-    "org_followers": 90329,
+    "org_followers": 90926,
     "user_stars": 751809,
-    "org_stars": 282596
+    "org_stars": 294978
   },
   "queries": [
     {
@@ -1743,6 +1743,20 @@
       "total_stars": 1519
     },
     {
+      "login": "Heroic-Games-Launcher",
+      "name": "Heroic Games Launcher",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77549103?s=88&v=4",
+      "html_url": "https://github.com/Heroic-Games-Launcher",
+      "followers": 927,
+      "following": 0,
+      "public_repos": 12,
+      "location": "Brazil",
+      "bio": "An alternative GOG and  Epic Games Launcher for Linux, Windows and macOS",
+      "company": null,
+      "created_at": "2021-01-16T18:45:10Z",
+      "total_stars": 13062
+    },
+    {
       "login": "Kenzie-Academy-Brasil-Developers",
       "name": "Kenzie Academy Brasil - Developers",
       "avatar_url": "https://avatars.githubusercontent.com/u/85579377?s=88&v=4",
@@ -2539,20 +2553,6 @@
       "company": null,
       "created_at": "2022-03-03T20:07:59Z",
       "total_stars": 0
-    },
-    {
-      "login": "androiddevbr",
-      "name": "Android Dev BR",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13825651?s=88&v=4",
-      "html_url": "https://github.com/androiddevbr",
-      "followers": 330,
-      "following": 0,
-      "public_repos": 11,
-      "location": "Brasil",
-      "bio": "Comunidade de desenvolvedores Android brasileiros. Junte-se a nós! :)",
-      "company": null,
-      "created_at": "2015-08-17T02:07:31Z",
-      "total_stars": 680
     }
   ],
   "repos": [
@@ -2889,6 +2889,25 @@
       ],
       "owner_login": "wix",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/686511?s=88&v=4",
+      "owner_type": "Organization",
+      "fork": false
+    },
+    {
+      "full_name": "Heroic-Games-Launcher/HeroicGamesLauncher",
+      "html_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
+      "description": "A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS.",
+      "stargazers_count": 12765,
+      "forks_count": 727,
+      "language": "TypeScript",
+      "topics": [
+        "play-games",
+        "linux",
+        "proton",
+        "heroic-games-launcher",
+        "epic-store"
+      ],
+      "owner_login": "Heroic-Games-Launcher",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/77549103?s=88&v=4",
       "owner_type": "Organization",
       "fork": false
     },
@@ -3434,25 +3453,6 @@
       ],
       "owner_login": "JoasASantos",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/34966120?s=88&u=04e7f5ad1944b8b42fe2037be089253b89822be0&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "daltonmenezes/aura-theme",
-      "html_url": "https://github.com/daltonmenezes/aura-theme",
-      "description": "✨ A beautiful dark theme for your favorite apps.",
-      "stargazers_count": 3834,
-      "forks_count": 183,
-      "language": "TypeScript",
-      "topics": [
-        "vscode",
-        "theme",
-        "dark",
-        "visual-studio-code",
-        "themes"
-      ],
-      "owner_login": "daltonmenezes",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/1149845?s=88&u=a3baa2808d3a9898d95521b8df086ed745098107&v=4",
       "owner_type": "User",
       "fork": false
     }
