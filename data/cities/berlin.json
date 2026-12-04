@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Berlin",
   "slug": "berlin",
-  "generated_at": "2026-12-03T05:07:22.509Z",
+  "generated_at": "2026-12-04T05:58:40.684Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 273451,
-    "org_followers": 33639,
+    "org_followers": 33640,
     "user_stars": 960800,
-    "org_stars": 748317
+    "org_stars": 748726
   },
   "queries": [
     {
@@ -1981,20 +1981,6 @@
       "total_stars": 1271
     },
     {
-      "login": "rotki",
-      "name": "Rotki",
-      "avatar_url": "https://avatars.githubusercontent.com/u/37070630?s=88&v=4",
-      "html_url": "https://github.com/rotki",
-      "followers": 196,
-      "following": 0,
-      "public_repos": 31,
-      "location": "Berlin, Germany",
-      "bio": "An opensource asset management, tracking and analytics application",
-      "company": null,
-      "created_at": "2018-03-05T11:24:49Z",
-      "total_stars": 4200
-    },
-    {
       "login": "desec-io",
       "name": "deSEC",
       "avatar_url": "https://avatars.githubusercontent.com/u/22482887?s=88&v=4",
@@ -2007,6 +1993,20 @@
       "company": null,
       "created_at": "2016-09-27T20:08:55Z",
       "total_stars": 873
+    },
+    {
+      "login": "rotki",
+      "name": "Rotki",
+      "avatar_url": "https://avatars.githubusercontent.com/u/37070630?s=88&v=4",
+      "html_url": "https://github.com/rotki",
+      "followers": 196,
+      "following": 0,
+      "public_repos": 31,
+      "location": "Berlin, Germany",
+      "bio": "An opensource asset management, tracking and analytics application",
+      "company": null,
+      "created_at": "2018-03-05T11:24:49Z",
+      "total_stars": 4200
     },
     {
       "login": "DLR-SC",
@@ -2485,6 +2485,20 @@
       "total_stars": 25
     },
     {
+      "login": "openlegaldata",
+      "name": "Open Legal Data",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38217808?s=88&v=4",
+      "html_url": "https://github.com/openlegaldata",
+      "followers": 95,
+      "following": 0,
+      "public_repos": 18,
+      "location": "Berlin, Germany",
+      "bio": "Make the law transparent again.",
+      "company": null,
+      "created_at": "2018-04-09T14:02:53Z",
+      "total_stars": 669
+    },
+    {
       "login": "liqd",
       "name": "Liquid Democracy",
       "avatar_url": "https://avatars.githubusercontent.com/u/2312088?s=88&v=4",
@@ -2513,20 +2527,6 @@
       "total_stars": 499
     },
     {
-      "login": "openlegaldata",
-      "name": "Open Legal Data",
-      "avatar_url": "https://avatars.githubusercontent.com/u/38217808?s=88&v=4",
-      "html_url": "https://github.com/openlegaldata",
-      "followers": 94,
-      "following": 0,
-      "public_repos": 18,
-      "location": "Berlin, Germany",
-      "bio": "Make the law transparent again.",
-      "company": null,
-      "created_at": "2018-04-09T14:02:53Z",
-      "total_stars": 669
-    },
-    {
       "login": "codeuniversity",
       "name": "CODE",
       "avatar_url": "https://avatars.githubusercontent.com/u/29784497?s=88&v=4",
@@ -2541,18 +2541,18 @@
       "total_stars": 105
     },
     {
-      "login": "goerli",
-      "name": "Görli Testnet",
-      "avatar_url": "https://avatars.githubusercontent.com/u/43071041?s=88&v=4",
-      "html_url": "https://github.com/goerli",
+      "login": "xemantic",
+      "name": "xemantic",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6357606?s=88&v=4",
+      "html_url": "https://github.com/xemantic",
       "followers": 91,
       "following": 0,
-      "public_repos": 15,
+      "public_repos": 82,
       "location": "Berlin",
-      "bio": "An Ethereum Testnet community.",
+      "bio": "a collective of applied philosophy, writing humanistic code, while researching the symbiosis of humans and our digital machines",
       "company": null,
-      "created_at": "2018-09-07T14:44:01Z",
-      "total_stars": 481
+      "created_at": "2014-01-09T08:52:30Z",
+      "total_stars": 890
     }
   ],
   "repos": [

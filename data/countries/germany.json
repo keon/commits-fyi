@@ -2,17 +2,17 @@
   "kind": "country",
   "name": "Germany",
   "slug": "germany",
-  "generated_at": "2026-12-03T05:11:25.774Z",
+  "generated_at": "2026-12-04T06:00:23.554Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 444856,
+    "user_followers": 444848,
     "org_followers": 123285,
-    "user_stars": 1652005,
-    "org_stars": 1819762
+    "user_stars": 1652008,
+    "org_stars": 1819765
   },
   "queries": [
     {
@@ -65,14 +65,14 @@
       "name": "Daniel Cela",
       "avatar_url": "https://avatars.githubusercontent.com/u/13622306?s=88&u=e4f2ba4622e39e1e6d6c0ccd526b364aad7b4f61&v=4",
       "html_url": "https://github.com/CelaDaniel",
-      "followers": 12858,
-      "following": 9710,
+      "followers": 12850,
+      "following": 9704,
       "public_repos": 10,
       "location": "Hamburg, Germany 🇩🇪",
       "bio": "Senior Software & AI Engineer (Full Stack) | NestJS, React, Next.js, TypeScript | Specialist in Agentic Workflows & RAG | Scaling AWS Cloud Solutions",
       "company": "@deltatre-digital, @deltatre-vxp, @deltatre-innovation-lab",
       "created_at": "2015-08-03T09:44:00Z",
-      "total_stars": 1241
+      "total_stars": 1244
     },
     {
       "login": "ChristianLempa",
@@ -2149,20 +2149,6 @@
       "total_stars": 44401
     },
     {
-      "login": "pyg-team",
-      "name": "PyG",
-      "avatar_url": "https://avatars.githubusercontent.com/u/89995122?s=88&v=4",
-      "html_url": "https://github.com/pyg-team",
-      "followers": 681,
-      "following": 0,
-      "public_repos": 4,
-      "location": "Germany",
-      "bio": "Graph Neural Network Library for PyTorch",
-      "company": null,
-      "created_at": "2021-09-02T16:17:43Z",
-      "total_stars": 25209
-    },
-    {
       "login": "hellofresh",
       "name": "HelloFresh",
       "avatar_url": "https://avatars.githubusercontent.com/u/4430027?s=88&v=4",
@@ -2175,6 +2161,20 @@
       "company": null,
       "created_at": "2013-05-14T17:25:24Z",
       "total_stars": 2030
+    },
+    {
+      "login": "pyg-team",
+      "name": "PyG",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89995122?s=88&v=4",
+      "html_url": "https://github.com/pyg-team",
+      "followers": 681,
+      "following": 0,
+      "public_repos": 4,
+      "location": "Germany",
+      "bio": "Graph Neural Network Library for PyTorch",
+      "company": null,
+      "created_at": "2021-09-02T16:17:43Z",
+      "total_stars": 25209
     },
     {
       "login": "shopware",
@@ -2552,7 +2552,7 @@
       "bio": "SAP Documentation",
       "company": null,
       "created_at": "2020-07-16T15:49:18Z",
-      "total_stars": 613
+      "total_stars": 616
     }
   ],
   "repos": [
