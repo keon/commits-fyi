@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Toronto",
   "slug": "toronto",
-  "generated_at": "2026-12-04T05:58:37.171Z",
+  "generated_at": "2026-12-05T14:23:52.702Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 163916,
     "org_followers": 27679,
     "user_stars": 718089,
-    "org_stars": 206671
+    "org_stars": 206555
   },
   "queries": [
     {
@@ -1125,20 +1125,6 @@
       "total_stars": 1276
     },
     {
-      "login": "ibraheemdev",
-      "name": "Ibraheem Ahmed",
-      "avatar_url": "https://avatars.githubusercontent.com/u/34988408?s=88&u=318ee2128f71719dcbe772f592f5ba33ee21b9c1&v=4",
-      "html_url": "https://github.com/ibraheemdev",
-      "followers": 781,
-      "following": 4,
-      "public_repos": 22,
-      "location": "Toronto, Canada",
-      "bio": "Software developer interested in building fast, concurrent, and robust systems.",
-      "company": "@astral-sh",
-      "created_at": "2017-12-31T18:54:35Z",
-      "total_stars": 35709
-    },
-    {
       "login": "nikolovlazar",
       "name": "Lazar Nikolov",
       "avatar_url": "https://avatars.githubusercontent.com/u/5396211?s=88&u=9c6e7cbb9d312d13d7877b4086a9ab3c1a81ac6e&v=4",
@@ -1151,6 +1137,20 @@
       "company": "@getsentry",
       "created_at": "2013-09-06T02:07:23Z",
       "total_stars": 1966
+    },
+    {
+      "login": "ibraheemdev",
+      "name": "Ibraheem Ahmed",
+      "avatar_url": "https://avatars.githubusercontent.com/u/34988408?s=88&u=318ee2128f71719dcbe772f592f5ba33ee21b9c1&v=4",
+      "html_url": "https://github.com/ibraheemdev",
+      "followers": 781,
+      "following": 4,
+      "public_repos": 22,
+      "location": "Toronto, Canada",
+      "bio": "Software developer interested in building fast, concurrent, and robust systems.",
+      "company": "@astral-sh",
+      "created_at": "2017-12-31T18:54:35Z",
+      "total_stars": 35709
     },
     {
       "login": "OlivierLaflamme",
@@ -1195,20 +1195,6 @@
       "total_stars": 10600
     },
     {
-      "login": "iH8sn0w",
-      "name": "iH8sn0w",
-      "avatar_url": "https://avatars.githubusercontent.com/u/202859?s=88&u=9d186b8fbed49b30aa737ac73139a1aabf4375f3&v=4",
-      "html_url": "https://github.com/iH8sn0w",
-      "followers": 726,
-      "following": 8,
-      "public_repos": 19,
-      "location": "Toronto, Canada",
-      "bio": null,
-      "company": null,
-      "created_at": "2010-02-13T03:17:35Z",
-      "total_stars": 499
-    },
-    {
       "login": "ahmadnassri",
       "name": "Ahmad Nassri",
       "avatar_url": "https://avatars.githubusercontent.com/u/183195?s=88&u=f24a75e291ecdb952e2e7a0835f207c9cdda8a81&v=4",
@@ -1221,6 +1207,20 @@
       "company": null,
       "created_at": "2010-01-15T20:11:19Z",
       "total_stars": 1864
+    },
+    {
+      "login": "iH8sn0w",
+      "name": "iH8sn0w",
+      "avatar_url": "https://avatars.githubusercontent.com/u/202859?s=88&u=9d186b8fbed49b30aa737ac73139a1aabf4375f3&v=4",
+      "html_url": "https://github.com/iH8sn0w",
+      "followers": 726,
+      "following": 8,
+      "public_repos": 19,
+      "location": "Toronto, Canada",
+      "bio": null,
+      "company": null,
+      "created_at": "2010-02-13T03:17:35Z",
+      "total_stars": 499
     },
     {
       "login": "kulkarniankita",
@@ -1279,20 +1279,6 @@
       "total_stars": 399
     },
     {
-      "login": "Alex-Unnippillil",
-      "name": "Alex Unnippillil",
-      "avatar_url": "https://avatars.githubusercontent.com/u/24538548?s=88&v=4",
-      "html_url": "https://github.com/Alex-Unnippillil",
-      "followers": 685,
-      "following": 718,
-      "public_repos": 82,
-      "location": "Toronto, Canada",
-      "bio": null,
-      "company": null,
-      "created_at": "2016-12-13T05:32:55Z",
-      "total_stars": 41
-    },
-    {
       "login": "jaysoo",
       "name": "Jack Hsu",
       "avatar_url": "https://avatars.githubusercontent.com/u/53559?s=88&v=4",
@@ -1305,6 +1291,20 @@
       "company": "Nx",
       "created_at": "2009-02-11T04:30:25Z",
       "total_stars": 1743
+    },
+    {
+      "login": "Alex-Unnippillil",
+      "name": "Alex Unnippillil",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24538548?s=88&v=4",
+      "html_url": "https://github.com/Alex-Unnippillil",
+      "followers": 685,
+      "following": 718,
+      "public_repos": 82,
+      "location": "Toronto, Canada",
+      "bio": null,
+      "company": null,
+      "created_at": "2016-12-13T05:32:55Z",
+      "total_stars": 41
     },
     {
       "login": "vito",
@@ -2541,18 +2541,18 @@
       "total_stars": 4449
     },
     {
-      "login": "Roestlab",
-      "name": "Röst Lab",
-      "avatar_url": "https://avatars.githubusercontent.com/u/33079190?s=88&v=4",
-      "html_url": "https://github.com/Roestlab",
+      "login": "becloudready",
+      "name": "BeCloudReady",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20618198?s=88&v=4",
+      "html_url": "https://github.com/becloudready",
       "followers": 40,
       "following": 0,
-      "public_repos": 11,
-      "location": "University of Toronto",
-      "bio": "Röst lab at U of T -- join us at https://gitter.im/Roestlab/Lobby",
+      "public_repos": 37,
+      "location": "Toronto, Canada",
+      "bio": "Hands-on technical workshops for enterprise engineering and analytics teams. Databricks Registered Partner. Databricks, AWS, data engineering, LLMOps.",
       "company": null,
-      "created_at": "2017-10-25T03:30:16Z",
-      "total_stars": 225
+      "created_at": "2016-07-23T22:47:02Z",
+      "total_stars": 109
     }
   ],
   "repos": [
