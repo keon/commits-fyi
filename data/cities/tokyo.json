@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Tokyo",
   "slug": "tokyo",
-  "generated_at": "2026-12-06T14:31:31.370Z",
+  "generated_at": "2026-12-07T17:03:41.986Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,7 +10,7 @@
   },
   "totals": {
     "user_followers": 221863,
-    "org_followers": 23746,
+    "org_followers": 23745,
     "user_stars": 982501,
     "org_stars": 325166
   },
@@ -2513,20 +2513,6 @@
       "total_stars": 554
     },
     {
-      "login": "Hitachi",
-      "name": "Hitachi, Ltd.                                   ",
-      "avatar_url": "https://avatars.githubusercontent.com/u/9561292?s=88&v=4",
-      "html_url": "https://github.com/Hitachi",
-      "followers": 48,
-      "following": 0,
-      "public_repos": 18,
-      "location": "Tokyo, Japan",
-      "bio": null,
-      "company": null,
-      "created_at": "2014-11-04T23:42:02Z",
-      "total_stars": 100
-    },
-    {
       "login": "connpass",
       "name": "Connpass",
       "avatar_url": "https://avatars.githubusercontent.com/u/4558352?s=88&v=4",
@@ -2553,6 +2539,20 @@
       "company": null,
       "created_at": "2018-10-01T09:01:54Z",
       "total_stars": 0
+    },
+    {
+      "login": "Hitachi",
+      "name": "Hitachi, Ltd.                                   ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9561292?s=88&v=4",
+      "html_url": "https://github.com/Hitachi",
+      "followers": 47,
+      "following": 0,
+      "public_repos": 18,
+      "location": "Tokyo, Japan",
+      "bio": null,
+      "company": null,
+      "created_at": "2014-11-04T23:42:02Z",
+      "total_stars": 100
     }
   ],
   "repos": [

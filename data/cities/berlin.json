@@ -2,17 +2,17 @@
   "kind": "city",
   "name": "Berlin",
   "slug": "berlin",
-  "generated_at": "2026-12-06T14:29:57.195Z",
+  "generated_at": "2026-12-07T17:02:57.572Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 273639,
+    "user_followers": 273640,
     "org_followers": 33674,
     "user_stars": 961419,
-    "org_stars": 749157
+    "org_stars": 749158
   },
   "queries": [
     {
@@ -835,7 +835,7 @@
       "name": "Elbay Malik",
       "avatar_url": "https://avatars.githubusercontent.com/u/27622683?s=88&u=711ac61bc527f28510668fce68deb2889e46a9dc&v=4",
       "html_url": "https://github.com/elbay-malik",
-      "followers": 1752,
+      "followers": 1753,
       "following": 73,
       "public_repos": 6,
       "location": "Berlin",
@@ -2121,20 +2121,6 @@
       "total_stars": 326
     },
     {
-      "login": "ScaCap",
-      "name": "Scalable Capital",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6443795?s=88&v=4",
-      "html_url": "https://github.com/ScaCap",
-      "followers": 168,
-      "following": 0,
-      "public_repos": 7,
-      "location": "London | Munich | Berlin",
-      "bio": "New public repositories are on @ScalableCapital ",
-      "company": null,
-      "created_at": "2014-01-19T15:42:33Z",
-      "total_stars": 550
-    },
-    {
       "login": "theatre-js",
       "name": "Theatre.js",
       "avatar_url": "https://avatars.githubusercontent.com/u/43993577?s=88&v=4",
@@ -2147,6 +2133,20 @@
       "company": null,
       "created_at": "2018-10-09T12:53:04Z",
       "total_stars": 13276
+    },
+    {
+      "login": "ScaCap",
+      "name": "Scalable Capital",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6443795?s=88&v=4",
+      "html_url": "https://github.com/ScaCap",
+      "followers": 168,
+      "following": 0,
+      "public_repos": 7,
+      "location": "London | Munich | Berlin",
+      "bio": "New public repositories are on @ScalableCapital ",
+      "company": null,
+      "created_at": "2014-01-19T15:42:33Z",
+      "total_stars": 550
     },
     {
       "login": "bundestag",
@@ -2496,7 +2496,7 @@
       "bio": "Make the law transparent again.",
       "company": null,
       "created_at": "2018-04-09T14:02:53Z",
-      "total_stars": 669
+      "total_stars": 670
     },
     {
       "login": "liqd",

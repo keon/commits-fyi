@@ -2,17 +2,17 @@
   "kind": "city",
   "name": "Austin",
   "slug": "austin",
-  "generated_at": "2026-12-06T14:28:44.640Z",
+  "generated_at": "2026-12-07T17:02:51.187Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 169010,
-    "org_followers": 42120,
-    "user_stars": 513861,
-    "org_stars": 498652
+    "user_followers": 169014,
+    "org_followers": 42121,
+    "user_stars": 513862,
+    "org_stars": 498654
   },
   "queries": [
     {
@@ -201,20 +201,6 @@
       "total_stars": 5159
     },
     {
-      "login": "mikermcneil",
-      "name": "Mike McNeil",
-      "avatar_url": "https://avatars.githubusercontent.com/u/618009?s=88&u=23da0bbf25acd2a69059b93da75575a369e794c9&v=4",
-      "html_url": "https://github.com/mikermcneil",
-      "followers": 2366,
-      "following": 283,
-      "public_repos": 110,
-      "location": "Austin, Texas",
-      "bio": "CEO, Fleet.  Creator & BDFL, sails.js",
-      "company": "Fleet (@fleetdm)",
-      "created_at": "2011-02-14T20:51:12Z",
-      "total_stars": 841
-    },
-    {
       "login": "SlexAxton",
       "name": "Alex Sexton",
       "avatar_url": "https://avatars.githubusercontent.com/u/96554?s=88&u=b0cfe2a3ee6c5521b5d84a7024a77f504d96f649&v=4",
@@ -227,6 +213,20 @@
       "company": "Stripe",
       "created_at": "2009-06-18T05:23:06Z",
       "total_stars": 5969
+    },
+    {
+      "login": "mikermcneil",
+      "name": "Mike McNeil",
+      "avatar_url": "https://avatars.githubusercontent.com/u/618009?s=88&u=23da0bbf25acd2a69059b93da75575a369e794c9&v=4",
+      "html_url": "https://github.com/mikermcneil",
+      "followers": 2366,
+      "following": 283,
+      "public_repos": 110,
+      "location": "Austin, Texas",
+      "bio": "CEO, Fleet.  Creator & BDFL, sails.js",
+      "company": "Fleet (@fleetdm)",
+      "created_at": "2011-02-14T20:51:12Z",
+      "total_stars": 841
     },
     {
       "login": "Jeesson",
@@ -327,20 +327,6 @@
       "total_stars": 37
     },
     {
-      "login": "codinghemp",
-      "name": "William Smith",
-      "avatar_url": "https://avatars.githubusercontent.com/u/114475644?s=88&u=00f57b5d4923adac9cfa2a8a3a54daa38975ae6b&v=4",
-      "html_url": "https://github.com/codinghemp",
-      "followers": 1555,
-      "following": 5703,
-      "public_repos": 2,
-      "location": "America/Austin",
-      "bio": "I am a hacker and not a criminal or unethical techie; I see the world differently and I  want to learn how technology works and use it for positive purposes.",
-      "company": null,
-      "created_at": "2022-09-27T08:28:27Z",
-      "total_stars": 20
-    },
-    {
       "login": "srowen",
       "name": "Sean Owen",
       "avatar_url": "https://avatars.githubusercontent.com/u/822522?s=88&u=ef57526cbc6c158ba71394a31ef565b037f466a1&v=4",
@@ -353,6 +339,20 @@
       "company": "@databricks ",
       "created_at": "2011-06-01T08:17:49Z",
       "total_stars": 26
+    },
+    {
+      "login": "codinghemp",
+      "name": "William Smith",
+      "avatar_url": "https://avatars.githubusercontent.com/u/114475644?s=88&u=00f57b5d4923adac9cfa2a8a3a54daa38975ae6b&v=4",
+      "html_url": "https://github.com/codinghemp",
+      "followers": 1555,
+      "following": 5703,
+      "public_repos": 2,
+      "location": "America/Austin",
+      "bio": "I am a hacker and not a criminal or unethical techie; I see the world differently and I  want to learn how technology works and use it for positive purposes.",
+      "company": null,
+      "created_at": "2022-09-27T08:28:27Z",
+      "total_stars": 20
     },
     {
       "login": "ruotianluo",
@@ -639,14 +639,14 @@
       "name": "DC",
       "avatar_url": "https://avatars.githubusercontent.com/u/10319897?s=88&u=68ce1eaf844820a47623870a3ffb493453cc4c2e&v=4",
       "html_url": "https://github.com/dthree",
-      "followers": 985,
+      "followers": 987,
       "following": 43,
       "public_repos": 9,
       "location": "Austin",
       "bio": "Co-founder/CTO MindCloud",
       "company": "MindCloud",
       "created_at": "2014-12-27T01:40:22Z",
-      "total_stars": 17307
+      "total_stars": 17306
     },
     {
       "login": "rekram1-node",
@@ -1031,7 +1031,7 @@
       "name": "Harsh Kapadia",
       "avatar_url": "https://avatars.githubusercontent.com/u/50140864?s=88&u=b5de3e02f63efaa5cbe862bff819b0c12b8b6c72&v=4",
       "html_url": "https://github.com/HarshKapadia2",
-      "followers": 647,
+      "followers": 648,
       "following": 336,
       "public_repos": 80,
       "location": "Austin, TX, USA",
@@ -1229,12 +1229,12 @@
       "html_url": "https://github.com/catid",
       "followers": 552,
       "following": 27,
-      "public_repos": 133,
+      "public_repos": 134,
       "location": "Austin, TX",
       "bio": "Focus on erasure correction coding (ECC/FEC), cryptography, networking libraries, lossless image compression, Azure Kinect, XR, LLMs, Image Processing",
       "company": null,
       "created_at": "2010-04-25T21:44:46Z",
-      "total_stars": 3605
+      "total_stars": 3607
     },
     {
       "login": "thoughtpolice",
@@ -1311,7 +1311,7 @@
       "name": "David Graham",
       "avatar_url": "https://avatars.githubusercontent.com/u/4474660?s=88&u=b5b4c806ac8654ce8c2709e478e038fc003af7e2&v=4",
       "html_url": "https://github.com/prograhammer",
-      "followers": 494,
+      "followers": 495,
       "following": 0,
       "public_repos": 13,
       "location": "Austin, TX",
@@ -2457,6 +2457,20 @@
       "total_stars": 313
     },
     {
+      "login": "cloudflarearchive",
+      "name": "Cloudflare Archive",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25123912?s=88&v=4",
+      "html_url": "https://github.com/cloudflarearchive",
+      "followers": 43,
+      "following": 0,
+      "public_repos": 22,
+      "location": "San Francisco, London, Austin, Singapore",
+      "bio": null,
+      "company": null,
+      "created_at": "2017-01-14T19:42:00Z",
+      "total_stars": 2964
+    },
+    {
       "login": "Yonomi",
       "name": "Yonomi",
       "avatar_url": "https://avatars.githubusercontent.com/u/5626227?s=88&v=4",
@@ -2497,20 +2511,6 @@
       "company": null,
       "created_at": "2020-12-05T00:06:46Z",
       "total_stars": 0
-    },
-    {
-      "login": "cloudflarearchive",
-      "name": "Cloudflare Archive",
-      "avatar_url": "https://avatars.githubusercontent.com/u/25123912?s=88&v=4",
-      "html_url": "https://github.com/cloudflarearchive",
-      "followers": 42,
-      "following": 0,
-      "public_repos": 22,
-      "location": "San Francisco, London, Austin, Singapore",
-      "bio": null,
-      "company": null,
-      "created_at": "2017-01-14T19:42:00Z",
-      "total_stars": 2962
     },
     {
       "login": "FeatureBaseDB",
@@ -3020,7 +3020,7 @@
       "full_name": "dthree/vorpal",
       "html_url": "https://github.com/dthree/vorpal",
       "description": "Node's framework for interactive CLIs",
-      "stargazers_count": 5617,
+      "stargazers_count": 5616,
       "forks_count": 278,
       "language": "JavaScript",
       "topics": [
