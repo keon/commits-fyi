@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Tokyo",
   "slug": "tokyo",
-  "generated_at": "2026-12-07T17:03:41.986Z",
+  "generated_at": "2026-12-08T16:46:33.726Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 221863,
-    "org_followers": 23745,
+    "org_followers": 23712,
     "user_stars": 982501,
-    "org_stars": 325166
+    "org_stars": 325806
   },
   "queries": [
     {
@@ -2219,20 +2219,6 @@
       "total_stars": 194
     },
     {
-      "login": "legalforce",
-      "name": "LegalOn Technologies, Inc.",
-      "avatar_url": "https://avatars.githubusercontent.com/u/32317437?s=88&v=4",
-      "html_url": "https://github.com/legalforce",
-      "followers": 79,
-      "following": 0,
-      "public_repos": 0,
-      "location": "Tokyo / Japan",
-      "bio": null,
-      "company": null,
-      "created_at": "2017-09-27T02:18:24Z",
-      "total_stars": 0
-    },
-    {
       "login": "mixigroup",
       "name": "MIXI GROUP",
       "avatar_url": "https://avatars.githubusercontent.com/u/63703082?s=88&v=4",
@@ -2553,6 +2539,20 @@
       "company": null,
       "created_at": "2014-11-04T23:42:02Z",
       "total_stars": 100
+    },
+    {
+      "login": "pepabo",
+      "name": "GMO Pepabo, Inc.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1708980?s=88&v=4",
+      "html_url": "https://github.com/pepabo",
+      "followers": 46,
+      "following": 0,
+      "public_repos": 124,
+      "location": "Tokyo, Japan",
+      "bio": null,
+      "company": null,
+      "created_at": "2012-05-05T16:51:00Z",
+      "total_stars": 640
     }
   ],
   "repos": [

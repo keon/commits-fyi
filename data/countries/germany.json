@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Germany",
   "slug": "germany",
-  "generated_at": "2026-12-07T17:04:36.615Z",
+  "generated_at": "2026-12-08T16:47:28.475Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -2037,20 +2037,6 @@
       "total_stars": 281
     },
     {
-      "login": "mtdvio",
-      "name": "MTDV",
-      "avatar_url": "https://avatars.githubusercontent.com/u/33053074?s=88&v=4",
-      "html_url": "https://github.com/mtdvio",
-      "followers": 824,
-      "following": 0,
-      "public_repos": 5,
-      "location": "Berlin",
-      "bio": "We help Software Engineers learn and grow!",
-      "company": null,
-      "created_at": "2017-10-24T07:58:34Z",
-      "total_stars": 103554
-    },
-    {
       "login": "wix",
       "name": "Wix.com",
       "avatar_url": "https://avatars.githubusercontent.com/u/686511?s=88&v=4",
@@ -2063,6 +2049,20 @@
       "company": null,
       "created_at": "2011-03-23T16:40:49Z",
       "total_stars": 49527
+    },
+    {
+      "login": "mtdvio",
+      "name": "MTDV",
+      "avatar_url": "https://avatars.githubusercontent.com/u/33053074?s=88&v=4",
+      "html_url": "https://github.com/mtdvio",
+      "followers": 824,
+      "following": 0,
+      "public_repos": 5,
+      "location": "Berlin",
+      "bio": "We help Software Engineers learn and grow!",
+      "company": null,
+      "created_at": "2017-10-24T07:58:34Z",
+      "total_stars": 103554
     },
     {
       "login": "iotaledger",
@@ -2851,6 +2851,25 @@
       "fork": false
     },
     {
+      "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
+      "html_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & M",
+      "stargazers_count": 37216,
+      "forks_count": 4573,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cybersecurity",
+        "incident-response",
+        "mitre-attack"
+      ],
+      "owner_login": "mukul975",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/42860185?s=88&u=b80eec76a4830944af4b0506fe9af429ee9451e3&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
       "full_name": "qdrant/qdrant",
       "html_url": "https://github.com/qdrant/qdrant",
       "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud",
@@ -3441,25 +3460,6 @@
       ],
       "owner_login": "ory",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/25334553?s=88&v=4",
-      "owner_type": "Organization",
-      "fork": false
-    },
-    {
-      "full_name": "mailcow/mailcow-dockerized",
-      "html_url": "https://github.com/mailcow/mailcow-dockerized",
-      "description": "mailcow: dockerized - 🐮 + 🐋 = 💕",
-      "stargazers_count": 13913,
-      "forks_count": 1887,
-      "language": "PHP",
-      "topics": [
-        "mailcow",
-        "mailserver",
-        "groupware",
-        "sogo",
-        "rspamd"
-      ],
-      "owner_login": "mailcow",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/23747925?s=88&v=4",
       "owner_type": "Organization",
       "fork": false
     }

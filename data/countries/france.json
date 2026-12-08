@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "France",
   "slug": "france",
-  "generated_at": "2026-12-07T17:04:39.182Z",
+  "generated_at": "2026-12-08T16:47:31.354Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 334164,
     "org_followers": 134778,
     "user_stars": 1399471,
-    "org_stars": 1503353
+    "org_stars": 1503361
   },
   "queries": [
     {
@@ -1195,20 +1195,6 @@
       "total_stars": 430
     },
     {
-      "login": "mnapoli",
-      "name": "Matthieu Napoli",
-      "avatar_url": "https://avatars.githubusercontent.com/u/720328?s=88&u=dc9333a6798810e941a0240566fe2a38a5f55bd7&v=4",
-      "html_url": "https://github.com/mnapoli",
-      "followers": 1572,
-      "following": 62,
-      "public_repos": 103,
-      "location": "Lyon, France",
-      "bio": "👋 Open-source builder working on @brefphp and @dev-null-sh ",
-      "company": "@brefphp ",
-      "created_at": "2011-04-10T09:15:17Z",
-      "total_stars": 3389
-    },
-    {
       "login": "vstinner",
       "name": "Victor Stinner",
       "avatar_url": "https://avatars.githubusercontent.com/u/194129?s=88&u=cf52678f5f02f96d9c5bc1b5079d4e6c2e441af4&v=4",
@@ -1221,6 +1207,20 @@
       "company": "@RedHatOfficial",
       "created_at": "2010-02-01T21:59:50Z",
       "total_stars": 2030
+    },
+    {
+      "login": "mnapoli",
+      "name": "Matthieu Napoli",
+      "avatar_url": "https://avatars.githubusercontent.com/u/720328?s=88&u=dc9333a6798810e941a0240566fe2a38a5f55bd7&v=4",
+      "html_url": "https://github.com/mnapoli",
+      "followers": 1572,
+      "following": 62,
+      "public_repos": 103,
+      "location": "Lyon, France",
+      "bio": "👋 Open-source builder working on @brefphp and @dev-null-sh ",
+      "company": "@brefphp ",
+      "created_at": "2011-04-10T09:15:17Z",
+      "total_stars": 3389
     },
     {
       "login": "VincentGarreau",
@@ -1995,20 +1995,6 @@
       "total_stars": 11069
     },
     {
-      "login": "PHPMailer",
-      "name": "PHPMailer",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3959702?s=88&v=4",
-      "html_url": "https://github.com/PHPMailer",
-      "followers": 460,
-      "following": 0,
-      "public_repos": 2,
-      "location": "France",
-      "bio": "The classic email sending library for PHP",
-      "company": null,
-      "created_at": "2013-03-25T01:34:52Z",
-      "total_stars": 22362
-    },
-    {
       "login": "etalab",
       "name": "Etalab",
       "avatar_url": "https://avatars.githubusercontent.com/u/5313610?s=88&v=4",
@@ -2021,6 +2007,20 @@
       "company": null,
       "created_at": "2013-08-26T16:03:40Z",
       "total_stars": 2020
+    },
+    {
+      "login": "PHPMailer",
+      "name": "PHPMailer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3959702?s=88&v=4",
+      "html_url": "https://github.com/PHPMailer",
+      "followers": 460,
+      "following": 0,
+      "public_repos": 2,
+      "location": "France",
+      "bio": "The classic email sending library for PHP",
+      "company": null,
+      "created_at": "2013-03-25T01:34:52Z",
+      "total_stars": 22370
     },
     {
       "login": "bearcove",
@@ -2037,20 +2037,6 @@
       "total_stars": 3203
     },
     {
-      "login": "TheHive-Project",
-      "name": "TheHive Project",
-      "avatar_url": "https://avatars.githubusercontent.com/u/22081224?s=88&v=4",
-      "html_url": "https://github.com/TheHive-Project",
-      "followers": 454,
-      "following": 0,
-      "public_repos": 29,
-      "location": "Paris",
-      "bio": "Security Incident Response for the Masses",
-      "company": null,
-      "created_at": "2016-09-08T16:33:47Z",
-      "total_stars": 7717
-    },
-    {
       "login": "pyannote",
       "name": "pyannote",
       "avatar_url": "https://avatars.githubusercontent.com/u/7559051?s=88&v=4",
@@ -2063,6 +2049,20 @@
       "company": null,
       "created_at": "2014-05-12T14:43:25Z",
       "total_stars": 12095
+    },
+    {
+      "login": "TheHive-Project",
+      "name": "TheHive Project",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22081224?s=88&v=4",
+      "html_url": "https://github.com/TheHive-Project",
+      "followers": 454,
+      "following": 0,
+      "public_repos": 29,
+      "location": "Paris",
+      "bio": "Security Incident Response for the Masses",
+      "company": null,
+      "created_at": "2016-09-08T16:33:47Z",
+      "total_stars": 7717
     },
     {
       "login": "nuxt-hub",
@@ -2499,20 +2499,6 @@
       "total_stars": 1234
     },
     {
-      "login": "PapillonApp",
-      "name": "Papillon",
-      "avatar_url": "https://avatars.githubusercontent.com/u/114444115?s=88&v=4",
-      "html_url": "https://github.com/PapillonApp",
-      "followers": 291,
-      "following": 0,
-      "public_repos": 28,
-      "location": "France",
-      "bio": "Papillon est un client libre, open-source et développé par une communauté d’élèves pour l’ensemble de vos services de vie scolaire.",
-      "company": null,
-      "created_at": "2022-09-26T20:56:48Z",
-      "total_stars": 959
-    },
-    {
       "login": "InseeFrLab",
       "name": "InseeFrLab",
       "avatar_url": "https://avatars.githubusercontent.com/u/56802548?s=88&v=4",
@@ -2527,18 +2513,18 @@
       "total_stars": 1795
     },
     {
-      "login": "Giskard-AI",
-      "name": "Giskard",
-      "avatar_url": "https://avatars.githubusercontent.com/u/71782571?s=88&v=4",
-      "html_url": "https://github.com/Giskard-AI",
-      "followers": 284,
+      "login": "PapillonApp",
+      "name": "Papillon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/114444115?s=88&v=4",
+      "html_url": "https://github.com/PapillonApp",
+      "followers": 291,
       "following": 0,
-      "public_repos": 33,
+      "public_repos": 28,
       "location": "France",
-      "bio": "Protect your company against quality & security issues in AI systems.",
+      "bio": "Papillon est un client libre, open-source et développé par une communauté d’élèves pour l’ensemble de vos services de vie scolaire.",
       "company": null,
-      "created_at": "2020-09-23T16:38:31Z",
-      "total_stars": 6390
+      "created_at": "2022-09-26T20:56:48Z",
+      "total_stars": 959
     },
     {
       "login": "cnumr",
@@ -2553,6 +2539,20 @@
       "company": null,
       "created_at": "2019-06-24T11:25:15Z",
       "total_stars": 1016
+    },
+    {
+      "login": "Giskard-AI",
+      "name": "Giskard",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71782571?s=88&v=4",
+      "html_url": "https://github.com/Giskard-AI",
+      "followers": 284,
+      "following": 0,
+      "public_repos": 33,
+      "location": "France",
+      "bio": "Protect your company against quality & security issues in AI systems.",
+      "company": null,
+      "created_at": "2020-09-23T16:38:31Z",
+      "total_stars": 6390
     }
   ],
   "repos": [
@@ -3015,8 +3015,8 @@
       "full_name": "PHPMailer/PHPMailer",
       "html_url": "https://github.com/PHPMailer/PHPMailer",
       "description": "The classic email sending library for PHP",
-      "stargazers_count": 22352,
-      "forks_count": 9753,
+      "stargazers_count": 22360,
+      "forks_count": 9752,
       "language": "PHP",
       "topics": [
         "php",
