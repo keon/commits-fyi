@@ -2,17 +2,17 @@
   "kind": "city",
   "name": "Berlin",
   "slug": "berlin",
-  "generated_at": "2026-12-09T19:02:16.988Z",
+  "generated_at": "2026-12-10T20:54:57.897Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 273768,
-    "org_followers": 33722,
+    "user_followers": 273769,
+    "org_followers": 33723,
     "user_stars": 986386,
-    "org_stars": 749592
+    "org_stars": 749598
   },
   "queries": [
     {
@@ -835,7 +835,7 @@
       "name": "Elbay Malik",
       "avatar_url": "https://avatars.githubusercontent.com/u/27622683?s=88&u=711ac61bc527f28510668fce68deb2889e46a9dc&v=4",
       "html_url": "https://github.com/elbay-malik",
-      "followers": 1753,
+      "followers": 1754,
       "following": 73,
       "public_repos": 6,
       "location": "Berlin",
@@ -843,20 +843,6 @@
       "company": "KomRe AG",
       "created_at": "2017-04-16T11:45:43Z",
       "total_stars": 14
-    },
-    {
-      "login": "leo",
-      "name": "Leo Lamprecht",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6170607?s=88&u=cbce03757b2f55460a8d6b79cd23fbd6338068e3&v=4",
-      "html_url": "https://github.com/leo",
-      "followers": 1748,
-      "following": 89,
-      "public_repos": 56,
-      "location": "Berlin",
-      "bio": null,
-      "company": null,
-      "created_at": "2013-12-12T14:49:29Z",
-      "total_stars": 1557
     },
     {
       "login": "laurindoisaac",
@@ -871,6 +857,20 @@
       "company": "Parloa",
       "created_at": "2022-10-25T22:24:28Z",
       "total_stars": 185
+    },
+    {
+      "login": "leo",
+      "name": "Leo Lamprecht",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6170607?s=88&u=cbce03757b2f55460a8d6b79cd23fbd6338068e3&v=4",
+      "html_url": "https://github.com/leo",
+      "followers": 1748,
+      "following": 89,
+      "public_repos": 56,
+      "location": "Berlin",
+      "bio": null,
+      "company": null,
+      "created_at": "2013-12-12T14:49:29Z",
+      "total_stars": 1557
     },
     {
       "login": "Tienisto",
@@ -1561,20 +1561,6 @@
       "total_stars": 49530
     },
     {
-      "login": "mtdvio",
-      "name": "MTDV",
-      "avatar_url": "https://avatars.githubusercontent.com/u/33053074?s=88&v=4",
-      "html_url": "https://github.com/mtdvio",
-      "followers": 824,
-      "following": 0,
-      "public_repos": 5,
-      "location": "Berlin",
-      "bio": "We help Software Engineers learn and grow!",
-      "company": null,
-      "created_at": "2017-10-24T07:58:34Z",
-      "total_stars": 103554
-    },
-    {
       "login": "iotaledger",
       "name": "IOTA",
       "avatar_url": "https://avatars.githubusercontent.com/u/20126597?s=88&v=4",
@@ -1587,6 +1573,20 @@
       "company": null,
       "created_at": "2016-06-24T10:55:18Z",
       "total_stars": 3278
+    },
+    {
+      "login": "mtdvio",
+      "name": "MTDV",
+      "avatar_url": "https://avatars.githubusercontent.com/u/33053074?s=88&v=4",
+      "html_url": "https://github.com/mtdvio",
+      "followers": 824,
+      "following": 0,
+      "public_repos": 5,
+      "location": "Berlin",
+      "bio": "We help Software Engineers learn and grow!",
+      "company": null,
+      "created_at": "2017-10-24T07:58:34Z",
+      "total_stars": 103554
     },
     {
       "login": "ueberdosis",
@@ -2496,7 +2496,7 @@
       "bio": "Make the law transparent again.",
       "company": null,
       "created_at": "2018-04-09T14:02:53Z",
-      "total_stars": 670
+      "total_stars": 671
     },
     {
       "login": "liqd",
@@ -2527,6 +2527,20 @@
       "total_stars": 499
     },
     {
+      "login": "xemantic",
+      "name": "xemantic",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6357606?s=88&v=4",
+      "html_url": "https://github.com/xemantic",
+      "followers": 92,
+      "following": 0,
+      "public_repos": 82,
+      "location": "Berlin",
+      "bio": "a collective of applied philosophy, writing humanistic code, while researching the symbiosis of humans and our digital machines",
+      "company": null,
+      "created_at": "2014-01-09T08:52:30Z",
+      "total_stars": 895
+    },
+    {
       "login": "codeuniversity",
       "name": "CODE",
       "avatar_url": "https://avatars.githubusercontent.com/u/29784497?s=88&v=4",
@@ -2539,20 +2553,6 @@
       "company": null,
       "created_at": "2017-06-29T20:02:31Z",
       "total_stars": 105
-    },
-    {
-      "login": "xemantic",
-      "name": "xemantic",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6357606?s=88&v=4",
-      "html_url": "https://github.com/xemantic",
-      "followers": 91,
-      "following": 0,
-      "public_repos": 82,
-      "location": "Berlin",
-      "bio": "a collective of applied philosophy, writing humanistic code, while researching the symbiosis of humans and our digital machines",
-      "company": null,
-      "created_at": "2014-01-09T08:52:30Z",
-      "total_stars": 890
     }
   ],
   "repos": [

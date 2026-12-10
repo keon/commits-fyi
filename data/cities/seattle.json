@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Seattle",
   "slug": "seattle",
-  "generated_at": "2026-12-09T19:00:42.186Z",
+  "generated_at": "2026-12-10T20:54:49.236Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 355642,
-    "org_followers": 267928,
-    "user_stars": 911739,
+    "user_followers": 355707,
+    "org_followers": 267929,
+    "user_stars": 911532,
     "org_stars": 2808466
   },
   "queries": [
@@ -832,11 +832,11 @@
     },
     {
       "login": "deathblock",
-      "name": "Ethan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/133392337?s=88&u=15a249045679706a18f172295a0cf49220a7541e&v=4",
+      "name": "Nicky",
+      "avatar_url": "https://avatars.githubusercontent.com/u/133392337?s=88&u=d9ee3a4adf72d9413124b64673ab30c617c5dcfd&v=4",
       "html_url": "https://github.com/deathblock",
-      "followers": 1772,
-      "following": 1584,
+      "followers": 1776,
+      "following": 1583,
       "public_repos": 60,
       "location": "Seattle, United States",
       "bio": "DevOps Engineer & Product Strategist | Advanced Deployment | Always Expanding Expertise",
@@ -1279,6 +1279,20 @@
       "total_stars": 481
     },
     {
+      "login": "thejesh23",
+      "name": "Thejesh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35212698?s=88&u=6db90cfff4ece426fb6d064826b4320b1edbe0b1&v=4",
+      "html_url": "https://github.com/thejesh23",
+      "followers": 1307,
+      "following": 181,
+      "public_repos": 12,
+      "location": "Seattle , WA",
+      "bio": "Software Engineer at Microsoft · CPython contributor · Writing git log --ai on Substack",
+      "company": "Microsoft",
+      "created_at": "2018-01-08T05:50:20Z",
+      "total_stars": 146
+    },
+    {
       "login": "piiswrong",
       "name": "Eric Junyuan Xie",
       "avatar_url": "https://avatars.githubusercontent.com/u/568948?s=88&u=e1d82e0ff6c7206ea6000223ebfc488b94b31a9c&v=4",
@@ -1305,20 +1319,6 @@
       "company": "@Microsoft @Visual-Studio-Code",
       "created_at": "2012-10-24T22:45:31Z",
       "total_stars": 377
-    },
-    {
-      "login": "thejesh23",
-      "name": "Thejesh",
-      "avatar_url": "https://avatars.githubusercontent.com/u/35212698?s=88&u=6db90cfff4ece426fb6d064826b4320b1edbe0b1&v=4",
-      "html_url": "https://github.com/thejesh23",
-      "followers": 1300,
-      "following": 182,
-      "public_repos": 12,
-      "location": "Seattle , WA",
-      "bio": "Software Engineer at Microsoft · CPython contributor · Writing git log --ai on Substack",
-      "company": "Microsoft",
-      "created_at": "2018-01-08T05:50:20Z",
-      "total_stars": 145
     },
     {
       "login": "bashmohandes",
@@ -1361,6 +1361,20 @@
       "company": "Microsoft",
       "created_at": "2013-02-25T17:55:16Z",
       "total_stars": 4878
+    },
+    {
+      "login": "programmerbnd",
+      "name": "Michael",
+      "avatar_url": "https://avatars.githubusercontent.com/u/219093509?s=88&u=ad1fba7f3fdc1429f194b6bb14245d76bc7b19af&v=4",
+      "html_url": "https://github.com/programmerbnd",
+      "followers": 1252,
+      "following": 7726,
+      "public_repos": 43,
+      "location": "Seattle, United States",
+      "bio": "Full-stack dev who loves React, Rust, and contributing to open source in my spare time.",
+      "company": "Adsbynimbus",
+      "created_at": "2025-07-03T07:02:15Z",
+      "total_stars": 30
     },
     {
       "login": "borismus",
@@ -1417,20 +1431,6 @@
       "company": "graphAI, mulmocast",
       "created_at": "2009-10-14T18:06:53Z",
       "total_stars": 1779
-    },
-    {
-      "login": "jonrohan",
-      "name": "Jon Rohan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/54012?s=88&u=5314beb53bec3929050766bc25d9a4d7821a2946&v=4",
-      "html_url": "https://github.com/jonrohan",
-      "followers": 1198,
-      "following": 383,
-      "public_repos": 29,
-      "location": "Seattle, WA",
-      "bio": "Staff Engineer @github 💻 CSS/JS/HTML/Ruby, 👨🏻‍🎨 created @primer, commit messages are my own",
-      "company": "GitHub",
-      "created_at": "2009-02-12T18:22:32Z",
-      "total_stars": 238
     }
   ],
   "orgs": [
@@ -2545,7 +2545,7 @@
       "name": "Apptio P&E",
       "avatar_url": "https://avatars.githubusercontent.com/u/73858683?s=88&v=4",
       "html_url": "https://github.com/Apptio-PNE",
-      "followers": 96,
+      "followers": 97,
       "following": 0,
       "public_repos": 0,
       "location": "Bellevue, WA",

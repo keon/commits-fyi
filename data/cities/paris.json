@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Paris",
   "slug": "paris",
-  "generated_at": "2026-12-09T19:02:40.979Z",
+  "generated_at": "2026-12-10T20:55:36.721Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 202109,
-    "org_followers": 104833,
-    "user_stars": 905382,
+    "user_followers": 200924,
+    "org_followers": 104834,
+    "user_stars": 872833,
     "org_stars": 1129839
   },
   "queries": [
@@ -395,20 +395,6 @@
       "company": null,
       "created_at": "2010-02-26T13:44:19Z",
       "total_stars": 14548
-    },
-    {
-      "login": "ibelick",
-      "name": "Julien Thibeaut",
-      "avatar_url": "https://avatars.githubusercontent.com/u/14288396?s=88&u=73ee6fdd46dbab7bed83493f5f448654ff2d7f06&v=4",
-      "html_url": "https://github.com/ibelick",
-      "followers": 1917,
-      "following": 19,
-      "public_repos": 19,
-      "location": "Paris",
-      "bio": null,
-      "company": null,
-      "created_at": "2015-09-15T06:01:09Z",
-      "total_stars": 32826
     },
     {
       "login": "maziyarpanahi",
@@ -1431,6 +1417,20 @@
       "company": "@RedHatOfficial",
       "created_at": "2008-04-11T06:56:22Z",
       "total_stars": 335
+    },
+    {
+      "login": "Kerollmops",
+      "name": "Clément Renault",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3610253?s=88&u=5997d202d7af48cde9b2c53a29000548886fa81e&v=4",
+      "html_url": "https://github.com/Kerollmops",
+      "followers": 732,
+      "following": 271,
+      "public_repos": 145,
+      "location": "France, Paris",
+      "bio": "I am the co-founder and CTO of @meilisearch. I learned coding at the Paris @42school. I live in Paris and love video games.",
+      "company": "@meilisearch",
+      "created_at": "2013-02-16T10:55:57Z",
+      "total_stars": 277
     }
   ],
   "orgs": [
@@ -2373,20 +2373,6 @@
       "total_stars": 0
     },
     {
-      "login": "illuin-tech",
-      "name": "ILLUIN Technology",
-      "avatar_url": "https://avatars.githubusercontent.com/u/26204301?s=88&v=4",
-      "html_url": "https://github.com/illuin-tech",
-      "followers": 103,
-      "following": 0,
-      "public_repos": 29,
-      "location": "Paris, France",
-      "bio": "Illuin Technology est une équipe de makers motivé·e·s par les challenges de l'IA et les nouveaux modes utilisateurs que cette intelligence permet.",
-      "company": null,
-      "created_at": "2017-03-05T17:07:46Z",
-      "total_stars": 3396
-    },
-    {
       "login": "brian-team",
       "name": "Brian simulator",
       "avatar_url": "https://avatars.githubusercontent.com/u/2292949?s=88&v=4",
@@ -2399,6 +2385,20 @@
       "company": null,
       "created_at": "2012-09-06T15:47:02Z",
       "total_stars": 1628
+    },
+    {
+      "login": "illuin-tech",
+      "name": "ILLUIN Technology",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26204301?s=88&v=4",
+      "html_url": "https://github.com/illuin-tech",
+      "followers": 103,
+      "following": 0,
+      "public_repos": 29,
+      "location": "Paris, France",
+      "bio": "Illuin Technology est une équipe de makers motivé·e·s par les challenges de l'IA et les nouveaux modes utilisateurs que cette intelligence permet.",
+      "company": null,
+      "created_at": "2017-03-05T17:07:46Z",
+      "total_stars": 3396
     },
     {
       "login": "aphp",
@@ -2545,7 +2545,7 @@
       "name": "Swan",
       "avatar_url": "https://avatars.githubusercontent.com/u/47886602?s=88&v=4",
       "html_url": "https://github.com/swan-io",
-      "followers": 91,
+      "followers": 92,
       "following": 0,
       "public_repos": 15,
       "location": "Paris",
@@ -3137,22 +3137,6 @@
       "fork": false
     },
     {
-      "full_name": "ibelick/ui-skills",
-      "html_url": "https://github.com/ibelick/ui-skills",
-      "description": "Skills for Design Engineers",
-      "stargazers_count": 12005,
-      "forks_count": 582,
-      "language": "TypeScript",
-      "topics": [
-        "skills",
-        "ui-skills"
-      ],
-      "owner_login": "ibelick",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/14288396?s=88&u=73ee6fdd46dbab7bed83493f5f448654ff2d7f06&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
       "full_name": "huggingface/skills",
       "html_url": "https://github.com/huggingface/skills",
       "description": "Give your agents the power of the Hugging Face ecosystem",
@@ -3416,6 +3400,24 @@
       ],
       "owner_login": "florent37",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/5754972?s=88&u=146792677acad27984a3ac7c16bf66e1c4af9269&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
+      "full_name": "teh-cmc/go-internals",
+      "html_url": "https://github.com/teh-cmc/go-internals",
+      "description": "A book about the internals of the Go programming language.",
+      "stargazers_count": 7940,
+      "forks_count": 350,
+      "language": "Go",
+      "topics": [
+        "golang",
+        "go",
+        "internals",
+        "book"
+      ],
+      "owner_login": "teh-cmc",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/2910679?s=88&u=21549b9a01e9e644a422f9c2dc62cd3b37a83eaf&v=4",
       "owner_type": "User",
       "fork": false
     }

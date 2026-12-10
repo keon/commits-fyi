@@ -2,17 +2,17 @@
   "kind": "country",
   "name": "France",
   "slug": "france",
-  "generated_at": "2026-12-09T19:06:22.381Z",
+  "generated_at": "2026-12-10T20:56:40.107Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 334575,
+    "user_followers": 334055,
     "org_followers": 135025,
-    "user_stars": 1402945,
-    "org_stars": 1504981
+    "user_stars": 1370231,
+    "org_stars": 1504986
   },
   "queries": [
     {
@@ -901,20 +901,6 @@
       "total_stars": 14548
     },
     {
-      "login": "ibelick",
-      "name": "Julien Thibeaut",
-      "avatar_url": "https://avatars.githubusercontent.com/u/14288396?s=88&u=73ee6fdd46dbab7bed83493f5f448654ff2d7f06&v=4",
-      "html_url": "https://github.com/ibelick",
-      "followers": 1917,
-      "following": 19,
-      "public_repos": 19,
-      "location": "Paris",
-      "bio": null,
-      "company": null,
-      "created_at": "2015-09-15T06:01:09Z",
-      "total_stars": 32826
-    },
-    {
       "login": "maziyarpanahi",
       "name": "Maziyar Panahi",
       "avatar_url": "https://avatars.githubusercontent.com/u/5762953?s=88&u=17070601b919833c70fc8cb61381822fdb987639&v=4",
@@ -1431,6 +1417,20 @@
       "company": null,
       "created_at": "2013-11-08T20:54:50Z",
       "total_stars": 3227
+    },
+    {
+      "login": "Thesirix",
+      "name": "Renaud Mercier",
+      "avatar_url": "https://avatars.githubusercontent.com/u/123495820?s=88&u=1b6169677af4e620210cebc3ebd33e2210f41384&v=4",
+      "html_url": "https://github.com/Thesirix",
+      "followers": 1397,
+      "following": 3203,
+      "public_repos": 30,
+      "location": "Marseille",
+      "bio": "Alice and Bob are looking for Caroline ",
+      "company": "Renaud Mercier",
+      "created_at": "2023-01-24T17:47:06Z",
+      "total_stars": 112
     }
   ],
   "orgs": [
@@ -2429,20 +2429,6 @@
       "total_stars": 1751
     },
     {
-      "login": "QuivrHQ",
-      "name": "Quivr",
-      "avatar_url": "https://avatars.githubusercontent.com/u/159330290?s=88&v=4",
-      "html_url": "https://github.com/QuivrHQ",
-      "followers": 312,
-      "following": 0,
-      "public_repos": 8,
-      "location": "France",
-      "bio": null,
-      "company": null,
-      "created_at": "2024-02-07T18:55:05Z",
-      "total_stars": 110
-    },
-    {
       "login": "OCSInventory-NG",
       "name": "OCS Inventory NG",
       "avatar_url": "https://avatars.githubusercontent.com/u/12696216?s=88&v=4",
@@ -2455,6 +2441,20 @@
       "company": null,
       "created_at": "2015-06-01T12:45:13Z",
       "total_stars": 1240
+    },
+    {
+      "login": "QuivrHQ",
+      "name": "Quivr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/159330290?s=88&v=4",
+      "html_url": "https://github.com/QuivrHQ",
+      "followers": 312,
+      "following": 0,
+      "public_repos": 8,
+      "location": "France",
+      "bio": null,
+      "company": null,
+      "created_at": "2024-02-07T18:55:05Z",
+      "total_stars": 110
     },
     {
       "login": "kleros",
@@ -2552,7 +2552,7 @@
       "bio": "Protect your company against quality & security issues in AI systems.",
       "company": null,
       "created_at": "2020-09-23T16:38:31Z",
-      "total_stars": 6390
+      "total_stars": 6395
     }
   ],
   "repos": [

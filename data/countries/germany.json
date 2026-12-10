@@ -2,17 +2,17 @@
   "kind": "country",
   "name": "Germany",
   "slug": "germany",
-  "generated_at": "2026-12-09T19:06:06.113Z",
+  "generated_at": "2026-12-10T20:56:37.573Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 445345,
-    "org_followers": 123710,
-    "user_stars": 1657294,
-    "org_stars": 1824423
+    "user_followers": 445344,
+    "org_followers": 123712,
+    "user_stars": 1657312,
+    "org_stars": 1824425
   },
   "queries": [
     {
@@ -65,14 +65,14 @@
       "name": "Daniel Cela",
       "avatar_url": "https://avatars.githubusercontent.com/u/13622306?s=88&u=e4f2ba4622e39e1e6d6c0ccd526b364aad7b4f61&v=4",
       "html_url": "https://github.com/CelaDaniel",
-      "followers": 12843,
-      "following": 9704,
+      "followers": 12842,
+      "following": 9705,
       "public_repos": 10,
       "location": "Hamburg, Germany 🇩🇪",
       "bio": "Senior Full Stack Engineer | TypeScript, React, Next.js, Node.js, NestJS, AWS, Docker | LLMs & AI-native products",
       "company": "@deltatre-digital, @deltatre-vxp, @deltatre-innovation-lab",
       "created_at": "2015-08-03T09:44:00Z",
-      "total_stars": 1244
+      "total_stars": 1262
     },
     {
       "login": "ChristianLempa",
@@ -2051,20 +2051,6 @@
       "total_stars": 49530
     },
     {
-      "login": "mtdvio",
-      "name": "MTDV",
-      "avatar_url": "https://avatars.githubusercontent.com/u/33053074?s=88&v=4",
-      "html_url": "https://github.com/mtdvio",
-      "followers": 824,
-      "following": 0,
-      "public_repos": 5,
-      "location": "Berlin",
-      "bio": "We help Software Engineers learn and grow!",
-      "company": null,
-      "created_at": "2017-10-24T07:58:34Z",
-      "total_stars": 103554
-    },
-    {
       "login": "iotaledger",
       "name": "IOTA",
       "avatar_url": "https://avatars.githubusercontent.com/u/20126597?s=88&v=4",
@@ -2079,18 +2065,18 @@
       "total_stars": 3278
     },
     {
-      "login": "CRYTEK",
-      "name": "Crytek",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17707180?s=88&v=4",
-      "html_url": "https://github.com/CRYTEK",
-      "followers": 811,
+      "login": "mtdvio",
+      "name": "MTDV",
+      "avatar_url": "https://avatars.githubusercontent.com/u/33053074?s=88&v=4",
+      "html_url": "https://github.com/mtdvio",
+      "followers": 824,
       "following": 0,
-      "public_repos": 2,
-      "location": "Frankfurt am Main, Germany",
-      "bio": "Crytek is an independent videogame developer, publisher, and technology provider dedicated to pushing the boundaries of gaming.",
+      "public_repos": 5,
+      "location": "Berlin",
+      "bio": "We help Software Engineers learn and grow!",
       "company": null,
-      "created_at": "2016-03-07T16:22:11Z",
-      "total_stars": 290
+      "created_at": "2017-10-24T07:58:34Z",
+      "total_stars": 103554
     },
     {
       "login": "Ableton",
@@ -2105,6 +2091,20 @@
       "company": null,
       "created_at": "2015-08-31T10:08:44Z",
       "total_stars": 4485
+    },
+    {
+      "login": "CRYTEK",
+      "name": "Crytek",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17707180?s=88&v=4",
+      "html_url": "https://github.com/CRYTEK",
+      "followers": 811,
+      "following": 0,
+      "public_repos": 2,
+      "location": "Frankfurt am Main, Germany",
+      "bio": "Crytek is an independent videogame developer, publisher, and technology provider dedicated to pushing the boundaries of gaming.",
+      "company": null,
+      "created_at": "2016-03-07T16:22:11Z",
+      "total_stars": 290
     },
     {
       "login": "MIC-DKFZ",
@@ -2219,20 +2219,6 @@
       "total_stars": 5741
     },
     {
-      "login": "UKPLab",
-      "name": "Ubiquitous Knowledge Processing Lab",
-      "avatar_url": "https://avatars.githubusercontent.com/u/9532046?s=88&v=4",
-      "html_url": "https://github.com/UKPLab",
-      "followers": 621,
-      "following": 0,
-      "public_repos": 299,
-      "location": "Darmstadt, Germany",
-      "bio": null,
-      "company": null,
-      "created_at": "2014-11-03T14:27:55Z",
-      "total_stars": 5456
-    },
-    {
       "login": "BeamNG",
       "name": "BeamNG",
       "avatar_url": "https://avatars.githubusercontent.com/u/6404024?s=88&v=4",
@@ -2245,6 +2231,20 @@
       "company": null,
       "created_at": "2014-01-14T22:31:30Z",
       "total_stars": 879
+    },
+    {
+      "login": "UKPLab",
+      "name": "Ubiquitous Knowledge Processing Lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9532046?s=88&v=4",
+      "html_url": "https://github.com/UKPLab",
+      "followers": 621,
+      "following": 0,
+      "public_repos": 299,
+      "location": "Darmstadt, Germany",
+      "bio": null,
+      "company": null,
+      "created_at": "2014-11-03T14:27:55Z",
+      "total_stars": 5456
     },
     {
       "login": "soundcloud",
@@ -2401,20 +2401,6 @@
       "total_stars": 827
     },
     {
-      "login": "BMW-InnovationLab",
-      "name": "BMW TechOffice MUNICH",
-      "avatar_url": "https://avatars.githubusercontent.com/u/58600135?s=88&v=4",
-      "html_url": "https://github.com/BMW-InnovationLab",
-      "followers": 549,
-      "following": 0,
-      "public_repos": 20,
-      "location": "Munich, Germany",
-      "bio": "This organization contains software for realtime computer vision published by the members, partners and friends of the BMW TechOffice MUNICH and InnovationLab.",
-      "company": null,
-      "created_at": "2019-12-06T14:52:29Z",
-      "total_stars": 2625
-    },
-    {
       "login": "telekom-security",
       "name": "Deutsche Telekom Security GmbH",
       "avatar_url": "https://avatars.githubusercontent.com/u/30164233?s=88&v=4",
@@ -2427,6 +2413,20 @@
       "company": null,
       "created_at": "2017-07-14T01:10:57Z",
       "total_stars": 10492
+    },
+    {
+      "login": "BMW-InnovationLab",
+      "name": "BMW TechOffice MUNICH",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58600135?s=88&v=4",
+      "html_url": "https://github.com/BMW-InnovationLab",
+      "followers": 549,
+      "following": 0,
+      "public_repos": 20,
+      "location": "Munich, Germany",
+      "bio": "This organization contains software for realtime computer vision published by the members, partners and friends of the BMW TechOffice MUNICH and InnovationLab.",
+      "company": null,
+      "created_at": "2019-12-06T14:52:29Z",
+      "total_stars": 2625
     },
     {
       "login": "needle-tools",
@@ -2527,6 +2527,20 @@
       "total_stars": 8912
     },
     {
+      "login": "SAP-docs",
+      "name": "SAP Documentation",
+      "avatar_url": "https://avatars.githubusercontent.com/u/68390561?s=88&v=4",
+      "html_url": "https://github.com/SAP-docs",
+      "followers": 490,
+      "following": 0,
+      "public_repos": 38,
+      "location": "Walldorf, Germany",
+      "bio": "SAP Documentation",
+      "company": null,
+      "created_at": "2020-07-16T15:49:18Z",
+      "total_stars": 621
+    },
+    {
       "login": "gitbutlerapp",
       "name": "GitButler",
       "avatar_url": "https://avatars.githubusercontent.com/u/123460877?s=88&v=4",
@@ -2539,20 +2553,6 @@
       "company": null,
       "created_at": "2023-01-24T10:14:38Z",
       "total_stars": 22833
-    },
-    {
-      "login": "SAP-docs",
-      "name": "SAP Documentation",
-      "avatar_url": "https://avatars.githubusercontent.com/u/68390561?s=88&v=4",
-      "html_url": "https://github.com/SAP-docs",
-      "followers": 488,
-      "following": 0,
-      "public_repos": 38,
-      "location": "Walldorf, Germany",
-      "bio": "SAP Documentation",
-      "company": null,
-      "created_at": "2020-07-16T15:49:18Z",
-      "total_stars": 619
     }
   ],
   "repos": [
