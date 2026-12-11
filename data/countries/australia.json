@@ -2,16 +2,16 @@
   "kind": "country",
   "name": "Australia",
   "slug": "australia",
-  "generated_at": "2026-12-10T20:56:55.465Z",
+  "generated_at": "2026-12-11T22:01:19.680Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 256785,
+    "user_followers": 256852,
     "org_followers": 40733,
-    "user_stars": 992857,
+    "user_stars": 994332,
     "org_stars": 516324
   },
   "queries": [
@@ -915,6 +915,20 @@
       "total_stars": 4676
     },
     {
+      "login": "lemomo-ai",
+      "name": "Lemomo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
+      "html_url": "https://github.com/lemomo-ai",
+      "followers": 1471,
+      "following": 1,
+      "public_repos": 8,
+      "location": "Australia",
+      "bio": "Indie dev stress-testing the AI hype. ",
+      "company": null,
+      "created_at": "2022-01-11T06:41:03Z",
+      "total_stars": 29774
+    },
+    {
       "login": "alecthomas",
       "name": "Alec Thomas",
       "avatar_url": "https://avatars.githubusercontent.com/u/41767?s=88&v=4",
@@ -955,20 +969,6 @@
       "company": "The University of Melbourne",
       "created_at": "2010-10-26T02:10:42Z",
       "total_stars": 3956
-    },
-    {
-      "login": "lemomo-ai",
-      "name": "Lemomo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
-      "html_url": "https://github.com/lemomo-ai",
-      "followers": 1404,
-      "following": 1,
-      "public_repos": 8,
-      "location": "Australia",
-      "bio": "Indie dev stress-testing the AI hype. ",
-      "company": null,
-      "created_at": "2022-01-11T06:41:03Z",
-      "total_stars": 28299
     },
     {
       "login": "tridge",
@@ -1771,20 +1771,6 @@
       "total_stars": 2566
     },
     {
-      "login": "pact-foundation",
-      "name": "Pact Foundation",
-      "avatar_url": "https://avatars.githubusercontent.com/u/14811176?s=88&v=4",
-      "html_url": "https://github.com/pact-foundation",
-      "followers": 425,
-      "following": 0,
-      "public_repos": 85,
-      "location": "Melbourne, Australia",
-      "bio": "The cross-language distributed contract testing framework.",
-      "company": null,
-      "created_at": "2015-09-23T20:20:54Z",
-      "total_stars": 10808
-    },
-    {
       "login": "sigp",
       "name": "Sigma Prime",
       "avatar_url": "https://avatars.githubusercontent.com/u/22672004?s=88&v=4",
@@ -1797,6 +1783,20 @@
       "company": null,
       "created_at": "2016-10-07T02:03:14Z",
       "total_stars": 6630
+    },
+    {
+      "login": "pact-foundation",
+      "name": "Pact Foundation",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14811176?s=88&v=4",
+      "html_url": "https://github.com/pact-foundation",
+      "followers": 425,
+      "following": 0,
+      "public_repos": 85,
+      "location": "Melbourne, Australia",
+      "bio": "The cross-language distributed contract testing framework.",
+      "company": null,
+      "created_at": "2015-09-23T20:20:54Z",
+      "total_stars": 10808
     },
     {
       "login": "bigcommerce",
@@ -2331,20 +2331,6 @@
       "total_stars": 61
     },
     {
-      "login": "processhacker",
-      "name": "Process Hacker",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16999957?s=88&v=4",
-      "html_url": "https://github.com/processhacker",
-      "followers": 192,
-      "following": 0,
-      "public_repos": 2,
-      "location": "Australia",
-      "bio": "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.",
-      "company": null,
-      "created_at": "2016-02-01T06:37:26Z",
-      "total_stars": 339
-    },
-    {
       "login": "Sportsbet-Internal",
       "name": "Sportsbet",
       "avatar_url": "https://avatars.githubusercontent.com/u/30424208?s=88&v=4",
@@ -2357,6 +2343,20 @@
       "company": null,
       "created_at": "2017-07-25T01:58:46Z",
       "total_stars": 0
+    },
+    {
+      "login": "processhacker",
+      "name": "Process Hacker",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16999957?s=88&v=4",
+      "html_url": "https://github.com/processhacker",
+      "followers": 192,
+      "following": 0,
+      "public_repos": 2,
+      "location": "Australia",
+      "bio": "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.",
+      "company": null,
+      "created_at": "2016-02-01T06:37:26Z",
+      "total_stars": 339
     },
     {
       "login": "webadderallorg",
@@ -2682,6 +2682,25 @@
       "fork": false
     },
     {
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made ent",
+      "stargazers_count": 28433,
+      "forks_count": 3782,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude"
+      ],
+      "owner_login": "lemomo-ai",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
       "full_name": "fastai/fastai",
       "html_url": "https://github.com/fastai/fastai",
       "description": "The fastai deep learning library",
@@ -2710,25 +2729,6 @@
       "topics": [],
       "owner_login": "JedWatson",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/872310?s=88&u=9548676d01f104232ee42e5ac0d985db77e6a5a4&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made ent",
-      "stargazers_count": 27048,
-      "forks_count": 3597,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agents",
-        "ai-video",
-        "animation",
-        "canvas",
-        "claude"
-      ],
-      "owner_login": "lemomo-ai",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
       "owner_type": "User",
       "fork": false
     },

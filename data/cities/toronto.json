@@ -2,17 +2,17 @@
   "kind": "city",
   "name": "Toronto",
   "slug": "toronto",
-  "generated_at": "2026-12-10T20:54:53.591Z",
+  "generated_at": "2026-12-11T21:59:19.081Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 164078,
+    "user_followers": 164077,
     "org_followers": 27807,
-    "user_stars": 719324,
-    "org_stars": 206936
+    "user_stars": 721271,
+    "org_stars": 206941
   },
   "queries": [
     {
@@ -1027,20 +1027,6 @@
       "total_stars": 894
     },
     {
-      "login": "aritchie",
-      "name": "Allan Ritchie",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1431555?s=88&u=24af37c5a91006cb9bd1767149eca521a3d12f30&v=4",
-      "html_url": "https://github.com/aritchie",
-      "followers": 843,
-      "following": 14,
-      "public_repos": 42,
-      "location": "Toronto, Canada",
-      "bio": "Software Architecture - AI, Cloud, Mobile, Desktop & Web || 25 Years of Software Engineering Experience || 10x Microsoft MVP ",
-      "company": "ShinySoft Technologies",
-      "created_at": "2012-02-12T20:35:47Z",
-      "total_stars": 2396
-    },
-    {
       "login": "ploopyco",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/54917504?s=88&u=f32f51c9c57d765475049e205bfa67f08faa5840&v=4",
@@ -1053,6 +1039,20 @@
       "company": "Ploopy",
       "created_at": "2019-09-04T22:37:14Z",
       "total_stars": 5476
+    },
+    {
+      "login": "aritchie",
+      "name": "Allan Ritchie",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1431555?s=88&u=24af37c5a91006cb9bd1767149eca521a3d12f30&v=4",
+      "html_url": "https://github.com/aritchie",
+      "followers": 843,
+      "following": 14,
+      "public_repos": 42,
+      "location": "Toronto, Canada",
+      "bio": "Software Architecture - AI, Cloud, Mobile, Desktop & Web || 25 Years of Software Engineering Experience || 10x Microsoft MVP ",
+      "company": "ShinySoft Technologies",
+      "created_at": "2012-02-12T20:35:47Z",
+      "total_stars": 2396
     },
     {
       "login": "jsoref",
@@ -1419,18 +1419,18 @@
       "total_stars": 80
     },
     {
-      "login": "mhammond",
-      "name": "Mark Hammond",
-      "avatar_url": "https://avatars.githubusercontent.com/u/83924?s=88&v=4",
-      "html_url": "https://github.com/mhammond",
-      "followers": 627,
-      "following": 0,
-      "public_repos": 9,
-      "location": "Toronto",
+      "login": "vipulasri",
+      "name": "Vipul Asri",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7822179?s=88&v=4",
+      "html_url": "https://github.com/vipulasri",
+      "followers": 626,
+      "following": 27,
+      "public_repos": 32,
+      "location": "Toronto, Canada",
       "bio": null,
       "company": null,
-      "created_at": "2009-05-13T02:07:10Z",
-      "total_stars": 5650
+      "created_at": "2014-06-07T07:09:27Z",
+      "total_stars": 7597
     }
   ],
   "orgs": [
@@ -2009,20 +2009,6 @@
       "total_stars": 826
     },
     {
-      "login": "dessa-oss",
-      "name": "Dessa - Open Source",
-      "avatar_url": "https://avatars.githubusercontent.com/u/55564993?s=88&v=4",
-      "html_url": "https://github.com/dessa-oss",
-      "followers": 89,
-      "following": 0,
-      "public_repos": 9,
-      "location": "Toronto",
-      "bio": "We 😻 open source and working together to push the limits of applied machine learning",
-      "company": null,
-      "created_at": "2019-09-20T00:26:01Z",
-      "total_stars": 1377
-    },
-    {
       "login": "CivicTechTO",
       "name": "Civic Tech Toronto",
       "avatar_url": "https://avatars.githubusercontent.com/u/13970794?s=88&v=4",
@@ -2035,6 +2021,20 @@
       "company": null,
       "created_at": "2015-08-25T21:28:27Z",
       "total_stars": 185
+    },
+    {
+      "login": "dessa-oss",
+      "name": "Dessa - Open Source",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55564993?s=88&v=4",
+      "html_url": "https://github.com/dessa-oss",
+      "followers": 89,
+      "following": 0,
+      "public_repos": 9,
+      "location": "Toronto",
+      "bio": "We 😻 open source and working together to push the limits of applied machine learning",
+      "company": null,
+      "created_at": "2019-09-20T00:26:01Z",
+      "total_stars": 1377
     },
     {
       "login": "agilebits",
@@ -2552,7 +2552,7 @@
       "bio": "Hands-on technical workshops for enterprise engineering and analytics teams. Databricks Registered Partner. Databricks, AWS, data engineering, LLMOps.",
       "company": null,
       "created_at": "2016-07-23T22:47:02Z",
-      "total_stars": 118
+      "total_stars": 123
     }
   ],
   "repos": [
@@ -3104,22 +3104,6 @@
       "fork": false
     },
     {
-      "full_name": "mhammond/pywin32",
-      "html_url": "https://github.com/mhammond/pywin32",
-      "description": "Python for Windows (pywin32) Extensions",
-      "stargazers_count": 5641,
-      "forks_count": 853,
-      "language": "C++",
-      "topics": [
-        "python",
-        "windows"
-      ],
-      "owner_login": "mhammond",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/83924?s=88&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
       "full_name": "xjasonlyu/tun2socks",
       "html_url": "https://github.com/xjasonlyu/tun2socks",
       "description": "tun2socks - powered by gVisor TCP/IP stack",
@@ -3433,6 +3417,22 @@
       ],
       "owner_login": "himself65",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/14026360?s=88&u=bb1800434d606af42ffc638e662b14ff21b92c99&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
+      "full_name": "ingydotnet/git-subrepo",
+      "html_url": "https://github.com/ingydotnet/git-subrepo",
+      "description": null,
+      "stargazers_count": 3624,
+      "forks_count": 291,
+      "language": "Shell",
+      "topics": [
+        "git",
+        "bash"
+      ],
+      "owner_login": "ingydotnet",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/21826?s=88&u=83ac47818168eaf9d61e5a62ef2e04a582fdb46f&v=4",
       "owner_type": "User",
       "fork": false
     }
