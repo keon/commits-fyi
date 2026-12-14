@@ -2,16 +2,16 @@
   "kind": "country",
   "name": "Australia",
   "slug": "australia",
-  "generated_at": "2026-12-13T19:59:34.172Z",
+  "generated_at": "2026-12-14T22:45:08.655Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 256800,
+    "user_followers": 256846,
     "org_followers": 40794,
-    "user_stars": 994497,
+    "user_stars": 995894,
     "org_stars": 516660
   },
   "queries": [
@@ -831,6 +831,20 @@
       "total_stars": 964
     },
     {
+      "login": "lemomo-ai",
+      "name": "Lemomo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
+      "html_url": "https://github.com/lemomo-ai",
+      "followers": 1517,
+      "following": 1,
+      "public_repos": 8,
+      "location": "Australia",
+      "bio": "Indie dev stress-testing the AI hype. ",
+      "company": null,
+      "created_at": "2022-01-11T06:41:03Z",
+      "total_stars": 31171
+    },
+    {
       "login": "JayZeeDesign",
       "name": "Jason Zhou",
       "avatar_url": "https://avatars.githubusercontent.com/u/22532527?s=88&u=804ca9253ba1a05aaaaf31a75084bac6c0b79184&v=4",
@@ -913,20 +927,6 @@
       "company": "@discourse ",
       "created_at": "2008-04-05T01:04:32Z",
       "total_stars": 4679
-    },
-    {
-      "login": "lemomo-ai",
-      "name": "Lemomo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
-      "html_url": "https://github.com/lemomo-ai",
-      "followers": 1471,
-      "following": 1,
-      "public_repos": 8,
-      "location": "Australia",
-      "bio": "Indie dev stress-testing the AI hype. ",
-      "company": null,
-      "created_at": "2022-01-11T06:41:03Z",
-      "total_stars": 29774
     },
     {
       "login": "alecthomas",
@@ -1911,20 +1911,6 @@
       "total_stars": 24367
     },
     {
-      "login": "SEEK-Jobs",
-      "name": "SEEK",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1829110?s=88&v=4",
-      "html_url": "https://github.com/SEEK-Jobs",
-      "followers": 298,
-      "following": 0,
-      "public_repos": 0,
-      "location": "Melbourne, Australia",
-      "bio": "Australia's no. 1 jobs, employment, career and recruitment site.",
-      "company": null,
-      "created_at": "2012-06-08T02:17:17Z",
-      "total_stars": 0
-    },
-    {
       "login": "anzx-legacy",
       "name": "ANZ Bank",
       "avatar_url": "https://avatars.githubusercontent.com/u/53929148?s=88&v=4",
@@ -1936,6 +1922,20 @@
       "bio": "Australia and New Zealand Banking Group Limited",
       "company": null,
       "created_at": "2019-08-09T05:21:48Z",
+      "total_stars": 0
+    },
+    {
+      "login": "SEEK-Jobs",
+      "name": "SEEK",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1829110?s=88&v=4",
+      "html_url": "https://github.com/SEEK-Jobs",
+      "followers": 298,
+      "following": 0,
+      "public_repos": 0,
+      "location": "Melbourne, Australia",
+      "bio": "Australia's no. 1 jobs, employment, career and recruitment site.",
+      "company": null,
+      "created_at": "2012-06-08T02:17:17Z",
       "total_stars": 0
     },
     {
@@ -2663,6 +2663,25 @@
       "fork": false
     },
     {
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made ent",
+      "stargazers_count": 29739,
+      "forks_count": 3942,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude"
+      ],
+      "owner_login": "lemomo-ai",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
       "full_name": "jarrodwatts/claude-hud",
       "html_url": "https://github.com/jarrodwatts/claude-hud",
       "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
@@ -2678,25 +2697,6 @@
       ],
       "owner_login": "jarrodwatts",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/35651410?s=88&u=a3263c49ee3f22aa26ea85b5b39ff03d949ab24a&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made ent",
-      "stargazers_count": 28433,
-      "forks_count": 3782,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agents",
-        "ai-video",
-        "animation",
-        "canvas",
-        "claude"
-      ],
-      "owner_login": "lemomo-ai",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
       "owner_type": "User",
       "fork": false
     },

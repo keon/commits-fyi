@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "London",
   "slug": "london",
-  "generated_at": "2026-12-13T19:57:32.608Z",
+  "generated_at": "2026-12-14T22:43:07.864Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 429294,
+    "user_followers": 429634,
     "org_followers": 80292,
-    "user_stars": 1172631,
+    "user_stars": 1166580,
     "org_stars": 817987
   },
   "queries": [
@@ -985,20 +985,6 @@
       "total_stars": 6291
     },
     {
-      "login": "davem330",
-      "name": "David S. Miller",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1053866?s=88&u=e7a17fe2fd2d92c6e18e50b0bc6296546267dafb&v=4",
-      "html_url": "https://github.com/davem330",
-      "followers": 1891,
-      "following": 3,
-      "public_repos": 3,
-      "location": "London, UK",
-      "bio": null,
-      "company": "Red Hat Inc.",
-      "created_at": "2011-09-15T17:46:56Z",
-      "total_stars": 107
-    },
-    {
       "login": "nicholasjackson",
       "name": "Nicholas Jackson",
       "avatar_url": "https://avatars.githubusercontent.com/u/773533?s=88&u=c2459d49c16e7052872e8a4968b5be9db6dbf6f5&v=4",
@@ -1011,6 +997,20 @@
       "company": "@hashicorp",
       "created_at": "2011-05-07T07:47:13Z",
       "total_stars": 2776
+    },
+    {
+      "login": "davem330",
+      "name": "David S. Miller",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1053866?s=88&u=e7a17fe2fd2d92c6e18e50b0bc6296546267dafb&v=4",
+      "html_url": "https://github.com/davem330",
+      "followers": 1891,
+      "following": 3,
+      "public_repos": 3,
+      "location": "London, UK",
+      "bio": null,
+      "company": "Red Hat Inc.",
+      "created_at": "2011-09-15T17:46:56Z",
+      "total_stars": 107
     },
     {
       "login": "weavejester",
@@ -1109,6 +1109,20 @@
       "company": null,
       "created_at": "2013-04-27T23:35:02Z",
       "total_stars": 1646
+    },
+    {
+      "login": "temptypo",
+      "name": "typo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
+      "html_url": "https://github.com/temptypo",
+      "followers": 1775,
+      "following": 12927,
+      "public_repos": 0,
+      "location": "SF | London",
+      "bio": "In order to understand recursion, one must first understand recursion.",
+      "company": null,
+      "created_at": "2025-02-23T00:27:15Z",
+      "total_stars": 0
     },
     {
       "login": "vermakhushboo",
@@ -1405,32 +1419,18 @@
       "total_stars": 192
     },
     {
-      "login": "PetarV-",
-      "name": "Petar Veličković",
-      "avatar_url": "https://avatars.githubusercontent.com/u/4183324?s=88&u=ae4598a28980b878c90891ab66e38977feef8c30&v=4",
-      "html_url": "https://github.com/PetarV-",
-      "followers": 1446,
-      "following": 110,
-      "public_repos": 31,
-      "location": "London, UK",
-      "bio": "Senior Staff Research Scientist / Affiliated Lecturer",
-      "company": "Google DeepMind / University of Cambridge",
-      "created_at": "2013-04-17T16:34:55Z",
-      "total_stars": 6443
-    },
-    {
-      "login": "dylanbeattie",
-      "name": "Dylan Beattie",
-      "avatar_url": "https://avatars.githubusercontent.com/u/106178?s=88&u=a9a0fe539bb6511f3247585251dad1dbd2487f6d&v=4",
-      "html_url": "https://github.com/dylanbeattie",
-      "followers": 1438,
-      "following": 21,
-      "public_repos": 144,
-      "location": "London, UK",
-      "bio": "Developer, speaker, musician. Creator of @RockstarLang. C#, JavaScript, SQL, HTTP/REST, distributed systems, 80s rock music, hats, cats, Lego, guitars & travel.",
-      "company": "@ursatile  ",
-      "created_at": "2009-07-17T23:21:39Z",
-      "total_stars": 322
+      "login": "emily-green-developer",
+      "name": "Emily Green",
+      "avatar_url": "https://avatars.githubusercontent.com/u/143986935?s=88&u=c61a937cab86159194a31d7c942ba90922d4691d&v=4",
+      "html_url": "https://github.com/emily-green-developer",
+      "followers": 1449,
+      "following": 1274,
+      "public_repos": 59,
+      "location": "Greater London, England, United Kingdom",
+      "bio": "Senior Software Engineer at Swap",
+      "company": "Swap",
+      "created_at": "2023-09-04T04:40:26Z",
+      "total_stars": 714
     }
   ],
   "orgs": [

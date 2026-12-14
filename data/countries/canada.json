@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Canada",
   "slug": "canada",
-  "generated_at": "2026-12-13T19:59:33.331Z",
+  "generated_at": "2026-12-14T22:45:06.963Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 410993,
     "org_followers": 72374,
     "user_stars": 1075723,
-    "org_stars": 1120032
+    "org_stars": 1120036
   },
   "queries": [
     {
@@ -1729,20 +1729,6 @@
       "total_stars": 0
     },
     {
-      "login": "caido",
-      "name": "Caido",
-      "avatar_url": "https://avatars.githubusercontent.com/u/78991750?s=88&v=4",
-      "html_url": "https://github.com/caido",
-      "followers": 806,
-      "following": 0,
-      "public_repos": 47,
-      "location": "Montreal, Canada",
-      "bio": null,
-      "company": null,
-      "created_at": "2021-02-13T02:00:33Z",
-      "total_stars": 3316
-    },
-    {
       "login": "DevTalles-corp",
       "name": "DevTalles",
       "avatar_url": "https://avatars.githubusercontent.com/u/149187884?s=88&v=4",
@@ -1755,6 +1741,20 @@
       "company": null,
       "created_at": "2023-10-27T15:58:49Z",
       "total_stars": 976
+    },
+    {
+      "login": "caido",
+      "name": "Caido",
+      "avatar_url": "https://avatars.githubusercontent.com/u/78991750?s=88&v=4",
+      "html_url": "https://github.com/caido",
+      "followers": 806,
+      "following": 0,
+      "public_repos": 47,
+      "location": "Montreal, Canada",
+      "bio": null,
+      "company": null,
+      "created_at": "2021-02-13T02:00:33Z",
+      "total_stars": 3316
     },
     {
       "login": "VzBoT3D",
@@ -2443,20 +2443,6 @@
       "total_stars": 6091
     },
     {
-      "login": "meteor",
-      "name": "Meteor",
-      "avatar_url": "https://avatars.githubusercontent.com/u/789528?s=88&v=4",
-      "html_url": "https://github.com/meteor",
-      "followers": 339,
-      "following": 0,
-      "public_repos": 142,
-      "location": "Canada",
-      "bio": null,
-      "company": null,
-      "created_at": "2011-05-15T18:34:06Z",
-      "total_stars": 51087
-    },
-    {
       "login": "clio",
       "name": "Clio",
       "avatar_url": "https://avatars.githubusercontent.com/u/30769?s=88&v=4",
@@ -2469,6 +2455,20 @@
       "company": null,
       "created_at": "2008-10-24T04:38:47Z",
       "total_stars": 509
+    },
+    {
+      "login": "meteor",
+      "name": "Meteor",
+      "avatar_url": "https://avatars.githubusercontent.com/u/789528?s=88&v=4",
+      "html_url": "https://github.com/meteor",
+      "followers": 339,
+      "following": 0,
+      "public_repos": 142,
+      "location": "Canada",
+      "bio": null,
+      "company": null,
+      "created_at": "2011-05-15T18:34:06Z",
+      "total_stars": 51087
     },
     {
       "login": "codewithchris",
@@ -2496,7 +2496,7 @@
       "bio": "search every byte",
       "company": null,
       "created_at": "2023-11-15T14:26:51Z",
-      "total_stars": 650
+      "total_stars": 654
     },
     {
       "login": "Sonarr",

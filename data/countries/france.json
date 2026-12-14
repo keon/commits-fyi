@@ -2,17 +2,17 @@
   "kind": "country",
   "name": "France",
   "slug": "france",
-  "generated_at": "2026-12-13T19:59:25.763Z",
+  "generated_at": "2026-12-14T22:44:54.237Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 334239,
-    "org_followers": 135275,
-    "user_stars": 1371237,
-    "org_stars": 1506587
+    "user_followers": 334184,
+    "org_followers": 135277,
+    "user_stars": 1370644,
+    "org_stars": 1506612
   },
   "queries": [
     {
@@ -1335,20 +1335,6 @@
       "total_stars": 4562
     },
     {
-      "login": "Fryankarangora",
-      "name": "Camille",
-      "avatar_url": "https://avatars.githubusercontent.com/u/143986935?s=88&u=ee84942f1ab74b3039e8cad99a99fbfaf3956556&v=4",
-      "html_url": "https://github.com/Fryankarangora",
-      "followers": 1451,
-      "following": 1274,
-      "public_repos": 58,
-      "location": "Lyon, France",
-      "bio": "Full‑stack dev who loves open‑source, coffee, and turning ideas into clean code.",
-      "company": "Clevercloudmedia",
-      "created_at": "2023-09-04T04:40:26Z",
-      "total_stars": 714
-    },
-    {
       "login": "CorentinTh",
       "name": "Corentin Thomasset",
       "avatar_url": "https://avatars.githubusercontent.com/u/25065347?s=88&u=ddfc8b7812ebc8cbd9245f499e4703bf3165ec31&v=4",
@@ -1431,6 +1417,20 @@
       "company": "Renaud Mercier",
       "created_at": "2023-01-24T17:47:06Z",
       "total_stars": 112
+    },
+    {
+      "login": "Kakise",
+      "name": "Kakise",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18647044?s=88&u=be2d09004989d870eaa9c6285daa8c52f490c3a8&v=4",
+      "html_url": "https://github.com/Kakise",
+      "followers": 1396,
+      "following": 28077,
+      "public_repos": 39,
+      "location": "Paris, France",
+      "bio": "Senior Data Engineer with an unlimited love for cats\r\nC++/Rust/Python",
+      "company": null,
+      "created_at": "2016-04-24T18:32:12Z",
+      "total_stars": 121
     }
   ],
   "orgs": [
@@ -2013,14 +2013,14 @@
       "name": "PHPMailer",
       "avatar_url": "https://avatars.githubusercontent.com/u/3959702?s=88&v=4",
       "html_url": "https://github.com/PHPMailer",
-      "followers": 460,
+      "followers": 461,
       "following": 0,
       "public_repos": 2,
       "location": "France",
       "bio": "The classic email sending library for PHP",
       "company": null,
       "created_at": "2013-03-25T01:34:52Z",
-      "total_stars": 22370
+      "total_stars": 22371
     },
     {
       "login": "pyannote",
@@ -2527,6 +2527,20 @@
       "total_stars": 962
     },
     {
+      "login": "Giskard-AI",
+      "name": "Giskard",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71782571?s=88&v=4",
+      "html_url": "https://github.com/Giskard-AI",
+      "followers": 285,
+      "following": 0,
+      "public_repos": 33,
+      "location": "France",
+      "bio": "Protect your company against quality & security issues in AI systems.",
+      "company": null,
+      "created_at": "2020-09-23T16:38:31Z",
+      "total_stars": 6419
+    },
+    {
       "login": "cnumr",
       "name": "Collectif Conception Numérique Responsable",
       "avatar_url": "https://avatars.githubusercontent.com/u/52161143?s=88&v=4",
@@ -2539,20 +2553,6 @@
       "company": null,
       "created_at": "2019-06-24T11:25:15Z",
       "total_stars": 1017
-    },
-    {
-      "login": "Giskard-AI",
-      "name": "Giskard",
-      "avatar_url": "https://avatars.githubusercontent.com/u/71782571?s=88&v=4",
-      "html_url": "https://github.com/Giskard-AI",
-      "followers": 284,
-      "following": 0,
-      "public_repos": 33,
-      "location": "France",
-      "bio": "Protect your company against quality & security issues in AI systems.",
-      "company": null,
-      "created_at": "2020-09-23T16:38:31Z",
-      "total_stars": 6395
     }
   ],
   "repos": [
@@ -3015,8 +3015,8 @@
       "full_name": "PHPMailer/PHPMailer",
       "html_url": "https://github.com/PHPMailer/PHPMailer",
       "description": "The classic email sending library for PHP",
-      "stargazers_count": 22360,
-      "forks_count": 9749,
+      "stargazers_count": 22361,
+      "forks_count": 9807,
       "language": "PHP",
       "topics": [
         "php",

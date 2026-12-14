@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Amsterdam",
   "slug": "amsterdam",
-  "generated_at": "2026-12-13T19:58:22.463Z",
+  "generated_at": "2026-12-14T22:43:52.447Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -1687,20 +1687,6 @@
       "total_stars": 1465
     },
     {
-      "login": "cwida",
-      "name": "CWI Database Architectures Group",
-      "avatar_url": "https://avatars.githubusercontent.com/u/40605326?s=88&v=4",
-      "html_url": "https://github.com/cwida",
-      "followers": 210,
-      "following": 0,
-      "public_repos": 34,
-      "location": "Amsterdam, The Netherlands",
-      "bio": null,
-      "company": null,
-      "created_at": "2018-06-26T15:03:32Z",
-      "total_stars": 2662
-    },
-    {
       "login": "mollie",
       "name": "Mollie",
       "avatar_url": "https://avatars.githubusercontent.com/u/1327170?s=88&v=4",
@@ -1713,6 +1699,20 @@
       "company": null,
       "created_at": "2012-01-13T08:40:24Z",
       "total_stars": 2499
+    },
+    {
+      "login": "cwida",
+      "name": "CWI Database Architectures Group",
+      "avatar_url": "https://avatars.githubusercontent.com/u/40605326?s=88&v=4",
+      "html_url": "https://github.com/cwida",
+      "followers": 210,
+      "following": 0,
+      "public_repos": 34,
+      "location": "Amsterdam, The Netherlands",
+      "bio": null,
+      "company": null,
+      "created_at": "2018-06-26T15:03:32Z",
+      "total_stars": 2662
     },
     {
       "login": "ContainerSolutions",
@@ -2009,20 +2009,6 @@
       "total_stars": 147
     },
     {
-      "login": "bakkenbaeck",
-      "name": "Bakken & Bæck",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2485680?s=88&v=4",
-      "html_url": "https://github.com/bakkenbaeck",
-      "followers": 92,
-      "following": 0,
-      "public_repos": 54,
-      "location": "Oslo, Amsterdam and Bonn",
-      "bio": "We invent, build and launch products and ventures for startups, established companies and ourselves.",
-      "company": null,
-      "created_at": "2012-10-04T10:34:58Z",
-      "total_stars": 824
-    },
-    {
       "login": "bunq",
       "name": "bunq",
       "avatar_url": "https://avatars.githubusercontent.com/u/1984681?s=88&v=4",
@@ -2035,6 +2021,20 @@
       "company": null,
       "created_at": "2012-07-16T14:10:37Z",
       "total_stars": 442
+    },
+    {
+      "login": "bakkenbaeck",
+      "name": "Bakken & Bæck",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2485680?s=88&v=4",
+      "html_url": "https://github.com/bakkenbaeck",
+      "followers": 92,
+      "following": 0,
+      "public_repos": 54,
+      "location": "Oslo, Amsterdam and Bonn",
+      "bio": "We invent, build and launch products and ventures for startups, established companies and ourselves.",
+      "company": null,
+      "created_at": "2012-10-04T10:34:58Z",
+      "total_stars": 824
     },
     {
       "login": "metrico",
@@ -3141,8 +3141,8 @@
       "full_name": "erikdubbelboer/phpRedisAdmin",
       "html_url": "https://github.com/erikdubbelboer/phpRedisAdmin",
       "description": "Simple web interface to manage Redis databases.",
-      "stargazers_count": 3176,
-      "forks_count": 664,
+      "stargazers_count": 3175,
+      "forks_count": 663,
       "language": "PHP",
       "topics": [
         "redis",

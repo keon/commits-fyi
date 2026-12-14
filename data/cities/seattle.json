@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Seattle",
   "slug": "seattle",
-  "generated_at": "2026-12-13T19:57:29.832Z",
+  "generated_at": "2026-12-14T22:43:01.721Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 361305,
+    "user_followers": 361472,
     "org_followers": 268386,
-    "user_stars": 920904,
+    "user_stars": 921471,
     "org_stars": 2810929
   },
   "queries": [
@@ -849,7 +849,7 @@
       "name": "Nicky",
       "avatar_url": "https://avatars.githubusercontent.com/u/133392337?s=88&u=d9ee3a4adf72d9413124b64673ab30c617c5dcfd&v=4",
       "html_url": "https://github.com/deathblock",
-      "followers": 1776,
+      "followers": 1771,
       "following": 1583,
       "public_repos": 60,
       "location": "Seattle, United States",
@@ -1083,6 +1083,20 @@
       "total_stars": 10381
     },
     {
+      "login": "programmerbnd",
+      "name": "Michael",
+      "avatar_url": "https://avatars.githubusercontent.com/u/219093509?s=88&u=ad1fba7f3fdc1429f194b6bb14245d76bc7b19af&v=4",
+      "html_url": "https://github.com/programmerbnd",
+      "followers": 1427,
+      "following": 1328,
+      "public_repos": 43,
+      "location": "Seattle, United States",
+      "bio": "Full-stack dev who loves React, Rust, and contributing to open source in my spare time.",
+      "company": "Adsbynimbus",
+      "created_at": "2025-07-03T07:02:15Z",
+      "total_stars": 592
+    },
+    {
       "login": "tpn",
       "name": "Trent Nelson",
       "avatar_url": "https://avatars.githubusercontent.com/u/629986?s=88&u=a4bf017f389eb07e5f9fc588711e7d14e032ad9e&v=4",
@@ -1293,20 +1307,6 @@
       "total_stars": 481
     },
     {
-      "login": "thejesh23",
-      "name": "Thejesh",
-      "avatar_url": "https://avatars.githubusercontent.com/u/35212698?s=88&u=6db90cfff4ece426fb6d064826b4320b1edbe0b1&v=4",
-      "html_url": "https://github.com/thejesh23",
-      "followers": 1307,
-      "following": 181,
-      "public_repos": 12,
-      "location": "Seattle , WA",
-      "bio": "Software Engineer at Microsoft · CPython contributor · Writing git log --ai on Substack",
-      "company": "Microsoft",
-      "created_at": "2018-01-08T05:50:20Z",
-      "total_stars": 146
-    },
-    {
       "login": "piiswrong",
       "name": "Eric Junyuan Xie",
       "avatar_url": "https://avatars.githubusercontent.com/u/568948?s=88&u=e1d82e0ff6c7206ea6000223ebfc488b94b31a9c&v=4",
@@ -1333,6 +1333,20 @@
       "company": "@Microsoft @Visual-Studio-Code",
       "created_at": "2012-10-24T22:45:31Z",
       "total_stars": 377
+    },
+    {
+      "login": "thejesh23",
+      "name": "Thejesh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35212698?s=88&u=6db90cfff4ece426fb6d064826b4320b1edbe0b1&v=4",
+      "html_url": "https://github.com/thejesh23",
+      "followers": 1304,
+      "following": 179,
+      "public_repos": 16,
+      "location": "Seattle , WA",
+      "bio": "Software Engineer at Microsoft · CPython contributor · Writing git log --ai on Substack . Created sigdrift ",
+      "company": "Microsoft",
+      "created_at": "2018-01-08T05:50:20Z",
+      "total_stars": 151
     },
     {
       "login": "bashmohandes",
@@ -1375,20 +1389,6 @@
       "company": "Microsoft",
       "created_at": "2013-02-25T17:55:16Z",
       "total_stars": 4878
-    },
-    {
-      "login": "programmerbnd",
-      "name": "Michael",
-      "avatar_url": "https://avatars.githubusercontent.com/u/219093509?s=88&u=ad1fba7f3fdc1429f194b6bb14245d76bc7b19af&v=4",
-      "html_url": "https://github.com/programmerbnd",
-      "followers": 1252,
-      "following": 7726,
-      "public_repos": 43,
-      "location": "Seattle, United States",
-      "bio": "Full-stack dev who loves React, Rust, and contributing to open source in my spare time.",
-      "company": "Adsbynimbus",
-      "created_at": "2025-07-03T07:02:15Z",
-      "total_stars": 30
     },
     {
       "login": "bterlson",
@@ -2163,20 +2163,6 @@
       "total_stars": 2871
     },
     {
-      "login": "xunit",
-      "name": "xUnit.net",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2092016?s=88&v=4",
-      "html_url": "https://github.com/xunit",
-      "followers": 177,
-      "following": 0,
-      "public_repos": 19,
-      "location": "Seattle, WA",
-      "bio": "Projects of (and related to) xUnit.net",
-      "company": null,
-      "created_at": "2012-08-03T22:11:52Z",
-      "total_stars": 5761
-    },
-    {
       "login": "ihmeuw",
       "name": "Institute for Health Metrics and Evaluation",
       "avatar_url": "https://avatars.githubusercontent.com/u/4683173?s=88&v=4",
@@ -2189,6 +2175,20 @@
       "company": null,
       "created_at": "2013-06-12T21:27:03Z",
       "total_stars": 599
+    },
+    {
+      "login": "xunit",
+      "name": "xUnit.net",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2092016?s=88&v=4",
+      "html_url": "https://github.com/xunit",
+      "followers": 177,
+      "following": 0,
+      "public_repos": 19,
+      "location": "Seattle, WA",
+      "bio": "Projects of (and related to) xUnit.net",
+      "company": null,
+      "created_at": "2012-08-03T22:11:52Z",
+      "total_stars": 5761
     },
     {
       "login": "FredHutch",
@@ -2527,20 +2527,6 @@
       "total_stars": 0
     },
     {
-      "login": "Qumulo",
-      "name": "Qumulo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12192274?s=88&v=4",
-      "html_url": "https://github.com/Qumulo",
-      "followers": 97,
-      "following": 0,
-      "public_repos": 43,
-      "location": "Seattle, WA",
-      "bio": "Open source applications using the Qumulo Core API.",
-      "company": null,
-      "created_at": "2015-04-30T22:29:45Z",
-      "total_stars": 121
-    },
-    {
       "login": "Apptio-PNE",
       "name": "Apptio P&E",
       "avatar_url": "https://avatars.githubusercontent.com/u/73858683?s=88&v=4",
@@ -2553,6 +2539,20 @@
       "company": null,
       "created_at": "2020-11-02T22:58:34Z",
       "total_stars": 0
+    },
+    {
+      "login": "Qumulo",
+      "name": "Qumulo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12192274?s=88&v=4",
+      "html_url": "https://github.com/Qumulo",
+      "followers": 97,
+      "following": 0,
+      "public_repos": 43,
+      "location": "Seattle, WA",
+      "bio": "Open source applications using the Qumulo Core API.",
+      "company": null,
+      "created_at": "2015-04-30T22:29:45Z",
+      "total_stars": 121
     }
   ],
   "repos": [
