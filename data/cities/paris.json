@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Paris",
   "slug": "paris",
-  "generated_at": "2026-12-16T01:17:13.427Z",
+  "generated_at": "2026-12-16T16:00:20.804Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -2527,20 +2527,6 @@
       "total_stars": 583
     },
     {
-      "login": "CEA-LIST",
-      "name": "CEA-List",
-      "avatar_url": "https://avatars.githubusercontent.com/u/24958773?s=88&v=4",
-      "html_url": "https://github.com/CEA-LIST",
-      "followers": 93,
-      "following": 0,
-      "public_repos": 88,
-      "location": "CEA Paris-Saclay - Nano-Innov",
-      "bio": "Smart digital systems for Artificial intelligence, Factory of the Future and Digital Trust",
-      "company": null,
-      "created_at": "2017-01-06T12:50:46Z",
-      "total_stars": 1013
-    },
-    {
       "login": "apt-42",
       "name": "APT42",
       "avatar_url": "https://avatars.githubusercontent.com/u/74462391?s=88&v=4",
@@ -2553,6 +2539,20 @@
       "company": null,
       "created_at": "2020-11-14T15:44:20Z",
       "total_stars": 180
+    },
+    {
+      "login": "CEA-LIST",
+      "name": "CEA-List",
+      "avatar_url": "https://avatars.githubusercontent.com/u/24958773?s=88&v=4",
+      "html_url": "https://github.com/CEA-LIST",
+      "followers": 93,
+      "following": 0,
+      "public_repos": 88,
+      "location": "CEA Paris-Saclay - Nano-Innov",
+      "bio": "Smart digital systems for Artificial intelligence, Factory of the Future and Digital Trust",
+      "company": null,
+      "created_at": "2017-01-06T12:50:46Z",
+      "total_stars": 1013
     }
   ],
   "repos": [
@@ -3051,6 +3051,25 @@
       "fork": false
     },
     {
+      "full_name": "walidboulanouar/freefall",
+      "html_url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stargazers_count": 15585,
+      "forks_count": 2762,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm"
+      ],
+      "owner_login": "walidboulanouar",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/72222865?s=88&u=05fdc78dfc064de77ab5d435b409378ce9194113&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
       "full_name": "gvergnaud/ts-pattern",
       "html_url": "https://github.com/gvergnaud/ts-pattern",
       "description": "🎨 The exhaustive Pattern Matching library for TypeScript, with smart type inference.",
@@ -3400,24 +3419,6 @@
       ],
       "owner_login": "florent37",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/5754972?s=88&u=146792677acad27984a3ac7c16bf66e1c4af9269&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "teh-cmc/go-internals",
-      "html_url": "https://github.com/teh-cmc/go-internals",
-      "description": "A book about the internals of the Go programming language.",
-      "stargazers_count": 7941,
-      "forks_count": 350,
-      "language": "Go",
-      "topics": [
-        "golang",
-        "go",
-        "internals",
-        "book"
-      ],
-      "owner_login": "teh-cmc",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/2910679?s=88&u=21549b9a01e9e644a422f9c2dc62cd3b37a83eaf&v=4",
       "owner_type": "User",
       "fork": false
     }
