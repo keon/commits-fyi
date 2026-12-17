@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "New York",
   "slug": "new-york",
-  "generated_at": "2026-12-16T15:59:27.656Z",
+  "generated_at": "2026-12-17T11:42:09.180Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 550498,
-    "org_followers": 147133,
+    "org_followers": 147245,
     "user_stars": 1992378,
-    "org_stars": 1618854
+    "org_stars": 1618684
   },
   "queries": [
     {
@@ -1405,20 +1405,6 @@
       "total_stars": 4286
     },
     {
-      "login": "xingyizhou",
-      "name": "Xingyi Zhou",
-      "avatar_url": "https://avatars.githubusercontent.com/u/8860935?s=88&u=9f25b466be7ad5400f63b47c91e59b2f84e2208d&v=4",
-      "html_url": "https://github.com/xingyizhou",
-      "followers": 1959,
-      "following": 128,
-      "public_repos": 16,
-      "location": "New York",
-      "bio": "Scientist at AMI Labs",
-      "company": "AMI Labs",
-      "created_at": "2014-09-22T12:22:05Z",
-      "total_stars": 14344
-    },
-    {
       "login": "mar-antaya",
       "name": "Mariana Antaya",
       "avatar_url": "https://avatars.githubusercontent.com/u/181134073?s=88&u=785d4ab9b3d73f8a2b0740b72d1ee725ff7f72bb&v=4",
@@ -1431,6 +1417,20 @@
       "company": null,
       "created_at": "2024-09-10T16:31:24Z",
       "total_stars": 1327
+    },
+    {
+      "login": "xingyizhou",
+      "name": "Xingyi Zhou",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8860935?s=88&u=9f25b466be7ad5400f63b47c91e59b2f84e2208d&v=4",
+      "html_url": "https://github.com/xingyizhou",
+      "followers": 1959,
+      "following": 128,
+      "public_repos": 16,
+      "location": "New York",
+      "bio": "Scientist at AMI Labs",
+      "company": "AMI Labs",
+      "created_at": "2014-09-22T12:22:05Z",
+      "total_stars": 14344
     }
   ],
   "orgs": [
@@ -2233,6 +2233,20 @@
       "total_stars": 7394
     },
     {
+      "login": "osirislab",
+      "name": "OSIRIS Lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3587270?s=88&v=4",
+      "html_url": "https://github.com/osirislab",
+      "followers": 318,
+      "following": 0,
+      "public_repos": 33,
+      "location": "370 Jay Street, Brooklyn, NY 11201",
+      "bio": "Offensive Security Incident Response and Internet Security Lab of NYU Tandon School of Engineering",
+      "company": null,
+      "created_at": "2013-02-13T19:12:01Z",
+      "total_stars": 99
+    },
+    {
       "login": "datakind",
       "name": "DataKind",
       "avatar_url": "https://avatars.githubusercontent.com/u/1133243?s=88&v=4",
@@ -2539,20 +2553,6 @@
       "company": null,
       "created_at": "2019-09-12T22:39:21Z",
       "total_stars": 5916
-    },
-    {
-      "login": "flatiron-school",
-      "name": "Flatiron School",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2180076?s=88&v=4",
-      "html_url": "https://github.com/flatiron-school",
-      "followers": 206,
-      "following": 0,
-      "public_repos": 791,
-      "location": "NYC",
-      "bio": null,
-      "company": null,
-      "created_at": "2012-08-19T21:46:14Z",
-      "total_stars": 269
     }
   ],
   "repos": [

@@ -2,17 +2,17 @@
   "kind": "country",
   "name": "France",
   "slug": "france",
-  "generated_at": "2026-12-16T16:01:21.850Z",
+  "generated_at": "2026-12-17T11:44:04.755Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 334318,
+    "user_followers": 335730,
     "org_followers": 135490,
-    "user_stars": 1374819,
-    "org_stars": 1508843
+    "user_stars": 1420847,
+    "org_stars": 1510424
   },
   "queries": [
     {
@@ -507,6 +507,20 @@
       "company": "@docker",
       "created_at": "2012-07-10T18:54:34Z",
       "total_stars": 20991
+    },
+    {
+      "login": "LeCoupa",
+      "name": "Julien Le Coupanec",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1658644?s=88&u=215b66e32216cb43bfd94a690eb8a0f96518bbd7&v=4",
+      "html_url": "https://github.com/LeCoupa",
+      "followers": 2806,
+      "following": 176,
+      "public_repos": 8,
+      "location": "Orléans, France.",
+      "bio": "#JavaScript #TypeScript #Node #Nuxt #Vue #Adonis #Jest #Tailwind #Puppeteer #Elastic #Capacitor #Docker #Dokploy #Temporal",
+      "company": "@TheCompaniesAPI",
+      "created_at": "2012-04-19T09:37:07Z",
+      "total_stars": 48817
     },
     {
       "login": "4ian",
@@ -1417,20 +1431,6 @@
       "company": null,
       "created_at": "2013-11-08T20:54:50Z",
       "total_stars": 3234
-    },
-    {
-      "login": "sdeleuze",
-      "name": "Sébastien Deleuze",
-      "avatar_url": "https://avatars.githubusercontent.com/u/141109?s=88&u=2c3c96eb7c44a666ecc9d8e124e4948101b6aa56&v=4",
-      "html_url": "https://github.com/sdeleuze",
-      "followers": 1394,
-      "following": 9,
-      "public_repos": 70,
-      "location": "Lyon",
-      "bio": "Spring AI/Framework @ Broadcom, WebAssembly since 2016.",
-      "company": "Broadcom",
-      "created_at": "2009-10-17T21:06:45Z",
-      "total_stars": 2789
     }
   ],
   "orgs": [
@@ -2079,20 +2079,6 @@
       "total_stars": 1721
     },
     {
-      "login": "INRIA",
-      "name": "Inria",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2951919?s=88&v=4",
-      "html_url": "https://github.com/INRIA",
-      "followers": 416,
-      "following": 0,
-      "public_repos": 27,
-      "location": "France",
-      "bio": "National Institute for Research in Digital Science and Technology",
-      "company": null,
-      "created_at": "2012-12-03T13:03:05Z",
-      "total_stars": 4037
-    },
-    {
       "login": "marmelab",
       "name": "marmelab",
       "avatar_url": "https://avatars.githubusercontent.com/u/3116319?s=88&v=4",
@@ -2105,6 +2091,20 @@
       "company": null,
       "created_at": "2012-12-24T14:24:21Z",
       "total_stars": 57080
+    },
+    {
+      "login": "INRIA",
+      "name": "Inria",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2951919?s=88&v=4",
+      "html_url": "https://github.com/INRIA",
+      "followers": 416,
+      "following": 0,
+      "public_repos": 27,
+      "location": "France",
+      "bio": "National Institute for Research in Digital Science and Technology",
+      "company": null,
+      "created_at": "2012-12-03T13:03:05Z",
+      "total_stars": 4037
     },
     {
       "login": "Sync-in",
@@ -2471,20 +2471,6 @@
       "total_stars": 766
     },
     {
-      "login": "IGNF",
-      "name": "Institut National de l'Information Géographique et Forestière",
-      "avatar_url": "https://avatars.githubusercontent.com/u/7152524?s=88&v=4",
-      "html_url": "https://github.com/IGNF",
-      "followers": 297,
-      "following": 0,
-      "public_repos": 202,
-      "location": "Saint Mandé, France",
-      "bio": "Accompagne les politiques publiques en produisant des bases de données d’information géographique et des outils numériques. @iTowns, @rok4, @micmacign ...",
-      "company": null,
-      "created_at": "2014-04-03T16:36:07Z",
-      "total_stars": 1237
-    },
-    {
       "login": "ThePorgs",
       "name": "Exegol",
       "avatar_url": "https://avatars.githubusercontent.com/u/119009827?s=88&v=4",
@@ -2497,6 +2483,20 @@
       "company": null,
       "created_at": "2022-11-24T19:41:00Z",
       "total_stars": 3451
+    },
+    {
+      "login": "IGNF",
+      "name": "Institut National de l'Information Géographique et Forestière",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7152524?s=88&v=4",
+      "html_url": "https://github.com/IGNF",
+      "followers": 297,
+      "following": 0,
+      "public_repos": 202,
+      "location": "Saint Mandé, France",
+      "bio": "Accompagne les politiques publiques en produisant des bases de données d’information géographique et des outils numériques. @iTowns, @rok4, @micmacign ...",
+      "company": null,
+      "created_at": "2014-04-03T16:36:07Z",
+      "total_stars": 1237
     },
     {
       "login": "InseeFrLab",
@@ -2541,18 +2541,18 @@
       "total_stars": 6419
     },
     {
-      "login": "cnumr",
-      "name": "Collectif Conception Numérique Responsable",
-      "avatar_url": "https://avatars.githubusercontent.com/u/52161143?s=88&v=4",
-      "html_url": "https://github.com/cnumr",
+      "login": "datagouv",
+      "name": "data.gouv.fr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/66628206?s=88&v=4",
+      "html_url": "https://github.com/datagouv",
       "followers": 284,
       "following": 0,
-      "public_repos": 26,
+      "public_repos": 79,
       "location": "France",
-      "bio": null,
+      "bio": "Dépôts de code de l'équipe datagouv",
       "company": null,
-      "created_at": "2019-06-24T11:25:15Z",
-      "total_stars": 1017
+      "created_at": "2020-06-08T13:36:44Z",
+      "total_stars": 2598
     }
   ],
   "repos": [
@@ -2703,6 +2703,25 @@
       ],
       "owner_login": "luongnv89",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/3288457?s=88&u=a6493eedf171bb49cdff32c07991c31d70926ab7&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
+      "full_name": "LeCoupa/awesome-cheatsheets",
+      "html_url": "https://github.com/LeCoupa/awesome-cheatsheets",
+      "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know ",
+      "stargazers_count": 46781,
+      "forks_count": 6670,
+      "language": "JavaScript",
+      "topics": [
+        "cheatsheets",
+        "javascript",
+        "bash",
+        "nodejs",
+        "cheatsheet"
+      ],
+      "owner_login": "LeCoupa",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/1658644?s=88&u=215b66e32216cb43bfd94a690eb8a0f96518bbd7&v=4",
       "owner_type": "User",
       "fork": false
     },
@@ -3395,23 +3414,6 @@
       "owner_login": "pollen-robotics",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/19241070?s=88&v=4",
       "owner_type": "Organization",
-      "fork": false
-    },
-    {
-      "full_name": "FaridSafi/react-native-gifted-chat",
-      "html_url": "https://github.com/FaridSafi/react-native-gifted-chat",
-      "description": "💬 The most complete chat UI for React Native",
-      "stargazers_count": 14454,
-      "forks_count": 3559,
-      "language": "TypeScript",
-      "topics": [
-        "react-native",
-        "chat",
-        "component"
-      ],
-      "owner_login": "FaridSafi",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/388375?s=88&u=a10567f0c2ae0b6a68a4d590c8fbdd40851a7d59&v=4",
-      "owner_type": "User",
       "fork": false
     }
   ]
