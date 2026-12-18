@@ -2,16 +2,16 @@
   "kind": "country",
   "name": "Australia",
   "slug": "australia",
-  "generated_at": "2026-12-17T11:44:12.535Z",
+  "generated_at": "2026-12-18T11:23:24.292Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 256886,
+    "user_followers": 256941,
     "org_followers": 40823,
-    "user_stars": 996033,
+    "user_stars": 997082,
     "org_stars": 516843
   },
   "queries": [
@@ -775,6 +775,20 @@
       "total_stars": 6168
     },
     {
+      "login": "lemomo-ai",
+      "name": "Lemomo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
+      "html_url": "https://github.com/lemomo-ai",
+      "followers": 1572,
+      "following": 1,
+      "public_repos": 8,
+      "location": "Australia",
+      "bio": "Indie dev stress-testing the AI hype. ",
+      "company": null,
+      "created_at": "2022-01-11T06:41:03Z",
+      "total_stars": 32220
+    },
+    {
       "login": "jarrodwatts",
       "name": "Jarrod Watts",
       "avatar_url": "https://avatars.githubusercontent.com/u/35651410?s=88&u=a3263c49ee3f22aa26ea85b5b39ff03d949ab24a&v=4",
@@ -829,20 +843,6 @@
       "company": null,
       "created_at": "2012-10-17T04:51:27Z",
       "total_stars": 964
-    },
-    {
-      "login": "lemomo-ai",
-      "name": "Lemomo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
-      "html_url": "https://github.com/lemomo-ai",
-      "followers": 1517,
-      "following": 1,
-      "public_repos": 8,
-      "location": "Australia",
-      "bio": "Indie dev stress-testing the AI hype. ",
-      "company": null,
-      "created_at": "2022-01-11T06:41:03Z",
-      "total_stars": 31171
     },
     {
       "login": "JayZeeDesign",
@@ -2644,6 +2644,25 @@
       "fork": false
     },
     {
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made ent",
+      "stargazers_count": 30737,
+      "forks_count": 4097,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude"
+      ],
+      "owner_login": "lemomo-ai",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
       "full_name": "authelia/authelia",
       "html_url": "https://github.com/authelia/authelia",
       "description": "The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.",
@@ -2660,25 +2679,6 @@
       "owner_login": "authelia",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/59122411?s=88&v=4",
       "owner_type": "Organization",
-      "fork": false
-    },
-    {
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made ent",
-      "stargazers_count": 29739,
-      "forks_count": 3942,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agents",
-        "ai-video",
-        "animation",
-        "canvas",
-        "claude"
-      ],
-      "owner_login": "lemomo-ai",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/97503247?s=88&u=d0fa90a68137546c113bd1ae4e16508b56860b69&v=4",
-      "owner_type": "User",
       "fork": false
     },
     {

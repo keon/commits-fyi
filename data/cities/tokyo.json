@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Tokyo",
   "slug": "tokyo",
-  "generated_at": "2026-12-17T11:43:04.888Z",
+  "generated_at": "2026-12-18T11:22:06.101Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 222225,
+    "user_followers": 222309,
     "org_followers": 23808,
-    "user_stars": 975397,
+    "user_stars": 976767,
     "org_stars": 327345
   },
   "queries": [
@@ -1101,7 +1101,7 @@
       "name": "Jason Yu",
       "avatar_url": "https://avatars.githubusercontent.com/u/8282020?s=88&u=4534496f3f9a7dff4c4df843e97429c74668613d&v=4",
       "html_url": "https://github.com/Becavalier",
-      "followers": 1077,
+      "followers": 1075,
       "following": 95,
       "public_repos": 62,
       "location": "Japan, Tokyo",
@@ -1321,6 +1321,20 @@
       "total_stars": 52
     },
     {
+      "login": "100yenadmin",
+      "name": "EVA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/239388517?s=88&u=8c3e19ab9692ad8de258a2da780decb5dbccb7ed&v=4",
+      "html_url": "https://github.com/100yenadmin",
+      "followers": 952,
+      "following": 17,
+      "public_repos": 15,
+      "location": "Tokyo",
+      "bio": "Lead Engineer @electricsheephq ⚡️🐑",
+      "company": "@electricsheephq ",
+      "created_at": "2025-10-21T15:29:03Z",
+      "total_stars": 2135
+    },
+    {
       "login": "nuta",
       "name": "Seiya Nuta",
       "avatar_url": "https://avatars.githubusercontent.com/u/5053714?s=88&u=c855dbf916188578cecedf8b81497af1d64bf6b1&v=4",
@@ -1417,20 +1431,6 @@
       "company": null,
       "created_at": "2012-11-15T02:39:39Z",
       "total_stars": 17522
-    },
-    {
-      "login": "xuwei-k",
-      "name": "kenji yoshida",
-      "avatar_url": "https://avatars.githubusercontent.com/u/389787?s=88&u=22e5eca939aaa26cb191c9ec03b328945f97c8ac&v=4",
-      "html_url": "https://github.com/xuwei-k",
-      "followers": 866,
-      "following": 653,
-      "public_repos": 291,
-      "location": "Tokyo",
-      "bio": "\r\n@wartremover \r\n@scalaz\r\n@scalaprops\r\n@msgpack4z \r\n@argonaut-io \r\n@scalikejdbc \r\n@unfiltered ",
-      "company": null,
-      "created_at": "2010-09-06T19:51:07Z",
-      "total_stars": 765
     }
   ],
   "orgs": [
@@ -2471,20 +2471,6 @@
       "total_stars": 556
     },
     {
-      "login": "generalized-intelligence",
-      "name": "Generalized Intelligence",
-      "avatar_url": "https://avatars.githubusercontent.com/u/47132835?s=88&v=4",
-      "html_url": "https://github.com/generalized-intelligence",
-      "followers": 49,
-      "following": 0,
-      "public_repos": 10,
-      "location": "Beijing/Shenzhen/Tokyo/Waterloo",
-      "bio": null,
-      "company": null,
-      "created_at": "2019-01-29T04:30:28Z",
-      "total_stars": 2273
-    },
-    {
       "login": "pcae",
       "name": "パーソルキャリア株式会社",
       "avatar_url": "https://avatars.githubusercontent.com/u/42568647?s=88&v=4",
@@ -2497,6 +2483,20 @@
       "company": null,
       "created_at": "2018-08-21T07:42:56Z",
       "total_stars": 0
+    },
+    {
+      "login": "generalized-intelligence",
+      "name": "Generalized Intelligence",
+      "avatar_url": "https://avatars.githubusercontent.com/u/47132835?s=88&v=4",
+      "html_url": "https://github.com/generalized-intelligence",
+      "followers": 49,
+      "following": 0,
+      "public_repos": 10,
+      "location": "Beijing/Shenzhen/Tokyo/Waterloo",
+      "bio": null,
+      "company": null,
+      "created_at": "2019-01-29T04:30:28Z",
+      "total_stars": 2273
     },
     {
       "login": "KarpelesLab",

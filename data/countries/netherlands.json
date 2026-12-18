@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Netherlands",
   "slug": "netherlands",
-  "generated_at": "2026-12-17T11:44:05.681Z",
+  "generated_at": "2026-12-18T11:23:06.732Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 256298,
-    "org_followers": 55468,
+    "org_followers": 55479,
     "user_stars": 960978,
-    "org_stars": 589588
+    "org_stars": 589629
   },
   "queries": [
     {
@@ -299,20 +299,6 @@
       "total_stars": 3236
     },
     {
-      "login": "SamyPesse",
-      "name": "Samy Pessé",
-      "avatar_url": "https://avatars.githubusercontent.com/u/845425?s=88&u=e91b5f83389302c9df0fff0b79c5510ba79f9028&v=4",
-      "html_url": "https://github.com/SamyPesse",
-      "followers": 3158,
-      "following": 1,
-      "public_repos": 60,
-      "location": "Amsterdam",
-      "bio": "Founder of @GitbookIO ",
-      "company": "GitBook",
-      "created_at": "2011-06-12T16:59:55Z",
-      "total_stars": 26979
-    },
-    {
       "login": "daveebbelaar",
       "name": "Dave Ebbelaar",
       "avatar_url": "https://avatars.githubusercontent.com/u/34709402?s=88&u=33b4a95e07da49647356a36b606a637160f68351&v=4",
@@ -325,6 +311,20 @@
       "company": "@datalumina",
       "created_at": "2017-12-20T10:08:40Z",
       "total_stars": 11347
+    },
+    {
+      "login": "SamyPesse",
+      "name": "Samy Pessé",
+      "avatar_url": "https://avatars.githubusercontent.com/u/845425?s=88&u=e91b5f83389302c9df0fff0b79c5510ba79f9028&v=4",
+      "html_url": "https://github.com/SamyPesse",
+      "followers": 3158,
+      "following": 1,
+      "public_repos": 60,
+      "location": "Amsterdam",
+      "bio": "Founder of @GitbookIO ",
+      "company": "GitBook",
+      "created_at": "2011-06-12T16:59:55Z",
+      "total_stars": 26979
     },
     {
       "login": "siddharthkp",
@@ -1715,20 +1715,6 @@
       "total_stars": 42008
     },
     {
-      "login": "fox-it",
-      "name": "Fox-IT",
-      "avatar_url": "https://avatars.githubusercontent.com/u/468621?s=88&v=4",
-      "html_url": "https://github.com/fox-it",
-      "followers": 411,
-      "following": 0,
-      "public_repos": 90,
-      "location": "Netherlands",
-      "bio": "Part of NCC Group",
-      "company": null,
-      "created_at": "2010-11-05T09:23:27Z",
-      "total_stars": 6176
-    },
-    {
       "login": "ing-bank",
       "name": "ING Bank",
       "avatar_url": "https://avatars.githubusercontent.com/u/13854005?s=88&v=4",
@@ -1741,6 +1727,20 @@
       "company": null,
       "created_at": "2015-08-18T15:31:19Z",
       "total_stars": 4951
+    },
+    {
+      "login": "fox-it",
+      "name": "Fox-IT",
+      "avatar_url": "https://avatars.githubusercontent.com/u/468621?s=88&v=4",
+      "html_url": "https://github.com/fox-it",
+      "followers": 411,
+      "following": 0,
+      "public_repos": 90,
+      "location": "Netherlands",
+      "bio": "Part of NCC Group",
+      "company": null,
+      "created_at": "2010-11-05T09:23:27Z",
+      "total_stars": 6176
     },
     {
       "login": "HackYourFuture",
@@ -2401,6 +2401,20 @@
       "total_stars": 389
     },
     {
+      "login": "Apps2Samsung",
+      "name": "Apps2Samsung",
+      "avatar_url": "https://avatars.githubusercontent.com/u/253723308?s=88&v=4",
+      "html_url": "https://github.com/Apps2Samsung",
+      "followers": 201,
+      "following": 0,
+      "public_repos": 11,
+      "location": "Netherlands",
+      "bio": "Sideload your app to your Samsung devices with ease",
+      "company": null,
+      "created_at": "2026-01-08T13:09:49Z",
+      "total_stars": 3527
+    },
+    {
       "login": "projectlombok",
       "name": "Project Lombok",
       "avatar_url": "https://avatars.githubusercontent.com/u/45949248?s=88&v=4",
@@ -2441,20 +2455,6 @@
       "company": null,
       "created_at": "2021-11-19T11:23:30Z",
       "total_stars": 349
-    },
-    {
-      "login": "Apps2Samsung",
-      "name": "Apps2Samsung",
-      "avatar_url": "https://avatars.githubusercontent.com/u/253723308?s=88&v=4",
-      "html_url": "https://github.com/Apps2Samsung",
-      "followers": 191,
-      "following": 0,
-      "public_repos": 11,
-      "location": "Netherlands",
-      "bio": "Sideload your app to your Samsung devices with ease",
-      "company": null,
-      "created_at": "2026-01-08T13:09:49Z",
-      "total_stars": 3486
     },
     {
       "login": "nosana-ci",
@@ -2545,7 +2545,7 @@
       "name": "Coolblue Development",
       "avatar_url": "https://avatars.githubusercontent.com/u/4799306?s=88&v=4",
       "html_url": "https://github.com/coolblue-development",
-      "followers": 181,
+      "followers": 182,
       "following": 0,
       "public_repos": 0,
       "location": "Rotterdam, The Netherlands",
@@ -2595,8 +2595,8 @@
       "full_name": "Raphire/Win11Debloat",
       "html_url": "https://github.com/Raphire/Win11Debloat",
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other ch",
-      "stargazers_count": 65561,
-      "forks_count": 2938,
+      "stargazers_count": 65851,
+      "forks_count": 2954,
       "language": "PowerShell",
       "topics": [
         "windows",
