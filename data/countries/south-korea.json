@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "South Korea",
   "slug": "south-korea",
-  "generated_at": "2026-12-19T10:54:52.559Z",
+  "generated_at": "2026-12-20T10:53:43.401Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -1279,20 +1279,6 @@
       "total_stars": 38
     },
     {
-      "login": "Q00",
-      "name": "Q00",
-      "avatar_url": "https://avatars.githubusercontent.com/u/31264094?s=88&u=52ab710b6502dec7ed0093a031b71d10ae43143e&v=4",
-      "html_url": "https://github.com/Q00",
-      "followers": 682,
-      "following": 201,
-      "public_repos": 76,
-      "location": "seoul",
-      "bio": "SNUT adjunct professor  |                               \r\nouroboros lead                 \r\n\r\n",
-      "company": "Stealth",
-      "created_at": "2017-08-23T02:01:51Z",
-      "total_stars": 6918
-    },
-    {
       "login": "corona10",
       "name": "Donghee Na",
       "avatar_url": "https://avatars.githubusercontent.com/u/5110323?s=88&u=aacb321aefdf4fd3fc0df43311c6c79a0f5db595&v=4",
@@ -1305,6 +1291,20 @@
       "company": "@daangn",
       "created_at": "2013-07-29T05:14:22Z",
       "total_stars": 999
+    },
+    {
+      "login": "Q00",
+      "name": "Q00",
+      "avatar_url": "https://avatars.githubusercontent.com/u/31264094?s=88&u=52ab710b6502dec7ed0093a031b71d10ae43143e&v=4",
+      "html_url": "https://github.com/Q00",
+      "followers": 682,
+      "following": 201,
+      "public_repos": 76,
+      "location": "seoul",
+      "bio": "SNUT adjunct professor  |                               \r\nouroboros lead                 \r\n\r\n",
+      "company": "Stealth",
+      "created_at": "2017-08-23T02:01:51Z",
+      "total_stars": 6918
     },
     {
       "login": "raon0211",
@@ -1995,20 +1995,6 @@
       "total_stars": 3124
     },
     {
-      "login": "mash-up-kr",
-      "name": "Mash-Up",
-      "avatar_url": "https://avatars.githubusercontent.com/u/17095685?s=88&v=4",
-      "html_url": "https://github.com/mash-up-kr",
-      "followers": 213,
-      "following": 0,
-      "public_repos": 368,
-      "location": "Seoul, Republic of Korea",
-      "bio": null,
-      "company": null,
-      "created_at": "2016-02-06T09:21:16Z",
-      "total_stars": 541
-    },
-    {
       "login": "wecode-bootcamp-korea",
       "name": "wecode-bootcamp-korea",
       "avatar_url": "https://avatars.githubusercontent.com/u/52394741?s=88&v=4",
@@ -2035,6 +2021,20 @@
       "company": null,
       "created_at": "2023-06-12T08:23:46Z",
       "total_stars": 1385
+    },
+    {
+      "login": "mash-up-kr",
+      "name": "Mash-Up",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17095685?s=88&v=4",
+      "html_url": "https://github.com/mash-up-kr",
+      "followers": 213,
+      "following": 0,
+      "public_repos": 368,
+      "location": "Seoul, Republic of Korea",
+      "bio": null,
+      "company": null,
+      "created_at": "2016-02-06T09:21:16Z",
+      "total_stars": 541
     },
     {
       "login": "PyTorchKR",
@@ -2609,6 +2609,25 @@
       ],
       "owner_login": "Yeachan-Heo",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/54757707?s=88&u=a7b1fed0840f822ae7d8bdd202da57121d737eaa&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
+      "full_name": "KnifeLemon/Filee",
+      "html_url": "https://github.com/KnifeLemon/Filee",
+      "description": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio",
+      "stargazers_count": 37786,
+      "forks_count": 2126,
+      "language": "C#",
+      "topics": [
+        "audio-converter",
+        "avalonia",
+        "batch-conversion",
+        "converter",
+        "csharp"
+      ],
+      "owner_login": "KnifeLemon",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/13937016?s=88&v=4",
       "owner_type": "User",
       "fork": false
     },
@@ -3403,25 +3422,6 @@
       "topics": [],
       "owner_login": "andabi",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/4556549?s=88&u=fb17ed75b90bb829bd6795048664972d5cbcb288&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "graykode/abtop",
-      "html_url": "https://github.com/graykode/abtop",
-      "description": "Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI sessions, tokens, context window,    rate limits, and ports in real-",
-      "stargazers_count": 3918,
-      "forks_count": 352,
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "ai-coding-agent",
-        "btop",
-        "claude-code",
-        "cli"
-      ],
-      "owner_login": "graykode",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/10525011?s=88&u=93defdf6c24a3851108815c9cde80e432b4fc29b&v=4",
       "owner_type": "User",
       "fork": false
     }

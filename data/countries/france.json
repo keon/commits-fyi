@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "France",
   "slug": "france",
-  "generated_at": "2026-12-19T10:53:41.242Z",
+  "generated_at": "2026-12-20T10:53:37.152Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 335884,
-    "org_followers": 135749,
+    "org_followers": 135750,
     "user_stars": 1422129,
-    "org_stars": 1512321
+    "org_stars": 1510740
   },
   "queries": [
     {
@@ -2149,20 +2149,6 @@
       "total_stars": 29904
     },
     {
-      "login": "ai-driven-dev",
-      "name": "AI-Driven Dev (AIDD)",
-      "avatar_url": "https://avatars.githubusercontent.com/u/180879524?s=88&v=4",
-      "html_url": "https://github.com/ai-driven-dev",
-      "followers": 397,
-      "following": 0,
-      "public_repos": 12,
-      "location": "France",
-      "bio": null,
-      "company": null,
-      "created_at": "2024-09-08T20:48:33Z",
-      "total_stars": 1148
-    },
-    {
       "login": "gephi",
       "name": "Gephi",
       "avatar_url": "https://avatars.githubusercontent.com/u/1144411?s=88&v=4",
@@ -2175,6 +2161,20 @@
       "company": null,
       "created_at": "2011-10-22T02:06:11Z",
       "total_stars": 8001
+    },
+    {
+      "login": "ai-driven-dev",
+      "name": "AI-Driven Dev (AIDD)",
+      "avatar_url": "https://avatars.githubusercontent.com/u/180879524?s=88&v=4",
+      "html_url": "https://github.com/ai-driven-dev",
+      "followers": 397,
+      "following": 0,
+      "public_repos": 12,
+      "location": "France",
+      "bio": null,
+      "company": null,
+      "created_at": "2024-09-08T20:48:33Z",
+      "total_stars": 1148
     },
     {
       "login": "initml",
@@ -2205,20 +2205,6 @@
       "total_stars": 280
     },
     {
-      "login": "SuperClaude-Org",
-      "name": "SuperClaude Org",
-      "avatar_url": "https://avatars.githubusercontent.com/u/221338871?s=88&v=4",
-      "html_url": "https://github.com/SuperClaude-Org",
-      "followers": 372,
-      "following": 0,
-      "public_repos": 11,
-      "location": "France",
-      "bio": null,
-      "company": null,
-      "created_at": "2025-07-17T11:39:55Z",
-      "total_stars": 24431
-    },
-    {
       "login": "valeoai",
       "name": "valeo.ai",
       "avatar_url": "https://avatars.githubusercontent.com/u/44206564?s=88&v=4",
@@ -2231,6 +2217,20 @@
       "company": null,
       "created_at": "2018-10-16T16:10:52Z",
       "total_stars": 5678
+    },
+    {
+      "login": "SuperClaude-Org",
+      "name": "SuperClaude Org",
+      "avatar_url": "https://avatars.githubusercontent.com/u/221338871?s=88&v=4",
+      "html_url": "https://github.com/SuperClaude-Org",
+      "followers": 372,
+      "following": 0,
+      "public_repos": 11,
+      "location": "France",
+      "bio": null,
+      "company": null,
+      "created_at": "2025-07-17T11:39:55Z",
+      "total_stars": 24431
     },
     {
       "login": "tosdr",
@@ -2541,18 +2541,18 @@
       "total_stars": 6424
     },
     {
-      "login": "datagouv",
-      "name": "data.gouv.fr",
-      "avatar_url": "https://avatars.githubusercontent.com/u/66628206?s=88&v=4",
-      "html_url": "https://github.com/datagouv",
-      "followers": 284,
+      "login": "cnumr",
+      "name": "Collectif Conception Numérique Responsable",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52161143?s=88&v=4",
+      "html_url": "https://github.com/cnumr",
+      "followers": 285,
       "following": 0,
-      "public_repos": 79,
+      "public_repos": 26,
       "location": "France",
-      "bio": "Dépôts de code de l'équipe datagouv",
+      "bio": null,
       "company": null,
-      "created_at": "2020-06-08T13:36:44Z",
-      "total_stars": 2598
+      "created_at": "2019-06-24T11:25:15Z",
+      "total_stars": 1017
     }
   ],
   "repos": [
@@ -2837,6 +2837,25 @@
       "owner_login": "huggingface",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/25720743?s=88&v=4",
       "owner_type": "Organization",
+      "fork": false
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "html_url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stargazers_count": 34901,
+      "forks_count": 5947,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm"
+      ],
+      "owner_login": "walidboulanouar",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/72222865?s=88&u=05fdc78dfc064de77ab5d435b409378ce9194113&v=4",
+      "owner_type": "User",
       "fork": false
     },
     {
@@ -3331,25 +3350,6 @@
       ],
       "owner_login": "jeromeetienne",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/252962?s=88&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "walidboulanouar/freefall",
-      "html_url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stargazers_count": 15585,
-      "forks_count": 2762,
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "gemini",
-        "llm"
-      ],
-      "owner_login": "walidboulanouar",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/72222865?s=88&u=05fdc78dfc064de77ab5d435b409378ce9194113&v=4",
       "owner_type": "User",
       "fork": false
     },

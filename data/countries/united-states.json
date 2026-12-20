@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "United States",
   "slug": "united-states",
-  "generated_at": "2026-12-19T10:53:03.359Z",
+  "generated_at": "2026-12-20T10:52:43.709Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 1399836,
-    "org_followers": 1094332,
+    "org_followers": 1094337,
     "user_stars": 3662537,
-    "org_stars": 11400538
+    "org_stars": 11429014
   },
   "queries": [
     {
@@ -453,20 +453,6 @@
       "total_stars": 34658
     },
     {
-      "login": "evanw",
-      "name": "Evan Wallace",
-      "avatar_url": "https://avatars.githubusercontent.com/u/406394?s=88&u=311ddafa2f676e0b821384e18b05f0f4e08bcacc&v=4",
-      "html_url": "https://github.com/evanw",
-      "followers": 14452,
-      "following": 36,
-      "public_repos": 97,
-      "location": "San Francisco",
-      "bio": null,
-      "company": null,
-      "created_at": "2010-09-18T21:48:03Z",
-      "total_stars": 63724
-    },
-    {
       "login": "bot50",
       "name": "CS50 Bot",
       "avatar_url": "https://avatars.githubusercontent.com/u/20504399?s=88&u=d6678aec2187f7af36040604b8e08d8c694eda55&v=4",
@@ -479,6 +465,20 @@
       "company": "@cs50",
       "created_at": "2016-07-17T17:52:30Z",
       "total_stars": 0
+    },
+    {
+      "login": "evanw",
+      "name": "Evan Wallace",
+      "avatar_url": "https://avatars.githubusercontent.com/u/406394?s=88&u=311ddafa2f676e0b821384e18b05f0f4e08bcacc&v=4",
+      "html_url": "https://github.com/evanw",
+      "followers": 14452,
+      "following": 36,
+      "public_repos": 97,
+      "location": "San Francisco",
+      "bio": null,
+      "company": null,
+      "created_at": "2010-09-18T21:48:03Z",
+      "total_stars": 63724
     },
     {
       "login": "CoreyMSchafer",
@@ -2541,18 +2541,18 @@
       "total_stars": 68065
     },
     {
-      "login": "illinois-cs-coursework",
-      "name": "Illinois CS Coursework",
-      "avatar_url": "https://avatars.githubusercontent.com/u/88113808?s=88&v=4",
-      "html_url": "https://github.com/illinois-cs-coursework",
-      "followers": 3787,
+      "login": "githubnext",
+      "name": "GitHub Next",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89615882?s=88&v=4",
+      "html_url": "https://github.com/githubnext",
+      "followers": 3792,
       "following": 0,
-      "public_repos": 0,
+      "public_repos": 90,
       "location": "United States of America",
-      "bio": "Automatically-generated private coursework repos",
+      "bio": "Exploring the future of software development",
       "company": null,
-      "created_at": "2021-07-28T20:45:43Z",
-      "total_stars": 0
+      "created_at": "2021-08-26T23:49:35Z",
+      "total_stars": 28476
     }
   ],
   "repos": [

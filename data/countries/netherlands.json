@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Netherlands",
   "slug": "netherlands",
-  "generated_at": "2026-12-19T10:53:54.312Z",
+  "generated_at": "2026-12-20T10:53:38.699Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 256435,
-    "org_followers": 55615,
+    "org_followers": 55616,
     "user_stars": 962815,
-    "org_stars": 590394
+    "org_stars": 590392
   },
   "queries": [
     {
@@ -1069,20 +1069,6 @@
       "total_stars": 265
     },
     {
-      "login": "singleton11",
-      "name": "Anton Prokhorov",
-      "avatar_url": "https://avatars.githubusercontent.com/u/400442?s=88&u=da23da65620279d9e879dbfc7f525571e8272223&v=4",
-      "html_url": "https://github.com/singleton11",
-      "followers": 1408,
-      "following": 1,
-      "public_repos": 68,
-      "location": "Amsterdam",
-      "bio": "Software engineer",
-      "company": "JetBrains",
-      "created_at": "2010-09-15T15:31:32Z",
-      "total_stars": 72
-    },
-    {
       "login": "eliasnogueira",
       "name": "Elias Nogueira",
       "avatar_url": "https://avatars.githubusercontent.com/u/284888?s=88&u=3840169afb1df27a7da53290923d5eef3f808e95&v=4",
@@ -1095,6 +1081,20 @@
       "company": "Booking.com",
       "created_at": "2010-05-23T18:41:48Z",
       "total_stars": 1356
+    },
+    {
+      "login": "singleton11",
+      "name": "Anton Prokhorov",
+      "avatar_url": "https://avatars.githubusercontent.com/u/400442?s=88&u=da23da65620279d9e879dbfc7f525571e8272223&v=4",
+      "html_url": "https://github.com/singleton11",
+      "followers": 1408,
+      "following": 1,
+      "public_repos": 68,
+      "location": "Amsterdam",
+      "bio": "Software engineer",
+      "company": "JetBrains",
+      "created_at": "2010-09-15T15:31:32Z",
+      "total_stars": 72
     },
     {
       "login": "Unizuka22",
@@ -1799,20 +1799,6 @@
       "total_stars": 5342
     },
     {
-      "login": "statsfm",
-      "name": "stats.fm for Spotify (previously Spotistats)",
-      "avatar_url": "https://avatars.githubusercontent.com/u/83371160?s=88&v=4",
-      "html_url": "https://github.com/statsfm",
-      "followers": 359,
-      "following": 0,
-      "public_repos": 11,
-      "location": "Netherlands",
-      "bio": null,
-      "company": null,
-      "created_at": "2021-04-28T19:34:24Z",
-      "total_stars": 225
-    },
-    {
       "login": "nebius",
       "name": "Nebius",
       "avatar_url": "https://avatars.githubusercontent.com/u/107546677?s=88&v=4",
@@ -1825,6 +1811,20 @@
       "company": null,
       "created_at": "2022-06-15T09:37:31Z",
       "total_stars": 1509
+    },
+    {
+      "login": "statsfm",
+      "name": "stats.fm for Spotify (previously Spotistats)",
+      "avatar_url": "https://avatars.githubusercontent.com/u/83371160?s=88&v=4",
+      "html_url": "https://github.com/statsfm",
+      "followers": 359,
+      "following": 0,
+      "public_repos": 11,
+      "location": "Netherlands",
+      "bio": null,
+      "company": null,
+      "created_at": "2021-04-28T19:34:24Z",
+      "total_stars": 225
     },
     {
       "login": "PicnicSupermarket",
@@ -2377,14 +2377,14 @@
       "name": "Green Web Foundation",
       "avatar_url": "https://avatars.githubusercontent.com/u/8995024?s=88&v=4",
       "html_url": "https://github.com/thegreenwebfoundation",
-      "followers": 205,
+      "followers": 206,
       "following": 0,
       "public_repos": 57,
       "location": "Netherlands",
       "bio": "Green Web Foundation - Towards a fossil-free internet",
       "company": null,
       "created_at": "2014-10-02T09:52:43Z",
-      "total_stars": 1160
+      "total_stars": 1158
     },
     {
       "login": "PowerGridModel",
