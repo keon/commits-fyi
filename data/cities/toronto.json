@@ -2,14 +2,14 @@
   "kind": "city",
   "name": "Toronto",
   "slug": "toronto",
-  "generated_at": "2026-12-20T10:51:43.310Z",
+  "generated_at": "2026-12-21T13:01:15.538Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 163917,
+    "user_followers": 164054,
     "org_followers": 27972,
     "user_stars": 695703,
     "org_stars": 206848
@@ -915,6 +915,20 @@
       "total_stars": 5318
     },
     {
+      "login": "jamdeoa",
+      "name": "Ethan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/175507482?s=88&v=4",
+      "html_url": "https://github.com/jamdeoa",
+      "followers": 1017,
+      "following": 2861,
+      "public_repos": 48,
+      "location": "Toronto, Canada",
+      "bio": "Full-stack dev who loves JavaScript, open-source, and coffee. Building cool tools in my spare time.",
+      "company": "Mapletech Group",
+      "created_at": "2024-07-13T19:56:27Z",
+      "total_stars": 6
+    },
+    {
       "login": "Te-k",
       "name": "Tek",
       "avatar_url": "https://avatars.githubusercontent.com/u/15989628?s=88&u=7e42e05b8b30d6706597aa6c9fd90f4b3c35d904&v=4",
@@ -983,20 +997,6 @@
       "company": null,
       "created_at": "2022-11-11T21:59:06Z",
       "total_stars": 280
-    },
-    {
-      "login": "jamdeoa",
-      "name": "Ethan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/175507482?s=88&v=4",
-      "html_url": "https://github.com/jamdeoa",
-      "followers": 880,
-      "following": 7698,
-      "public_repos": 48,
-      "location": "Toronto, Canada",
-      "bio": "Full-stack dev who loves JavaScript, open-source, and coffee. Building cool tools in my spare time.",
-      "company": "Mapletech Group",
-      "created_at": "2024-07-13T19:56:27Z",
-      "total_stars": 6
     },
     {
       "login": "steveseguin",
@@ -2009,20 +2009,6 @@
       "total_stars": 823
     },
     {
-      "login": "dessa-oss",
-      "name": "Dessa - Open Source",
-      "avatar_url": "https://avatars.githubusercontent.com/u/55564993?s=88&v=4",
-      "html_url": "https://github.com/dessa-oss",
-      "followers": 89,
-      "following": 0,
-      "public_repos": 9,
-      "location": "Toronto",
-      "bio": "We 😻 open source and working together to push the limits of applied machine learning",
-      "company": null,
-      "created_at": "2019-09-20T00:26:01Z",
-      "total_stars": 1377
-    },
-    {
       "login": "CivicTechTO",
       "name": "Civic Tech Toronto",
       "avatar_url": "https://avatars.githubusercontent.com/u/13970794?s=88&v=4",
@@ -2035,6 +2021,20 @@
       "company": null,
       "created_at": "2015-08-25T21:28:27Z",
       "total_stars": 185
+    },
+    {
+      "login": "dessa-oss",
+      "name": "Dessa - Open Source",
+      "avatar_url": "https://avatars.githubusercontent.com/u/55564993?s=88&v=4",
+      "html_url": "https://github.com/dessa-oss",
+      "followers": 89,
+      "following": 0,
+      "public_repos": 9,
+      "location": "Toronto",
+      "bio": "We 😻 open source and working together to push the limits of applied machine learning",
+      "company": null,
+      "created_at": "2019-09-20T00:26:01Z",
+      "total_stars": 1377
     },
     {
       "login": "agilebits",

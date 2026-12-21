@@ -2,15 +2,15 @@
   "kind": "city",
   "name": "Austin",
   "slug": "austin",
-  "generated_at": "2026-12-20T10:51:42.525Z",
+  "generated_at": "2026-12-21T13:01:13.885Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 169223,
-    "org_followers": 42718,
+    "user_followers": 169222,
+    "org_followers": 42719,
     "user_stars": 515039,
     "org_stars": 506435
   },
@@ -733,20 +733,6 @@
       "total_stars": 18194
     },
     {
-      "login": "brendankenny",
-      "name": "Brendan Kenny",
-      "avatar_url": "https://avatars.githubusercontent.com/u/316891?s=88&u=171a6cd2eeea7ecf7b15d30773e03360678a68a5&v=4",
-      "html_url": "https://github.com/brendankenny",
-      "followers": 848,
-      "following": 1,
-      "public_repos": 12,
-      "location": "Austin, TX",
-      "bio": null,
-      "company": null,
-      "created_at": "2010-06-28T22:24:09Z",
-      "total_stars": 608
-    },
-    {
       "login": "daeken",
       "name": "Serafina Brocious",
       "avatar_url": "https://avatars.githubusercontent.com/u/2359?s=88&u=9c37ac20bbe8a640ee7a3638a563f4ccda1a8c15&v=4",
@@ -759,6 +745,20 @@
       "company": null,
       "created_at": "2008-03-06T05:01:32Z",
       "total_stars": 2170
+    },
+    {
+      "login": "brendankenny",
+      "name": "Brendan Kenny",
+      "avatar_url": "https://avatars.githubusercontent.com/u/316891?s=88&u=171a6cd2eeea7ecf7b15d30773e03360678a68a5&v=4",
+      "html_url": "https://github.com/brendankenny",
+      "followers": 847,
+      "following": 1,
+      "public_repos": 12,
+      "location": "Austin, TX",
+      "bio": null,
+      "company": null,
+      "created_at": "2010-06-28T22:24:09Z",
+      "total_stars": 608
     },
     {
       "login": "hu-po",
@@ -2468,7 +2468,7 @@
       "bio": null,
       "company": null,
       "created_at": "2017-01-14T19:42:00Z",
-      "total_stars": 2967
+      "total_stars": 2966
     },
     {
       "login": "Yonomi",
@@ -2527,6 +2527,20 @@
       "total_stars": 3015
     },
     {
+      "login": "shodan-labs",
+      "name": "Shodan Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9043200?s=88&v=4",
+      "html_url": "https://github.com/shodan-labs",
+      "followers": 42,
+      "following": 0,
+      "public_repos": 3,
+      "location": "Austin, TX",
+      "bio": "The official repository of code released by Shodan.",
+      "company": null,
+      "created_at": "2014-10-06T22:19:25Z",
+      "total_stars": 128
+    },
+    {
       "login": "peddleon",
       "name": "Peddle",
       "avatar_url": "https://avatars.githubusercontent.com/u/13109354?s=88&v=4",
@@ -2539,20 +2553,6 @@
       "company": null,
       "created_at": "2015-06-29T22:15:33Z",
       "total_stars": 0
-    },
-    {
-      "login": "shodan-labs",
-      "name": "Shodan Labs",
-      "avatar_url": "https://avatars.githubusercontent.com/u/9043200?s=88&v=4",
-      "html_url": "https://github.com/shodan-labs",
-      "followers": 41,
-      "following": 0,
-      "public_repos": 3,
-      "location": "Austin, TX",
-      "bio": "The official repository of code released by Shodan.",
-      "company": null,
-      "created_at": "2014-10-06T22:19:25Z",
-      "total_stars": 127
     }
   ],
   "repos": [

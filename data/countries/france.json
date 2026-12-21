@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "France",
   "slug": "france",
-  "generated_at": "2026-12-20T10:53:37.152Z",
+  "generated_at": "2026-12-21T13:03:02.124Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 335884,
-    "org_followers": 135750,
-    "user_stars": 1422129,
-    "org_stars": 1510740
+    "org_followers": 135751,
+    "user_stars": 1422146,
+    "org_stars": 1510746
   },
   "queries": [
     {
@@ -520,7 +520,7 @@
       "bio": "#JavaScript #TypeScript #Node #Nuxt #Vue #Adonis #Jest #Tailwind #Puppeteer #Elastic #Capacitor #Docker #Dokploy #Temporal",
       "company": "@TheCompaniesAPI",
       "created_at": "2012-04-19T09:37:07Z",
-      "total_stars": 48817
+      "total_stars": 48834
     },
     {
       "login": "4ian",
@@ -2034,7 +2034,7 @@
       "bio": "The classic email sending library for PHP",
       "company": null,
       "created_at": "2013-03-25T01:34:52Z",
-      "total_stars": 22371
+      "total_stars": 22372
     },
     {
       "login": "TheHive-Project",
@@ -2457,20 +2457,6 @@
       "total_stars": 111
     },
     {
-      "login": "ThePorgs",
-      "name": "Exegol",
-      "avatar_url": "https://avatars.githubusercontent.com/u/119009827?s=88&v=4",
-      "html_url": "https://github.com/ThePorgs",
-      "followers": 298,
-      "following": 0,
-      "public_repos": 7,
-      "location": "France",
-      "bio": null,
-      "company": null,
-      "created_at": "2022-11-24T19:41:00Z",
-      "total_stars": 3468
-    },
-    {
       "login": "IGNF",
       "name": "Institut National de l'Information Géographique et Forestière",
       "avatar_url": "https://avatars.githubusercontent.com/u/7152524?s=88&v=4",
@@ -2483,6 +2469,20 @@
       "company": null,
       "created_at": "2014-04-03T16:36:07Z",
       "total_stars": 1240
+    },
+    {
+      "login": "ThePorgs",
+      "name": "Exegol",
+      "avatar_url": "https://avatars.githubusercontent.com/u/119009827?s=88&v=4",
+      "html_url": "https://github.com/ThePorgs",
+      "followers": 298,
+      "following": 0,
+      "public_repos": 7,
+      "location": "France",
+      "bio": null,
+      "company": null,
+      "created_at": "2022-11-24T19:41:00Z",
+      "total_stars": 3468
     },
     {
       "login": "kleros",
@@ -2531,14 +2531,14 @@
       "name": "Giskard",
       "avatar_url": "https://avatars.githubusercontent.com/u/71782571?s=88&v=4",
       "html_url": "https://github.com/Giskard-AI",
-      "followers": 285,
+      "followers": 286,
       "following": 0,
       "public_repos": 33,
       "location": "France",
       "bio": "Protect your company against quality & security issues in AI systems.",
       "company": null,
       "created_at": "2020-09-23T16:38:31Z",
-      "total_stars": 6424
+      "total_stars": 6429
     },
     {
       "login": "cnumr",
@@ -2710,8 +2710,8 @@
       "full_name": "LeCoupa/awesome-cheatsheets",
       "html_url": "https://github.com/LeCoupa/awesome-cheatsheets",
       "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know ",
-      "stargazers_count": 46781,
-      "forks_count": 6670,
+      "stargazers_count": 46798,
+      "forks_count": 6667,
       "language": "JavaScript",
       "topics": [
         "cheatsheets",
@@ -3053,8 +3053,8 @@
       "full_name": "PHPMailer/PHPMailer",
       "html_url": "https://github.com/PHPMailer/PHPMailer",
       "description": "The classic email sending library for PHP",
-      "stargazers_count": 22361,
-      "forks_count": 9753,
+      "stargazers_count": 22362,
+      "forks_count": 9751,
       "language": "PHP",
       "topics": [
         "php",

@@ -2,14 +2,14 @@
   "kind": "city",
   "name": "London",
   "slug": "london",
-  "generated_at": "2026-12-20T10:51:44.128Z",
+  "generated_at": "2026-12-21T13:01:17.054Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 430391,
+    "user_followers": 430769,
     "org_followers": 80654,
     "user_stars": 1175324,
     "org_stars": 821680
@@ -663,6 +663,20 @@
       "total_stars": 299
     },
     {
+      "login": "temptypo",
+      "name": "typo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
+      "html_url": "https://github.com/temptypo",
+      "followers": 2638,
+      "following": 24463,
+      "public_repos": 0,
+      "location": "SF | London",
+      "bio": "In order to understand recursion, one must first understand recursion.",
+      "company": null,
+      "created_at": "2025-02-23T00:27:15Z",
+      "total_stars": 0
+    },
+    {
       "login": "mvdan",
       "name": "Daniel Martí",
       "avatar_url": "https://avatars.githubusercontent.com/u/3576549?s=88&u=a35e1d2c507966ca8d1107301b3853db2bd87a7d&v=4",
@@ -815,20 +829,6 @@
       "company": null,
       "created_at": "2013-02-08T13:31:40Z",
       "total_stars": 11164
-    },
-    {
-      "login": "temptypo",
-      "name": "typo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
-      "html_url": "https://github.com/temptypo",
-      "followers": 2260,
-      "following": 19621,
-      "public_repos": 0,
-      "location": "SF | London",
-      "bio": "In order to understand recursion, one must first understand recursion.",
-      "company": null,
-      "created_at": "2025-02-23T00:27:15Z",
-      "total_stars": 0
     },
     {
       "login": "cortinico",
@@ -2401,20 +2401,6 @@
       "total_stars": 2383
     },
     {
-      "login": "ScaCap",
-      "name": "Scalable Capital",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6443795?s=88&v=4",
-      "html_url": "https://github.com/ScaCap",
-      "followers": 169,
-      "following": 0,
-      "public_repos": 7,
-      "location": "London | Munich | Berlin",
-      "bio": "New public repositories are on @ScalableCapital ",
-      "company": null,
-      "created_at": "2014-01-19T15:42:33Z",
-      "total_stars": 550
-    },
-    {
       "login": "cabinetoffice",
       "name": "Cabinet Office",
       "avatar_url": "https://avatars.githubusercontent.com/u/5442909?s=88&v=4",
@@ -2427,6 +2413,20 @@
       "company": null,
       "created_at": "2013-09-12T09:29:06Z",
       "total_stars": 1
+    },
+    {
+      "login": "ScaCap",
+      "name": "Scalable Capital",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6443795?s=88&v=4",
+      "html_url": "https://github.com/ScaCap",
+      "followers": 169,
+      "following": 0,
+      "public_repos": 7,
+      "location": "London | Munich | Berlin",
+      "bio": "New public repositories are on @ScalableCapital ",
+      "company": null,
+      "created_at": "2014-01-19T15:42:33Z",
+      "total_stars": 550
     },
     {
       "login": "OptiMaL-PSE-Lab",
