@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Netherlands",
   "slug": "netherlands",
-  "generated_at": "2026-12-22T12:50:23.560Z",
+  "generated_at": "2026-12-23T12:23:05.001Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 256657,
-    "org_followers": 55707,
+    "org_followers": 55887,
     "user_stars": 964781,
-    "org_stars": 591151
+    "org_stars": 591985
   },
   "queries": [
     {
@@ -887,20 +887,6 @@
       "total_stars": 369
     },
     {
-      "login": "brntbeer",
-      "name": "Brent Beer",
-      "avatar_url": "https://avatars.githubusercontent.com/u/45141?s=88&u=a1b1d3a8b7f87deee9178d6c98e8fdfcd3795a8b&v=4",
-      "html_url": "https://github.com/brntbeer",
-      "followers": 1774,
-      "following": 53,
-      "public_repos": 82,
-      "location": "Amsterdam",
-      "bio": "Dir Global Partner Technical Excellence @GitHub. My goal is to help partners and Microsoft understand GitHub better and deliver better value to GitHub Users.",
-      "company": "GitHub",
-      "created_at": "2009-01-08T18:51:00Z",
-      "total_stars": 54
-    },
-    {
       "login": "ritchie46",
       "name": "Ritchie Vink",
       "avatar_url": "https://avatars.githubusercontent.com/u/3023000?s=88&u=5e010387db5f7947f5ebd102b70942c1d2652377&v=4",
@@ -913,6 +899,20 @@
       "company": "Polars",
       "created_at": "2012-12-12T07:10:28Z",
       "total_stars": 416
+    },
+    {
+      "login": "brntbeer",
+      "name": "Brent Beer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/45141?s=88&u=a1b1d3a8b7f87deee9178d6c98e8fdfcd3795a8b&v=4",
+      "html_url": "https://github.com/brntbeer",
+      "followers": 1774,
+      "following": 53,
+      "public_repos": 82,
+      "location": "Amsterdam",
+      "bio": "Dir Global Partner Technical Excellence @GitHub. My goal is to help partners and Microsoft understand GitHub better and deliver better value to GitHub Users.",
+      "company": "GitHub",
+      "created_at": "2009-01-08T18:51:00Z",
+      "total_stars": 54
     },
     {
       "login": "edolstra",
@@ -1125,20 +1125,6 @@
       "total_stars": 2911
     },
     {
-      "login": "imaNNeo",
-      "name": "Iman Khoshabi",
-      "avatar_url": "https://avatars.githubusercontent.com/u/7009300?s=88&u=79b46418859554fbfecd1309f864fc0440a4e3f8&v=4",
-      "html_url": "https://github.com/imaNNeo",
-      "followers": 1385,
-      "following": 61,
-      "public_repos": 38,
-      "location": "Amsterdam",
-      "bio": "Senior Software Engineer",
-      "company": "Booking.com",
-      "created_at": "2014-03-20T09:34:20Z",
-      "total_stars": 7968
-    },
-    {
       "login": "nicolo-ribaudo",
       "name": "Nicolò Ribaudo",
       "avatar_url": "https://avatars.githubusercontent.com/u/7000710?s=88&u=9529bd132769a1928a5c15808d0a18c525f09762&v=4",
@@ -1151,6 +1137,20 @@
       "company": "@babel, @igalia",
       "created_at": "2014-03-19T16:15:26Z",
       "total_stars": 458
+    },
+    {
+      "login": "imaNNeo",
+      "name": "Iman Khoshabi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7009300?s=88&u=79b46418859554fbfecd1309f864fc0440a4e3f8&v=4",
+      "html_url": "https://github.com/imaNNeo",
+      "followers": 1385,
+      "following": 61,
+      "public_repos": 38,
+      "location": "Amsterdam",
+      "bio": "Senior Software Engineer",
+      "company": "Booking.com",
+      "created_at": "2014-03-20T09:34:20Z",
+      "total_stars": 7968
     },
     {
       "login": "jrfnl",
@@ -1813,6 +1813,20 @@
       "total_stars": 1545
     },
     {
+      "login": "mendix",
+      "name": "Mendix",
+      "avatar_url": "https://avatars.githubusercontent.com/u/133443?s=88&v=4",
+      "html_url": "https://github.com/mendix",
+      "followers": 362,
+      "following": 0,
+      "public_repos": 214,
+      "location": "Netherlands",
+      "bio": "Mendix from Siemens: Build and orchestrate the apps, workflows, and agents that help humans and agents work as one. Docs, widgets, buildpacks, and samples.",
+      "company": null,
+      "created_at": "2009-09-30T21:06:52Z",
+      "total_stars": 833
+    },
+    {
       "login": "statsfm",
       "name": "stats.fm for Spotify (previously Spotistats)",
       "avatar_url": "https://avatars.githubusercontent.com/u/83371160?s=88&v=4",
@@ -2384,7 +2398,7 @@
       "bio": "Green Web Foundation - Towards a fossil-free internet",
       "company": null,
       "created_at": "2014-10-02T09:52:43Z",
-      "total_stars": 1158
+      "total_stars": 1159
     },
     {
       "login": "Apps2Samsung",
@@ -2538,20 +2552,6 @@
       "bio": null,
       "company": null,
       "created_at": "2021-04-30T07:51:30Z",
-      "total_stars": 0
-    },
-    {
-      "login": "coolblue-development",
-      "name": "Coolblue Development",
-      "avatar_url": "https://avatars.githubusercontent.com/u/4799306?s=88&v=4",
-      "html_url": "https://github.com/coolblue-development",
-      "followers": 182,
-      "following": 0,
-      "public_repos": 0,
-      "location": "Rotterdam, The Netherlands",
-      "bio": "Anything for a smile",
-      "company": null,
-      "created_at": "2013-06-24T10:03:52Z",
       "total_stars": 0
     }
   ],

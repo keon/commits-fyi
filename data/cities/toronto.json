@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Toronto",
   "slug": "toronto",
-  "generated_at": "2026-12-22T12:45:33.034Z",
+  "generated_at": "2026-12-23T12:21:11.550Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 164148,
     "org_followers": 28026,
     "user_stars": 696229,
-    "org_stars": 206954
+    "org_stars": 207075
   },
   "queries": [
     {
@@ -1097,20 +1097,6 @@
       "total_stars": 720
     },
     {
-      "login": "AtotheY",
-      "name": "Anthony Sistilli",
-      "avatar_url": "https://avatars.githubusercontent.com/u/10644934?s=88&u=ffee5391112fe3cdd2932d45f7d4956cfc6027c8&v=4",
-      "html_url": "https://github.com/AtotheY",
-      "followers": 804,
-      "following": 29,
-      "public_repos": 49,
-      "location": "Toronto",
-      "bio": "Tech Youtuber - \r\n\r\nex founder @ rib.gg (acquired) - \r\nex SWE @ Stripe, Intuit",
-      "company": "https://links.sistilli.dev",
-      "created_at": "2015-01-22T00:52:31Z",
-      "total_stars": 1894
-    },
-    {
       "login": "muratcankoylan",
       "name": "Muratcan Koylan",
       "avatar_url": "https://avatars.githubusercontent.com/u/132029956?s=88&u=9049f843f86c73c27e2c54f3b5d16e263c234570&v=4",
@@ -1123,6 +1109,20 @@
       "company": null,
       "created_at": "2023-04-28T02:02:18Z",
       "total_stars": 20872
+    },
+    {
+      "login": "AtotheY",
+      "name": "Anthony Sistilli",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10644934?s=88&u=ffee5391112fe3cdd2932d45f7d4956cfc6027c8&v=4",
+      "html_url": "https://github.com/AtotheY",
+      "followers": 804,
+      "following": 29,
+      "public_repos": 49,
+      "location": "Toronto",
+      "bio": "Tech Youtuber - \r\n\r\nex founder @ rib.gg (acquired) - \r\nex SWE @ Stripe, Intuit",
+      "company": "https://links.sistilli.dev",
+      "created_at": "2015-01-22T00:52:31Z",
+      "total_stars": 1894
     },
     {
       "login": "Roger-luo",
@@ -2303,6 +2303,20 @@
       "total_stars": 136
     },
     {
+      "login": "BioRender-Team",
+      "name": "BioRender",
+      "avatar_url": "https://avatars.githubusercontent.com/u/46490948?s=88&v=4",
+      "html_url": "https://github.com/BioRender-Team",
+      "followers": 54,
+      "following": 0,
+      "public_repos": 5,
+      "location": "Toronto, ON, Canada",
+      "bio": "Create Professional Science Figures in Minutes. Browse thousands of pre-made icons and templates from more than 30 fields of life sciences.",
+      "company": null,
+      "created_at": "2019-01-08T14:31:16Z",
+      "total_stars": 1
+    },
+    {
       "login": "torontojs",
       "name": "Toronto JavaScript",
       "avatar_url": "https://avatars.githubusercontent.com/u/1886951?s=88&v=4",
@@ -2329,20 +2343,6 @@
       "company": null,
       "created_at": "2016-12-22T06:46:55Z",
       "total_stars": 285
-    },
-    {
-      "login": "BioRender-Team",
-      "name": "BioRender",
-      "avatar_url": "https://avatars.githubusercontent.com/u/46490948?s=88&v=4",
-      "html_url": "https://github.com/BioRender-Team",
-      "followers": 54,
-      "following": 0,
-      "public_repos": 5,
-      "location": "Toronto, ON, Canada",
-      "bio": "Create Professional Science Figures in Minutes. Browse thousands of pre-made icons and templates from more than 30 fields of life sciences.",
-      "company": null,
-      "created_at": "2019-01-08T14:31:16Z",
-      "total_stars": 1
     },
     {
       "login": "ProteinQure",
@@ -2541,18 +2541,18 @@
       "total_stars": 4445
     },
     {
-      "login": "TMXGroup",
-      "name": "TMXGroup",
-      "avatar_url": "https://avatars.githubusercontent.com/u/22942736?s=88&v=4",
-      "html_url": "https://github.com/TMXGroup",
+      "login": "GriffithsLab",
+      "name": "KCNI Whole Brain Modelling Group",
+      "avatar_url": "https://avatars.githubusercontent.com/u/43857454?s=88&v=4",
+      "html_url": "https://github.com/GriffithsLab",
       "followers": 41,
       "following": 0,
-      "public_repos": 0,
-      "location": "Toronto, Ontario",
-      "bio": null,
+      "public_repos": 32,
+      "location": "Centre for Addiction and Mental Health & University of Toronto",
+      "bio": "CAMH KCNI WBMG (aka GriffLab) code repositories",
       "company": null,
-      "created_at": "2016-10-19T18:11:03Z",
-      "total_stars": 0
+      "created_at": "2018-10-04T16:18:31Z",
+      "total_stars": 121
     }
   ],
   "repos": [

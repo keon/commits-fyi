@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Austin",
   "slug": "austin",
-  "generated_at": "2026-12-22T12:45:10.921Z",
+  "generated_at": "2026-12-23T12:21:09.949Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -11,7 +11,7 @@
   "totals": {
     "user_followers": 169317,
     "org_followers": 42828,
-    "user_stars": 515272,
+    "user_stars": 514996,
     "org_stars": 507379
   },
   "queries": [
@@ -1419,18 +1419,18 @@
       "total_stars": 986
     },
     {
-      "login": "jhaynie",
-      "name": "Jeff Haynie",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6027?s=88&u=fea6b5783bc97cf99143895e582054c5b3b7ad2f&v=4",
-      "html_url": "https://github.com/jhaynie",
+      "login": "joshblack",
+      "name": "Josh Black",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3901764?s=88&u=d26ec0ff3cbeecf0c59d2be7e72197ca063cb7f8&v=4",
+      "html_url": "https://github.com/joshblack",
       "followers": 426,
-      "following": 301,
-      "public_repos": 51,
-      "location": "Austin, TX",
-      "bio": "strong opinions, loosely held",
-      "company": "Agentuity",
-      "created_at": "2008-04-09T15:48:25Z",
-      "total_stars": 530
+      "following": 104,
+      "public_repos": 150,
+      "location": "Austin, Texas",
+      "bio": "Building design systems @github. Prev @carbon-design-system",
+      "company": null,
+      "created_at": "2013-03-18T17:56:56Z",
+      "total_stars": 254
     }
   ],
   "orgs": [
@@ -2471,20 +2471,6 @@
       "total_stars": 2966
     },
     {
-      "login": "Yonomi",
-      "name": "Yonomi",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5626227?s=88&v=4",
-      "html_url": "https://github.com/Yonomi",
-      "followers": 43,
-      "following": 0,
-      "public_repos": 10,
-      "location": "Austin, Boulder",
-      "bio": "Yonomi is the simple smart home integration platform. We make it easy for innovators to build great apps and devices that connect with the smart home.",
-      "company": null,
-      "created_at": "2013-10-07T04:52:25Z",
-      "total_stars": 10
-    },
-    {
       "login": "Willcox-Research-Group",
       "name": "Willcox Research Group",
       "avatar_url": "https://avatars.githubusercontent.com/u/56702069?s=88&v=4",
@@ -2513,18 +2499,18 @@
       "total_stars": 0
     },
     {
-      "login": "shodan-labs",
-      "name": "Shodan Labs",
-      "avatar_url": "https://avatars.githubusercontent.com/u/9043200?s=88&v=4",
-      "html_url": "https://github.com/shodan-labs",
-      "followers": 42,
+      "login": "Yonomi",
+      "name": "Yonomi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5626227?s=88&v=4",
+      "html_url": "https://github.com/Yonomi",
+      "followers": 43,
       "following": 0,
-      "public_repos": 3,
-      "location": "Austin, TX",
-      "bio": "The official repository of code released by Shodan.",
+      "public_repos": 10,
+      "location": "Austin, Boulder",
+      "bio": "Yonomi is the simple smart home integration platform. We make it easy for innovators to build great apps and devices that connect with the smart home.",
       "company": null,
-      "created_at": "2014-10-06T22:19:25Z",
-      "total_stars": 128
+      "created_at": "2013-10-07T04:52:25Z",
+      "total_stars": 10
     },
     {
       "login": "FeatureBaseDB",
@@ -2539,6 +2525,20 @@
       "company": null,
       "created_at": "2016-11-28T20:25:22Z",
       "total_stars": 3015
+    },
+    {
+      "login": "shodan-labs",
+      "name": "Shodan Labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9043200?s=88&v=4",
+      "html_url": "https://github.com/shodan-labs",
+      "followers": 42,
+      "following": 0,
+      "public_repos": 3,
+      "location": "Austin, TX",
+      "bio": "The official repository of code released by Shodan.",
+      "company": null,
+      "created_at": "2014-10-06T22:19:25Z",
+      "total_stars": 128
     },
     {
       "login": "peddleon",
