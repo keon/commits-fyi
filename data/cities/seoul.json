@@ -2,14 +2,14 @@
   "kind": "city",
   "name": "Seoul",
   "slug": "seoul",
-  "generated_at": "2026-12-24T12:30:34.953Z",
+  "generated_at": "2026-12-25T12:16:16.832Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 109537,
+    "user_followers": 109679,
     "org_followers": 11311,
     "user_stars": 564637,
     "org_stars": 84684
@@ -247,8 +247,8 @@
       "name": "Jihyun",
       "avatar_url": "https://avatars.githubusercontent.com/u/63479002?s=88&u=427dcde3e9dbe620091d406e184c2c31cfb4c1c6&v=4",
       "html_url": "https://github.com/infoversedev",
-      "followers": 1419,
-      "following": 1334,
+      "followers": 1421,
+      "following": 1333,
       "public_repos": 33,
       "location": "Seoul, South Korea",
       "bio": "Open‑source enthusiast, building web apps for fun. Coffee lover, always learning new tech stacks.",
@@ -339,6 +339,20 @@
       "company": null,
       "created_at": "2011-10-10T08:31:08Z",
       "total_stars": 2232
+    },
+    {
+      "login": "Maceta1994",
+      "name": "Sungmin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/159025806?s=88&u=6ea92484dd4b11ea93acc3ec8f9fd6b5eec8fae5&v=4",
+      "html_url": "https://github.com/Maceta1994",
+      "followers": 1051,
+      "following": 7685,
+      "public_repos": 51,
+      "location": "Seoul, South Korea",
+      "bio": "Full-stack dev who loves open source, coffee, and building scalable services in JavaScript and Go.",
+      "company": "Coupangls",
+      "created_at": "2024-02-05T12:19:30Z",
+      "total_stars": 12
     },
     {
       "login": "e9t",
@@ -493,20 +507,6 @@
       "company": "Asteromorph",
       "created_at": "2015-12-22T05:41:46Z",
       "total_stars": 1907
-    },
-    {
-      "login": "Maceta1994",
-      "name": "Sungmin",
-      "avatar_url": "https://avatars.githubusercontent.com/u/159025806?s=88&u=6ea92484dd4b11ea93acc3ec8f9fd6b5eec8fae5&v=4",
-      "html_url": "https://github.com/Maceta1994",
-      "followers": 911,
-      "following": 7691,
-      "public_repos": 51,
-      "location": "Seoul, South Korea",
-      "bio": "Full-stack dev who loves open source, coffee, and building scalable services in JavaScript and Go.",
-      "company": "Coupangls",
-      "created_at": "2024-02-05T12:19:30Z",
-      "total_stars": 12
     },
     {
       "login": "ParkSangGwon",
@@ -3270,6 +3270,19 @@
       "fork": false
     },
     {
+      "full_name": "pookjw/HermesEnabler",
+      "html_url": "https://github.com/pookjw/HermesEnabler",
+      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
+      "stargazers_count": 3016,
+      "forks_count": 233,
+      "language": "Objective-C",
+      "topics": [],
+      "owner_login": "pookjw",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/11896738?s=88&u=cff6e37e04090a9bd3b6cd9a2a31fae23e2fa0d3&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
       "full_name": "Kyubyong/nlp_tasks",
       "html_url": "https://github.com/Kyubyong/nlp_tasks",
       "description": "Natural Language Processing Tasks and References",
@@ -3408,19 +3421,6 @@
       "owner_login": "Kyubyong",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/13579986?s=88&u=2c7c6894b00a523d91c3a81e47ce0b4b879fec23&v=4",
       "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "dmis-lab/biobert",
-      "html_url": "https://github.com/dmis-lab/biobert",
-      "description": "Bioinformatics'2020: BioBERT: a pre-trained biomedical language representation model for biomedical text mining",
-      "stargazers_count": 2218,
-      "forks_count": 476,
-      "language": "Python",
-      "topics": [],
-      "owner_login": "dmis-lab",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/46090146?s=88&v=4",
-      "owner_type": "Organization",
       "fork": false
     }
   ]

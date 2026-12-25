@@ -2,17 +2,17 @@
   "kind": "city",
   "name": "New York",
   "slug": "new-york",
-  "generated_at": "2026-12-24T12:29:36.373Z",
+  "generated_at": "2026-12-25T12:15:16.949Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 551273,
-    "org_followers": 147710,
+    "user_followers": 551671,
+    "org_followers": 147711,
     "user_stars": 1929104,
-    "org_stars": 1615284
+    "org_stars": 1615318
   },
   "queries": [
     {
@@ -915,6 +915,20 @@
       "total_stars": 8237
     },
     {
+      "login": "bmxv",
+      "name": "Brian Miller",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366734860?s=88&u=9a54f6f3aa75bf0c8f7df71b672912806db330be&v=4",
+      "html_url": "https://github.com/bmxv",
+      "followers": 2832,
+      "following": 30385,
+      "public_repos": 0,
+      "location": "New York",
+      "bio": null,
+      "company": "Makers",
+      "created_at": "2026-12-08T23:05:44Z",
+      "total_stars": 0
+    },
+    {
       "login": "thesephist",
       "name": "Linus Lee",
       "avatar_url": "https://avatars.githubusercontent.com/u/5403917?s=88&u=73434394a9d357b9449e6f6acde21307d8866177&v=4",
@@ -1137,20 +1151,6 @@
       "company": "Blynk",
       "created_at": "2015-03-18T15:48:32Z",
       "total_stars": 515
-    },
-    {
-      "login": "bmxv",
-      "name": "Brian Miller",
-      "avatar_url": "https://avatars.githubusercontent.com/u/366734860?s=88&u=74e40d95a97d746df933d200b7606d9199030035&v=4",
-      "html_url": "https://github.com/bmxv",
-      "followers": 2434,
-      "following": 22425,
-      "public_repos": 0,
-      "location": "New York",
-      "bio": null,
-      "company": "Makers",
-      "created_at": "2026-12-08T23:05:44Z",
-      "total_stars": 0
     },
     {
       "login": "ginatrapani",
@@ -2237,7 +2237,7 @@
       "name": "OSIRIS Lab",
       "avatar_url": "https://avatars.githubusercontent.com/u/3587270?s=88&v=4",
       "html_url": "https://github.com/osirislab",
-      "followers": 318,
+      "followers": 319,
       "following": 0,
       "public_repos": 33,
       "location": "370 Jay Street, Brooklyn, NY 11201",
@@ -2541,18 +2541,18 @@
       "total_stars": 1027
     },
     {
-      "login": "flatiron-school",
-      "name": "Flatiron School",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2180076?s=88&v=4",
-      "html_url": "https://github.com/flatiron-school",
+      "login": "RoonLabs",
+      "name": "Roon Labs LLC",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15744118?s=88&v=4",
+      "html_url": "https://github.com/RoonLabs",
       "followers": 207,
       "following": 0,
-      "public_repos": 791,
-      "location": "NYC",
+      "public_repos": 24,
+      "location": "New York, NY",
       "bio": null,
       "company": null,
-      "created_at": "2012-08-19T21:46:14Z",
-      "total_stars": 269
+      "created_at": "2015-11-09T20:08:21Z",
+      "total_stars": 303
     }
   ],
   "repos": [

@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Toronto",
   "slug": "toronto",
-  "generated_at": "2026-12-24T12:29:40.080Z",
+  "generated_at": "2026-12-25T12:15:24.811Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 164148,
+    "user_followers": 164418,
     "org_followers": 28026,
-    "user_stars": 696229,
+    "user_stars": 689208,
     "org_stars": 207075
   },
   "queries": [
@@ -761,6 +761,20 @@
       "total_stars": 51539
     },
     {
+      "login": "jamdeoa",
+      "name": "Ethan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/175507482?s=88&v=4",
+      "html_url": "https://github.com/jamdeoa",
+      "followers": 1145,
+      "following": 1040,
+      "public_repos": 48,
+      "location": "Toronto, Canada",
+      "bio": "Full-stack dev who loves JavaScript, open-source, and coffee. Building cool tools in my spare time.",
+      "company": "Mapletech Group",
+      "created_at": "2024-07-13T19:56:27Z",
+      "total_stars": 567
+    },
+    {
       "login": "leighhalliday",
       "name": "Leigh Halliday",
       "avatar_url": "https://avatars.githubusercontent.com/u/603921?s=88&u=57a7c3430257adb2e925247cea4a304d302e97e6&v=4",
@@ -913,20 +927,6 @@
       "company": "YAML LLC",
       "created_at": "2008-08-25T07:13:26Z",
       "total_stars": 5318
-    },
-    {
-      "login": "jamdeoa",
-      "name": "Ethan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/175507482?s=88&v=4",
-      "html_url": "https://github.com/jamdeoa",
-      "followers": 1017,
-      "following": 2861,
-      "public_repos": 48,
-      "location": "Toronto, Canada",
-      "bio": "Full-stack dev who loves JavaScript, open-source, and coffee. Building cool tools in my spare time.",
-      "company": "Mapletech Group",
-      "created_at": "2024-07-13T19:56:27Z",
-      "total_stars": 6
     },
     {
       "login": "Te-k",
@@ -1181,6 +1181,20 @@
       "total_stars": 11049
     },
     {
+      "login": "Marindra2001",
+      "name": "Emily",
+      "avatar_url": "https://avatars.githubusercontent.com/u/192695651?s=88&u=ed655f4ad5812d6073798ded1bdfbf3ae761e34d&v=4",
+      "html_url": "https://github.com/Marindra2001",
+      "followers": 767,
+      "following": 7681,
+      "public_repos": 47,
+      "location": "Toronto, Canada",
+      "bio": "Full-stack dev who loves React, Node, and contributing to open-source. Coffee-fueled code wizard.",
+      "company": "Mapletechspace",
+      "created_at": "2024-12-24T09:51:25Z",
+      "total_stars": 9
+    },
+    {
       "login": "OlivierLaflamme",
       "name": "Boschko",
       "avatar_url": "https://avatars.githubusercontent.com/u/25066959?s=88&u=958cb6428efe95ef61eeb625a765a35aad5c5bec&v=4",
@@ -1417,20 +1431,6 @@
       "company": null,
       "created_at": "2008-07-19T17:47:21Z",
       "total_stars": 1737
-    },
-    {
-      "login": "vipulasri",
-      "name": "Vipul Asri",
-      "avatar_url": "https://avatars.githubusercontent.com/u/7822179?s=88&v=4",
-      "html_url": "https://github.com/vipulasri",
-      "followers": 625,
-      "following": 27,
-      "public_repos": 32,
-      "location": "Toronto, Canada",
-      "bio": null,
-      "company": null,
-      "created_at": "2014-06-07T07:09:27Z",
-      "total_stars": 7591
     }
   ],
   "orgs": [
@@ -1603,20 +1603,6 @@
       "total_stars": 1148
     },
     {
-      "login": "AutodeskAILab",
-      "name": "Autodesk AI Lab",
-      "avatar_url": "https://avatars.githubusercontent.com/u/67651511?s=88&v=4",
-      "html_url": "https://github.com/AutodeskAILab",
-      "followers": 414,
-      "following": 0,
-      "public_repos": 24,
-      "location": "SF/Toronto/London",
-      "bio": null,
-      "company": null,
-      "created_at": "2020-06-30T16:55:24Z",
-      "total_stars": 2544
-    },
-    {
       "login": "wealthsimple",
       "name": "Wealthsimple",
       "avatar_url": "https://avatars.githubusercontent.com/u/6875813?s=88&v=4",
@@ -1629,6 +1615,20 @@
       "company": null,
       "created_at": "2014-03-06T18:23:38Z",
       "total_stars": 132
+    },
+    {
+      "login": "AutodeskAILab",
+      "name": "Autodesk AI Lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/67651511?s=88&v=4",
+      "html_url": "https://github.com/AutodeskAILab",
+      "followers": 414,
+      "following": 0,
+      "public_repos": 24,
+      "location": "SF/Toronto/London",
+      "bio": null,
+      "company": null,
+      "created_at": "2020-06-30T16:55:24Z",
+      "total_stars": 2544
     },
     {
       "login": "pycaret",
@@ -2499,20 +2499,6 @@
       "total_stars": 5044
     },
     {
-      "login": "globeandmail",
-      "name": "The Globe and Mail Inc.",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1828083?s=88&v=4",
-      "html_url": "https://github.com/globeandmail",
-      "followers": 43,
-      "following": 0,
-      "public_repos": 17,
-      "location": "Toronto, Canada",
-      "bio": "The Globe and Mail offers the most authoritative news in Canada, featuring national and international news",
-      "company": null,
-      "created_at": "2012-06-07T18:57:59Z",
-      "total_stars": 170
-    },
-    {
       "login": "oicr-gsi",
       "name": "Genome Sequence Informatics",
       "avatar_url": "https://avatars.githubusercontent.com/u/4701585?s=88&v=4",
@@ -2525,6 +2511,20 @@
       "company": null,
       "created_at": "2013-06-14T22:44:39Z",
       "total_stars": 127
+    },
+    {
+      "login": "globeandmail",
+      "name": "The Globe and Mail Inc.",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1828083?s=88&v=4",
+      "html_url": "https://github.com/globeandmail",
+      "followers": 43,
+      "following": 0,
+      "public_repos": 17,
+      "location": "Toronto, Canada",
+      "bio": "The Globe and Mail offers the most authoritative news in Canada, featuring national and international news",
+      "company": null,
+      "created_at": "2012-06-07T18:57:59Z",
+      "total_stars": 170
     },
     {
       "login": "rangle",

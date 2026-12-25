@@ -2,14 +2,14 @@
   "kind": "city",
   "name": "London",
   "slug": "london",
-  "generated_at": "2026-12-24T12:29:40.885Z",
+  "generated_at": "2026-12-25T12:15:26.395Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 430953,
+    "user_followers": 431268,
     "org_followers": 80774,
     "user_stars": 1176151,
     "org_stars": 822804
@@ -537,6 +537,20 @@
       "total_stars": 6804
     },
     {
+      "login": "temptypo",
+      "name": "typo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
+      "html_url": "https://github.com/temptypo",
+      "followers": 2953,
+      "following": 28928,
+      "public_repos": 0,
+      "location": "SF | London",
+      "bio": "In order to understand recursion, one must first understand recursion.",
+      "company": null,
+      "created_at": "2025-02-23T00:27:15Z",
+      "total_stars": 0
+    },
+    {
       "login": "riggaroo",
       "name": "Rebecca Franks",
       "avatar_url": "https://avatars.githubusercontent.com/u/9973046?s=88&u=f1c3a112f78f4274970f7f6e7ba9ea934f240696&v=4",
@@ -661,20 +675,6 @@
       "company": null,
       "created_at": "2011-02-14T15:06:32Z",
       "total_stars": 299
-    },
-    {
-      "login": "temptypo",
-      "name": "typo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
-      "html_url": "https://github.com/temptypo",
-      "followers": 2638,
-      "following": 24463,
-      "public_repos": 0,
-      "location": "SF | London",
-      "bio": "In order to understand recursion, one must first understand recursion.",
-      "company": null,
-      "created_at": "2025-02-23T00:27:15Z",
-      "total_stars": 0
     },
     {
       "login": "mvdan",

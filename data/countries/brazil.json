@@ -2,17 +2,17 @@
   "kind": "country",
   "name": "Brazil",
   "slug": "brazil",
-  "generated_at": "2026-12-24T12:31:38.460Z",
+  "generated_at": "2026-12-25T12:17:23.270Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 732689,
-    "org_followers": 91517,
-    "user_stars": 761523,
-    "org_stars": 296802
+    "user_followers": 732835,
+    "org_followers": 91520,
+    "user_stars": 761594,
+    "org_stars": 296845
   },
   "queries": [
     {
@@ -1321,6 +1321,20 @@
       "total_stars": 201
     },
     {
+      "login": "vitor1914",
+      "name": "Israel Garajau",
+      "avatar_url": "https://avatars.githubusercontent.com/u/83549174?s=88&u=1a9943bb6f9adf88db847d089c7cc0753ef2cbfa&v=4",
+      "html_url": "https://github.com/vitor1914",
+      "followers": 2250,
+      "following": 9460,
+      "public_repos": 57,
+      "location": "Brasil, Distrito federal, Brasília ",
+      "bio": "Data Analytics | Python • SQL • Power BI • Excel\r\nPT: Projetos práticos e aprendizado contínuo.\r\nEN: Hands-on projects and continuous learning.",
+      "company": "@Concremat",
+      "created_at": "2021-05-02T16:43:10Z",
+      "total_stars": 575
+    },
+    {
       "login": "Perkles",
       "name": "Otávio Reis",
       "avatar_url": "https://avatars.githubusercontent.com/u/18516908?s=88&u=4f8438c0daecf26021cb9d44803b6962c78a1229&v=4",
@@ -1375,20 +1389,6 @@
       "company": "@getcircuit",
       "created_at": "2017-03-16T17:18:02Z",
       "total_stars": 2432
-    },
-    {
-      "login": "vitor1914",
-      "name": "Israel Garajau",
-      "avatar_url": "https://avatars.githubusercontent.com/u/83549174?s=88&u=1a9943bb6f9adf88db847d089c7cc0753ef2cbfa&v=4",
-      "html_url": "https://github.com/vitor1914",
-      "followers": 2104,
-      "following": 8445,
-      "public_repos": 57,
-      "location": "Brasil, Distrito federal, Brasília ",
-      "bio": "Data Analytics | Python • SQL • Power BI • Excel\r\nPT: Projetos práticos e aprendizado contínuo.\r\nEN: Hands-on projects and continuous learning.",
-      "company": "@Concremat",
-      "created_at": "2021-05-02T16:43:10Z",
-      "total_stars": 504
     },
     {
       "login": "martineoficial",
@@ -1747,14 +1747,14 @@
       "name": "Heroic Games Launcher",
       "avatar_url": "https://avatars.githubusercontent.com/u/77549103?s=88&v=4",
       "html_url": "https://github.com/Heroic-Games-Launcher",
-      "followers": 943,
+      "followers": 946,
       "following": 0,
       "public_repos": 12,
       "location": "Brazil",
       "bio": "An alternative GOG and  Epic Games Launcher for Linux, Windows and macOS",
       "company": null,
       "created_at": "2021-01-16T18:45:10Z",
-      "total_stars": 13257
+      "total_stars": 13300
     },
     {
       "login": "Kenzie-Academy-Brasil-Developers",
@@ -2896,8 +2896,8 @@
       "full_name": "Heroic-Games-Launcher/HeroicGamesLauncher",
       "html_url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher",
       "description": "A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS.",
-      "stargazers_count": 12959,
-      "forks_count": 735,
+      "stargazers_count": 13001,
+      "forks_count": 738,
       "language": "TypeScript",
       "topics": [
         "play-games",

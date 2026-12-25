@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Canada",
   "slug": "canada",
-  "generated_at": "2026-12-24T12:31:39.377Z",
+  "generated_at": "2026-12-25T12:17:24.621Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 411881,
     "org_followers": 72802,
     "user_stars": 1064532,
-    "org_stars": 1122960
+    "org_stars": 1122966
   },
   "queries": [
     {
@@ -2247,20 +2247,6 @@
       "total_stars": 0
     },
     {
-      "login": "AutodeskAILab",
-      "name": "Autodesk AI Lab",
-      "avatar_url": "https://avatars.githubusercontent.com/u/67651511?s=88&v=4",
-      "html_url": "https://github.com/AutodeskAILab",
-      "followers": 414,
-      "following": 0,
-      "public_repos": 24,
-      "location": "SF/Toronto/London",
-      "bio": null,
-      "company": null,
-      "created_at": "2020-06-30T16:55:24Z",
-      "total_stars": 2544
-    },
-    {
       "login": "wealthsimple",
       "name": "Wealthsimple",
       "avatar_url": "https://avatars.githubusercontent.com/u/6875813?s=88&v=4",
@@ -2273,6 +2259,20 @@
       "company": null,
       "created_at": "2014-03-06T18:23:38Z",
       "total_stars": 132
+    },
+    {
+      "login": "AutodeskAILab",
+      "name": "Autodesk AI Lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/67651511?s=88&v=4",
+      "html_url": "https://github.com/AutodeskAILab",
+      "followers": 414,
+      "following": 0,
+      "public_repos": 24,
+      "location": "SF/Toronto/London",
+      "bio": null,
+      "company": null,
+      "created_at": "2020-06-30T16:55:24Z",
+      "total_stars": 2544
     },
     {
       "login": "pycaret",
@@ -2496,7 +2496,7 @@
       "bio": "search every byte",
       "company": null,
       "created_at": "2023-11-15T14:26:51Z",
-      "total_stars": 656
+      "total_stars": 662
     },
     {
       "login": "Sonarr",

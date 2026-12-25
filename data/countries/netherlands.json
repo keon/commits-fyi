@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Netherlands",
   "slug": "netherlands",
-  "generated_at": "2026-12-24T12:31:33.932Z",
+  "generated_at": "2026-12-25T12:17:14.760Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 256657,
-    "org_followers": 55887,
+    "org_followers": 55893,
     "user_stars": 964781,
-    "org_stars": 591985
+    "org_stars": 592034
   },
   "queries": [
     {
@@ -1967,20 +1967,6 @@
       "total_stars": 2920
     },
     {
-      "login": "frontendfyi",
-      "name": "frontend.fyi",
-      "avatar_url": "https://avatars.githubusercontent.com/u/61356169?s=88&v=4",
-      "html_url": "https://github.com/frontendfyi",
-      "followers": 315,
-      "following": 0,
-      "public_repos": 28,
-      "location": "Netherlands",
-      "bio": "Teaching you the craft in frontend",
-      "company": null,
-      "created_at": "2020-02-22T15:32:39Z",
-      "total_stars": 718
-    },
-    {
       "login": "CISOfy",
       "name": "CISOfy",
       "avatar_url": "https://avatars.githubusercontent.com/u/8558546?s=88&v=4",
@@ -1993,6 +1979,20 @@
       "company": null,
       "created_at": "2014-08-26T15:25:07Z",
       "total_stars": 17321
+    },
+    {
+      "login": "frontendfyi",
+      "name": "frontend.fyi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61356169?s=88&v=4",
+      "html_url": "https://github.com/frontendfyi",
+      "followers": 315,
+      "following": 0,
+      "public_repos": 28,
+      "location": "Netherlands",
+      "bio": "Teaching you the craft in frontend",
+      "company": null,
+      "created_at": "2020-02-22T15:32:39Z",
+      "total_stars": 718
     },
     {
       "login": "alliander-opensource",
@@ -2373,6 +2373,20 @@
       "total_stars": 500
     },
     {
+      "login": "Apps2Samsung",
+      "name": "Apps2Samsung",
+      "avatar_url": "https://avatars.githubusercontent.com/u/253723308?s=88&v=4",
+      "html_url": "https://github.com/Apps2Samsung",
+      "followers": 209,
+      "following": 0,
+      "public_repos": 11,
+      "location": "Netherlands",
+      "bio": "Sideload your app to your Samsung devices with ease",
+      "company": null,
+      "created_at": "2026-01-08T13:09:49Z",
+      "total_stars": 3617
+    },
+    {
       "login": "ContainerSolutions",
       "name": "Container Solutions",
       "avatar_url": "https://avatars.githubusercontent.com/u/9009380?s=88&v=4",
@@ -2399,20 +2413,6 @@
       "company": null,
       "created_at": "2014-10-02T09:52:43Z",
       "total_stars": 1159
-    },
-    {
-      "login": "Apps2Samsung",
-      "name": "Apps2Samsung",
-      "avatar_url": "https://avatars.githubusercontent.com/u/253723308?s=88&v=4",
-      "html_url": "https://github.com/Apps2Samsung",
-      "followers": 203,
-      "following": 0,
-      "public_repos": 11,
-      "location": "Netherlands",
-      "bio": "Sideload your app to your Samsung devices with ease",
-      "company": null,
-      "created_at": "2026-01-08T13:09:49Z",
-      "total_stars": 3568
     },
     {
       "login": "PowerGridModel",
@@ -2594,9 +2594,9 @@
     {
       "full_name": "Raphire/Win11Debloat",
       "html_url": "https://github.com/Raphire/Win11Debloat",
-      "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other ch",
-      "stargazers_count": 66392,
-      "forks_count": 2982,
+      "description": "A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable tel",
+      "stargazers_count": 66679,
+      "forks_count": 2988,
       "language": "PowerShell",
       "topics": [
         "windows",
