@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Germany",
   "slug": "germany",
-  "generated_at": "2026-12-26T11:49:20.315Z",
+  "generated_at": "2026-12-27T11:51:21.165Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 445673,
     "org_followers": 124609,
     "user_stars": 1677482,
-    "org_stars": 1814705
+    "org_stars": 1819895
   },
   "queries": [
     {
@@ -1981,20 +1981,6 @@
       "total_stars": 8332
     },
     {
-      "login": "opf",
-      "name": "OpenProject",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1756674?s=88&v=4",
-      "html_url": "https://github.com/opf",
-      "followers": 872,
-      "following": 0,
-      "public_repos": 78,
-      "location": "Berlin",
-      "bio": "The leading open source project management and team collaboration software.",
-      "company": null,
-      "created_at": "2012-05-20T12:56:12Z",
-      "total_stars": 19433
-    },
-    {
       "login": "hetznercloud",
       "name": "Hetzner Cloud",
       "avatar_url": "https://avatars.githubusercontent.com/u/22154697?s=88&v=4",
@@ -2007,6 +1993,20 @@
       "company": null,
       "created_at": "2016-09-12T17:07:15Z",
       "total_stars": 7137
+    },
+    {
+      "login": "opf",
+      "name": "OpenProject",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1756674?s=88&v=4",
+      "html_url": "https://github.com/opf",
+      "followers": 872,
+      "following": 0,
+      "public_repos": 78,
+      "location": "Berlin",
+      "bio": "The leading open source project management and team collaboration software.",
+      "company": null,
+      "created_at": "2012-05-20T12:56:12Z",
+      "total_stars": 19433
     },
     {
       "login": "camaraproject",
@@ -2485,20 +2485,6 @@
       "total_stars": 2239
     },
     {
-      "login": "tum-vision",
-      "name": "TUM Computer Vision Group",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2872083?s=88&v=4",
-      "html_url": "https://github.com/tum-vision",
-      "followers": 504,
-      "following": 0,
-      "public_repos": 47,
-      "location": "Munich, Germany",
-      "bio": null,
-      "company": null,
-      "created_at": "2012-11-23T14:32:40Z",
-      "total_stars": 8018
-    },
-    {
       "login": "stackitcloud",
       "name": "STACKIT",
       "avatar_url": "https://avatars.githubusercontent.com/u/55577607?s=88&v=4",
@@ -2511,6 +2497,20 @@
       "company": null,
       "created_at": "2019-09-20T07:42:44Z",
       "total_stars": 1168
+    },
+    {
+      "login": "tum-vision",
+      "name": "TUM Computer Vision Group",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2872083?s=88&v=4",
+      "html_url": "https://github.com/tum-vision",
+      "followers": 504,
+      "following": 0,
+      "public_repos": 47,
+      "location": "Munich, Germany",
+      "bio": null,
+      "company": null,
+      "created_at": "2012-11-23T14:32:40Z",
+      "total_stars": 8018
     },
     {
       "login": "SAP-docs",
@@ -2541,18 +2541,18 @@
       "total_stars": 8912
     },
     {
-      "login": "otto-ec",
-      "name": "otto-ec",
-      "avatar_url": "https://avatars.githubusercontent.com/u/37399351?s=88&v=4",
-      "html_url": "https://github.com/otto-ec",
+      "login": "tum-pbs",
+      "name": "TUM Physics-based Simulation",
+      "avatar_url": "https://avatars.githubusercontent.com/u/57992617?s=88&v=4",
+      "html_url": "https://github.com/tum-pbs",
       "followers": 489,
       "following": 0,
-      "public_repos": 0,
-      "location": "Hamburg, Germany",
-      "bio": "OTTO MA-EC E-Commerce Innovation & -Plattform",
+      "public_repos": 59,
+      "location": "Munich!",
+      "bio": null,
       "company": null,
-      "created_at": "2018-03-15T08:54:31Z",
-      "total_stars": 0
+      "created_at": "2019-11-20T12:24:45Z",
+      "total_stars": 5190
     }
   ],
   "repos": [

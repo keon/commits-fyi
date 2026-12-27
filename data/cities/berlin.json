@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Berlin",
   "slug": "berlin",
-  "generated_at": "2026-12-26T11:45:39.573Z",
+  "generated_at": "2026-12-27T11:49:31.447Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 274399,
     "org_followers": 33845,
     "user_stars": 989258,
-    "org_stars": 750525
+    "org_stars": 750522
   },
   "queries": [
     {
@@ -2023,20 +2023,6 @@
       "total_stars": 774
     },
     {
-      "login": "think-cell",
-      "name": "think-cell",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6841334?s=88&v=4",
-      "html_url": "https://github.com/think-cell",
-      "followers": 192,
-      "following": 0,
-      "public_repos": 4,
-      "location": "Berlin",
-      "bio": "We are looking for smart, creative developers with a solid theoretical background.",
-      "company": null,
-      "created_at": "2014-03-03T16:00:38Z",
-      "total_stars": 585
-    },
-    {
       "login": "gis-ops",
       "name": "GIS • OPS",
       "avatar_url": "https://avatars.githubusercontent.com/u/45774496?s=88&v=4",
@@ -2049,6 +2035,20 @@
       "company": null,
       "created_at": "2018-12-10T22:55:53Z",
       "total_stars": 324
+    },
+    {
+      "login": "think-cell",
+      "name": "think-cell",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6841334?s=88&v=4",
+      "html_url": "https://github.com/think-cell",
+      "followers": 192,
+      "following": 0,
+      "public_repos": 4,
+      "location": "Berlin",
+      "bio": "We are looking for smart, creative developers with a solid theoretical background.",
+      "company": null,
+      "created_at": "2014-03-03T16:00:38Z",
+      "total_stars": 585
     },
     {
       "login": "zalando-incubator",
@@ -2356,7 +2356,7 @@
       "bio": "Tools to nurture your knowledge garden",
       "company": null,
       "created_at": "2014-11-02T10:18:19Z",
-      "total_stars": 4733
+      "total_stars": 4730
     },
     {
       "login": "NativeInstruments",
