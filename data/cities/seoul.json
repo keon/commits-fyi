@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Seoul",
   "slug": "seoul",
-  "generated_at": "2026-12-27T11:50:23.152Z",
+  "generated_at": "2026-12-28T14:22:03.135Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 110053,
+    "user_followers": 110103,
     "org_followers": 11315,
-    "user_stars": 565283,
+    "user_stars": 563655,
     "org_stars": 84699
   },
   "queries": [
@@ -247,7 +247,7 @@
       "name": "Jihyun",
       "avatar_url": "https://avatars.githubusercontent.com/u/63479002?s=88&u=427dcde3e9dbe620091d406e184c2c31cfb4c1c6&v=4",
       "html_url": "https://github.com/infoversedev",
-      "followers": 1421,
+      "followers": 1415,
       "following": 1333,
       "public_repos": 33,
       "location": "Seoul, South Korea",
@@ -345,8 +345,8 @@
       "name": "Sungmin",
       "avatar_url": "https://avatars.githubusercontent.com/u/159025806?s=88&u=6ea92484dd4b11ea93acc3ec8f9fd6b5eec8fae5&v=4",
       "html_url": "https://github.com/Maceta1994",
-      "followers": 1051,
-      "following": 7685,
+      "followers": 1107,
+      "following": 7681,
       "public_repos": 51,
       "location": "Seoul, South Korea",
       "bio": "Full-stack dev who loves open source, coffee, and building scalable services in JavaScript and Go.",
@@ -1405,6 +1405,20 @@
       "total_stars": 1001
     },
     {
+      "login": "shinsunyoung",
+      "name": "Sunyoung Shin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/42836576?s=88&u=96862c1b1a3f0f7b365ccba7f01f917f945bcb73&v=4",
+      "html_url": "https://github.com/shinsunyoung",
+      "followers": 495,
+      "following": 16,
+      "public_repos": 16,
+      "location": "Seoul, South Korea",
+      "bio": null,
+      "company": "@dramancompany",
+      "created_at": "2018-08-30T11:23:18Z",
+      "total_stars": 432
+    },
+    {
       "login": "kh-kim",
       "name": "Kim, Ki Hyun",
       "avatar_url": "https://avatars.githubusercontent.com/u/18007785?s=88&u=24c7f046a0ae72f909d445bad09788cf5ac90763&v=4",
@@ -1417,20 +1431,6 @@
       "company": null,
       "created_at": "2016-03-22T13:13:42Z",
       "total_stars": 1348
-    },
-    {
-      "login": "lqez",
-      "name": "Hyunwoo Park",
-      "avatar_url": "https://avatars.githubusercontent.com/u/579366?s=88&v=4",
-      "html_url": "https://github.com/lqez",
-      "followers": 495,
-      "following": 115,
-      "public_repos": 81,
-      "location": "Seoul, Korea",
-      "bio": "An ordinary developer",
-      "company": "zerobased.co",
-      "created_at": "2011-01-23T16:35:35Z",
-      "total_stars": 2060
     }
   ],
   "orgs": [
@@ -3273,8 +3273,8 @@
       "full_name": "pookjw/HermesEnabler",
       "html_url": "https://github.com/pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-      "stargazers_count": 3016,
-      "forks_count": 233,
+      "stargazers_count": 3036,
+      "forks_count": 234,
       "language": "Objective-C",
       "topics": [],
       "owner_login": "pookjw",

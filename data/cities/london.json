@@ -2,17 +2,17 @@
   "kind": "city",
   "name": "London",
   "slug": "london",
-  "generated_at": "2026-12-27T11:49:30.035Z",
+  "generated_at": "2026-12-28T14:21:11.982Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 431468,
-    "org_followers": 80936,
+    "user_followers": 431600,
+    "org_followers": 78704,
     "user_stars": 1176484,
-    "org_stars": 824268
+    "org_stars": 807198
   },
   "queries": [
     {
@@ -523,6 +523,20 @@
       "total_stars": 33068
     },
     {
+      "login": "temptypo",
+      "name": "typo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
+      "html_url": "https://github.com/temptypo",
+      "followers": 3085,
+      "following": 28924,
+      "public_repos": 0,
+      "location": "SF | London",
+      "bio": "In order to understand recursion, one must first understand recursion.",
+      "company": null,
+      "created_at": "2025-02-23T00:27:15Z",
+      "total_stars": 0
+    },
+    {
       "login": "dli",
       "name": "David Li",
       "avatar_url": "https://avatars.githubusercontent.com/u/8669769?s=88&u=309f01cdb5f22d3304fa4aa7e1b51b66732c7a28&v=4",
@@ -535,20 +549,6 @@
       "company": null,
       "created_at": "2014-09-05T15:16:09Z",
       "total_stars": 6806
-    },
-    {
-      "login": "temptypo",
-      "name": "typo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
-      "html_url": "https://github.com/temptypo",
-      "followers": 2953,
-      "following": 28928,
-      "public_repos": 0,
-      "location": "SF | London",
-      "bio": "In order to understand recursion, one must first understand recursion.",
-      "company": null,
-      "created_at": "2025-02-23T00:27:15Z",
-      "total_stars": 0
     },
     {
       "login": "riggaroo",
@@ -1531,20 +1531,6 @@
       "company": null,
       "created_at": "2018-01-02T21:45:14Z",
       "total_stars": 18695
-    },
-    {
-      "login": "Effect-TS",
-      "name": "Effect",
-      "avatar_url": "https://avatars.githubusercontent.com/u/77678942?s=88&v=4",
-      "html_url": "https://github.com/Effect-TS",
-      "followers": 2380,
-      "following": 0,
-      "public_repos": 29,
-      "location": "London",
-      "bio": "A set of libraries to write better TypeScript",
-      "company": null,
-      "created_at": "2021-01-19T13:55:17Z",
-      "total_stars": 21001
     },
     {
       "login": "snyk",
@@ -2553,6 +2539,20 @@
       "company": null,
       "created_at": "2016-07-15T16:37:13Z",
       "total_stars": 6879
+    },
+    {
+      "login": "esl",
+      "name": "Erlang Solutions",
+      "avatar_url": "https://avatars.githubusercontent.com/u/283412?s=88&v=4",
+      "html_url": "https://github.com/esl",
+      "followers": 148,
+      "following": 0,
+      "public_repos": 124,
+      "location": "London, UK",
+      "bio": "Large scale systems - Powered by Erlang & Elixir",
+      "company": null,
+      "created_at": "2010-05-21T14:22:11Z",
+      "total_stars": 3931
     }
   ],
   "repos": [
@@ -2928,25 +2928,6 @@
       "owner_login": "matryer",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/101659?s=88&u=03382a41e9f7a37ccf8a4f8ce3ca62f524ff25ed&v=4",
       "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "Effect-TS/effect",
-      "html_url": "https://github.com/Effect-TS/effect",
-      "description": "Build production-ready applications in TypeScript",
-      "stargazers_count": 18050,
-      "forks_count": 1040,
-      "language": "TypeScript",
-      "topics": [
-        "effect",
-        "javascript",
-        "cli",
-        "opentelemetry",
-        "platform"
-      ],
-      "owner_login": "Effect-TS",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/77678942?s=88&v=4",
-      "owner_type": "Organization",
       "fork": false
     },
     {
@@ -3402,6 +3383,25 @@
       ],
       "owner_login": "HariSekhon",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/2211051?s=88&u=7747a673d98078d50467ba6e4d4f3a2f17b6db17&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
+      "full_name": "steipete/Aspects",
+      "html_url": "https://github.com/steipete/Aspects",
+      "description": "Delightful, simple library for aspect oriented programming in Objective-C and Swift.",
+      "stargazers_count": 8404,
+      "forks_count": 1260,
+      "language": "Objective-C",
+      "topics": [
+        "objectivec",
+        "aspects",
+        "objective-c",
+        "hooks",
+        "swift"
+      ],
+      "owner_login": "steipete",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/58493?s=88&u=95a4fccef3d341039661c427695691a664e333ba&v=4",
       "owner_type": "User",
       "fork": false
     }

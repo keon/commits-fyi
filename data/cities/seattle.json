@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Seattle",
   "slug": "seattle",
-  "generated_at": "2026-12-27T11:49:27.483Z",
+  "generated_at": "2026-12-28T14:21:06.075Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 362791,
+    "user_followers": 362808,
     "org_followers": 270460,
-    "user_stars": 923967,
+    "user_stars": 923446,
     "org_stars": 2822832
   },
   "queries": [
@@ -217,16 +217,16 @@
     {
       "login": "rhiever",
       "name": "Randy Olson",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1719223?s=88&u=602ec9bdfedf20c6aa1babbc553b6eed41dc5523&v=4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1719223?s=88&u=a036084474f6a488e610adbe381b97afe5183f48&v=4",
       "html_url": "https://github.com/rhiever",
-      "followers": 6679,
+      "followers": 6681,
       "following": 6,
       "public_repos": 49,
       "location": "Greater Seattle Area",
       "bio": "I'm an Applied AI Engineer at OpenAI. I work on LLM evals and write about AI and data visualization.",
       "company": "OpenAI",
       "created_at": "2012-05-08T18:42:51Z",
-      "total_stars": 10596
+      "total_stars": 10599
     },
     {
       "login": "TheLarkInn",
@@ -849,7 +849,7 @@
       "name": "Nicky",
       "avatar_url": "https://avatars.githubusercontent.com/u/133392337?s=88&u=d9ee3a4adf72d9413124b64673ab30c617c5dcfd&v=4",
       "html_url": "https://github.com/deathblock",
-      "followers": 1770,
+      "followers": 1772,
       "following": 1583,
       "public_repos": 60,
       "location": "Seattle, United States",
@@ -1073,7 +1073,7 @@
       "name": "Michael",
       "avatar_url": "https://avatars.githubusercontent.com/u/219093509?s=88&u=ad1fba7f3fdc1429f194b6bb14245d76bc7b19af&v=4",
       "html_url": "https://github.com/programmerbnd",
-      "followers": 1446,
+      "followers": 1444,
       "following": 1327,
       "public_repos": 44,
       "location": "Seattle, United States",
@@ -1307,20 +1307,6 @@
       "total_stars": 482
     },
     {
-      "login": "thejesh23",
-      "name": "Thejesh",
-      "avatar_url": "https://avatars.githubusercontent.com/u/35212698?s=88&u=6db90cfff4ece426fb6d064826b4320b1edbe0b1&v=4",
-      "html_url": "https://github.com/thejesh23",
-      "followers": 1312,
-      "following": 177,
-      "public_repos": 16,
-      "location": "Seattle , WA",
-      "bio": "Software Engineer at Microsoft · CPython contributor · Writing git log --ai on Substack . Created sigdrift ",
-      "company": "Microsoft",
-      "created_at": "2018-01-08T05:50:20Z",
-      "total_stars": 156
-    },
-    {
       "login": "TylerLeonhardt",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/2644648?s=88&u=ebccd1380f75cc485b0654c883aa34edbbfc3b27&v=4",
@@ -1333,6 +1319,20 @@
       "company": "@Microsoft @Visual-Studio-Code",
       "created_at": "2012-10-24T22:45:31Z",
       "total_stars": 377
+    },
+    {
+      "login": "thejesh23",
+      "name": "Thejesh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35212698?s=88&u=6db90cfff4ece426fb6d064826b4320b1edbe0b1&v=4",
+      "html_url": "https://github.com/thejesh23",
+      "followers": 1310,
+      "following": 195,
+      "public_repos": 18,
+      "location": "Seattle , WA",
+      "bio": "Software Engineer at Microsoft · CPython contributor · Writing git log --ai on Substack . Created sigdrift ",
+      "company": "Microsoft",
+      "created_at": "2018-01-08T05:50:20Z",
+      "total_stars": 156
     },
     {
       "login": "piiswrong",
@@ -1391,6 +1391,20 @@
       "total_stars": 4882
     },
     {
+      "login": "joestarChan",
+      "name": "Alexander",
+      "avatar_url": "https://avatars.githubusercontent.com/u/105496335?s=88&v=4",
+      "html_url": "https://github.com/joestarChan",
+      "followers": 1222,
+      "following": 12584,
+      "public_repos": 54,
+      "location": "Seattle, United States",
+      "bio": "Full-stack dev who loves building APIs, hacking open-source projects, and sipping coffee while debugging.",
+      "company": "Nimbusplatform",
+      "created_at": "2022-05-13T11:57:13Z",
+      "total_stars": 1255
+    },
+    {
       "login": "bterlson",
       "name": "Brian Terlson",
       "avatar_url": "https://avatars.githubusercontent.com/u/11236?s=88&v=4",
@@ -1417,20 +1431,6 @@
       "company": null,
       "created_at": "2010-05-15T10:13:03Z",
       "total_stars": 7078
-    },
-    {
-      "login": "snakajima",
-      "name": "Satoshi Nakajima",
-      "avatar_url": "https://avatars.githubusercontent.com/u/139827?s=88&u=b72b05584a295eb44e0d0c5bf83b90d68321a81c&v=4",
-      "html_url": "https://github.com/snakajima",
-      "followers": 1205,
-      "following": 1,
-      "public_repos": 73,
-      "location": "Seattle WA, USA",
-      "bio": "Software Engineer &\r\nEntrepreneur",
-      "company": "graphAI, mulmocast",
-      "created_at": "2009-10-14T18:06:53Z",
-      "total_stars": 1779
     }
   ],
   "orgs": [

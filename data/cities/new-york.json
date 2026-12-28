@@ -2,17 +2,17 @@
   "kind": "city",
   "name": "New York",
   "slug": "new-york",
-  "generated_at": "2026-12-27T11:49:25.428Z",
+  "generated_at": "2026-12-28T14:21:02.502Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 552246,
+    "user_followers": 552428,
     "org_followers": 147972,
     "user_stars": 1919569,
-    "org_stars": 1616989
+    "org_stars": 1617023
   },
   "queries": [
     {
@@ -859,6 +859,20 @@
       "total_stars": 2038
     },
     {
+      "login": "bmxv",
+      "name": "Brian Miller",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366734860?s=88&u=9a54f6f3aa75bf0c8f7df71b672912806db330be&v=4",
+      "html_url": "https://github.com/bmxv",
+      "followers": 3014,
+      "following": 30381,
+      "public_repos": 0,
+      "location": "New York",
+      "bio": null,
+      "company": "Makers",
+      "created_at": "2026-12-08T23:05:44Z",
+      "total_stars": 0
+    },
+    {
       "login": "SwiftfulThinking",
       "name": "Nick Sarno",
       "avatar_url": "https://avatars.githubusercontent.com/u/44950578?s=88&u=1cac958eb4fe071f3b7ef7dd8d08a7bc1b854fae&v=4",
@@ -913,20 +927,6 @@
       "company": "Apollo Graph, Inc (formerly: Meteor, Facebook/Instagram, Quora, Mozilla)",
       "created_at": "2008-04-08T03:26:35Z",
       "total_stars": 8237
-    },
-    {
-      "login": "bmxv",
-      "name": "Brian Miller",
-      "avatar_url": "https://avatars.githubusercontent.com/u/366734860?s=88&u=9a54f6f3aa75bf0c8f7df71b672912806db330be&v=4",
-      "html_url": "https://github.com/bmxv",
-      "followers": 2832,
-      "following": 30385,
-      "public_repos": 0,
-      "location": "New York",
-      "bio": null,
-      "company": "Makers",
-      "created_at": "2026-12-08T23:05:44Z",
-      "total_stars": 0
     },
     {
       "login": "thesephist",
@@ -2541,18 +2541,18 @@
       "total_stars": 1026
     },
     {
-      "login": "flatiron-school",
-      "name": "Flatiron School",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2180076?s=88&v=4",
-      "html_url": "https://github.com/flatiron-school",
+      "login": "RoonLabs",
+      "name": "Roon Labs LLC",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15744118?s=88&v=4",
+      "html_url": "https://github.com/RoonLabs",
       "followers": 207,
       "following": 0,
-      "public_repos": 791,
-      "location": "NYC",
+      "public_repos": 24,
+      "location": "New York, NY",
       "bio": null,
       "company": null,
-      "created_at": "2012-08-19T21:46:14Z",
-      "total_stars": 269
+      "created_at": "2015-11-09T20:08:21Z",
+      "total_stars": 303
     }
   ],
   "repos": [

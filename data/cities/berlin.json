@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Berlin",
   "slug": "berlin",
-  "generated_at": "2026-12-27T11:49:31.447Z",
+  "generated_at": "2026-12-28T14:21:13.818Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 274399,
+    "user_followers": 274614,
     "org_followers": 33845,
-    "user_stars": 989258,
+    "user_stars": 987175,
     "org_stars": 750522
   },
   "queries": [
@@ -1153,6 +1153,20 @@
       "total_stars": 5906
     },
     {
+      "login": "matrizsistemas18",
+      "name": "Lukas",
+      "avatar_url": "https://avatars.githubusercontent.com/u/349165492?s=88&v=4",
+      "html_url": "https://github.com/matrizsistemas18",
+      "followers": 1261,
+      "following": 12585,
+      "public_repos": 53,
+      "location": "Berlin, Germany",
+      "bio": "Building SaaS tools for creators, automating workflows and sipping coffee at midnight ☕",
+      "company": "Neuronest",
+      "created_at": "2026-10-28T05:44:23Z",
+      "total_stars": 1263
+    },
+    {
       "login": "mr-mig",
       "name": "Alexey Migutsky",
       "avatar_url": "https://avatars.githubusercontent.com/u/1062491?s=88&u=58a0cc5eae3f79cdb3720a6cc4ee3cc354e89706&v=4",
@@ -1297,14 +1311,14 @@
       "name": "Lukas",
       "avatar_url": "https://avatars.githubusercontent.com/u/209207831?s=88&u=4a71b5d1eb910314538a5b5e1b2d7237cc70f606&v=4",
       "html_url": "https://github.com/raiinaa",
-      "followers": 1150,
+      "followers": 1148,
       "following": 866,
-      "public_repos": 53,
+      "public_repos": 54,
       "location": "Berlin, Germany",
       "bio": "Full-stack dev, coffee addict, building scalable web apps and learning new tech daily.",
       "company": null,
       "created_at": "2025-04-26T05:08:39Z",
-      "total_stars": 586
+      "total_stars": 590
     },
     {
       "login": "annaveth",
@@ -1417,20 +1431,6 @@
       "company": "@camunda ",
       "created_at": "2011-11-24T08:32:44Z",
       "total_stars": 2587
-    },
-    {
-      "login": "adamwiggins",
-      "name": "Adam Wiggins",
-      "avatar_url": "https://avatars.githubusercontent.com/u/177?s=88&u=e64c0d720f2bc1aea2e8fda20e955c0b088f50bd&v=4",
-      "html_url": "https://github.com/adamwiggins",
-      "followers": 1044,
-      "following": 16,
-      "public_repos": 66,
-      "location": "Berlin",
-      "bio": "Making computers better. Ink & Switch, Heroku, Muse, Local First Conf.",
-      "company": null,
-      "created_at": "2008-02-10T19:58:31Z",
-      "total_stars": 3350
     }
   ],
   "orgs": [
@@ -2519,7 +2519,7 @@
       "html_url": "https://github.com/xemantic",
       "followers": 94,
       "following": 0,
-      "public_repos": 84,
+      "public_repos": 86,
       "location": "Berlin",
       "bio": "a collective of applied philosophy, writing humanistic code, while researching the symbiosis of humans and our digital machines",
       "company": null,

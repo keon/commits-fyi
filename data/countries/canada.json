@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Canada",
   "slug": "canada",
-  "generated_at": "2026-12-27T11:51:32.339Z",
+  "generated_at": "2026-12-28T14:23:11.257Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 412193,
     "org_followers": 72950,
     "user_stars": 1065346,
-    "org_stars": 1120316
+    "org_stars": 1120317
   },
   "queries": [
     {
@@ -2387,20 +2387,6 @@
       "total_stars": 6959
     },
     {
-      "login": "JOMACS-IT",
-      "name": "JOMACS-Tech-Academy",
-      "avatar_url": "https://avatars.githubusercontent.com/u/128205306?s=88&v=4",
-      "html_url": "https://github.com/JOMACS-IT",
-      "followers": 348,
-      "following": 0,
-      "public_repos": 22,
-      "location": "Canada",
-      "bio": null,
-      "company": null,
-      "created_at": "2023-03-18T04:29:12Z",
-      "total_stars": 1
-    },
-    {
       "login": "unsplash",
       "name": "Unsplash",
       "avatar_url": "https://avatars.githubusercontent.com/u/9951955?s=88&v=4",
@@ -2413,6 +2399,20 @@
       "company": null,
       "created_at": "2014-11-25T19:21:41Z",
       "total_stars": 9964
+    },
+    {
+      "login": "JOMACS-IT",
+      "name": "JOMACS-Tech-Academy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/128205306?s=88&v=4",
+      "html_url": "https://github.com/JOMACS-IT",
+      "followers": 348,
+      "following": 0,
+      "public_repos": 22,
+      "location": "Canada",
+      "bio": null,
+      "company": null,
+      "created_at": "2023-03-18T04:29:12Z",
+      "total_stars": 1
     },
     {
       "login": "vltpkg",
@@ -2496,7 +2496,7 @@
       "bio": "search every byte",
       "company": null,
       "created_at": "2023-11-15T14:26:51Z",
-      "total_stars": 662
+      "total_stars": 663
     },
     {
       "login": "Sonarr",

@@ -2,17 +2,17 @@
   "kind": "country",
   "name": "United Kingdom",
   "slug": "united-kingdom",
-  "generated_at": "2026-12-27T11:50:29.339Z",
+  "generated_at": "2026-12-28T14:22:11.659Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 588786,
-    "org_followers": 169998,
+    "user_followers": 588918,
+    "org_followers": 168973,
     "user_stars": 1716135,
-    "org_stars": 1687306
+    "org_stars": 1666596
   },
   "queries": [
     {
@@ -467,20 +467,6 @@
       "total_stars": 18960
     },
     {
-      "login": "surma",
-      "name": "Surma",
-      "avatar_url": "https://avatars.githubusercontent.com/u/234957?s=88&v=4",
-      "html_url": "https://github.com/surma",
-      "followers": 4602,
-      "following": 0,
-      "public_repos": 35,
-      "location": "Bristol, England",
-      "bio": "DX at Shopify. Web Platform Advocate. Craving simplicity, finding it nowhere. Internetrovert 🏳️‍🌈",
-      "company": "Shopify",
-      "created_at": "2010-04-01T13:22:38Z",
-      "total_stars": 2638
-    },
-    {
       "login": "threepointone",
       "name": "Sunil Pai",
       "avatar_url": "https://avatars.githubusercontent.com/u/18808?s=88&v=4",
@@ -493,6 +479,20 @@
       "company": "Cloudflare, Inc.",
       "created_at": "2008-07-29T12:17:53Z",
       "total_stars": 8575
+    },
+    {
+      "login": "surma",
+      "name": "Surma",
+      "avatar_url": "https://avatars.githubusercontent.com/u/234957?s=88&v=4",
+      "html_url": "https://github.com/surma",
+      "followers": 4602,
+      "following": 0,
+      "public_repos": 35,
+      "location": "Bristol, England",
+      "bio": "DX at Shopify. Web Platform Advocate. Craving simplicity, finding it nowhere. Internetrovert 🏳️‍🌈",
+      "company": "Shopify",
+      "created_at": "2010-04-01T13:22:38Z",
+      "total_stars": 2638
     },
     {
       "login": "MikeMcQuaid",
@@ -859,6 +859,20 @@
       "total_stars": 33068
     },
     {
+      "login": "temptypo",
+      "name": "typo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
+      "html_url": "https://github.com/temptypo",
+      "followers": 3085,
+      "following": 28924,
+      "public_repos": 0,
+      "location": "SF | London",
+      "bio": "In order to understand recursion, one must first understand recursion.",
+      "company": null,
+      "created_at": "2025-02-23T00:27:15Z",
+      "total_stars": 0
+    },
+    {
       "login": "dli",
       "name": "David Li",
       "avatar_url": "https://avatars.githubusercontent.com/u/8669769?s=88&u=309f01cdb5f22d3304fa4aa7e1b51b66732c7a28&v=4",
@@ -871,20 +885,6 @@
       "company": null,
       "created_at": "2014-09-05T15:16:09Z",
       "total_stars": 6806
-    },
-    {
-      "login": "temptypo",
-      "name": "typo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/200442376?s=88&u=0d2b0fdf9f562f98bb1547c294136b051f30ce31&v=4",
-      "html_url": "https://github.com/temptypo",
-      "followers": 2953,
-      "following": 28928,
-      "public_repos": 0,
-      "location": "SF | London",
-      "bio": "In order to understand recursion, one must first understand recursion.",
-      "company": null,
-      "created_at": "2025-02-23T00:27:15Z",
-      "total_stars": 0
     },
     {
       "login": "riggaroo",
@@ -1645,20 +1645,6 @@
       "total_stars": 0
     },
     {
-      "login": "Effect-TS",
-      "name": "Effect",
-      "avatar_url": "https://avatars.githubusercontent.com/u/77678942?s=88&v=4",
-      "html_url": "https://github.com/Effect-TS",
-      "followers": 2380,
-      "following": 0,
-      "public_repos": 29,
-      "location": "London",
-      "bio": "A set of libraries to write better TypeScript",
-      "company": null,
-      "created_at": "2021-01-19T13:55:17Z",
-      "total_stars": 21001
-    },
-    {
       "login": "owid",
       "name": "Our World in Data",
       "avatar_url": "https://avatars.githubusercontent.com/u/14187135?s=88&v=4",
@@ -1839,6 +1825,20 @@
       "company": null,
       "created_at": "2022-11-25T08:43:37Z",
       "total_stars": 11874
+    },
+    {
+      "login": "Evolution-X",
+      "name": "Evolution X",
+      "avatar_url": "https://avatars.githubusercontent.com/u/165590896?s=88&v=4",
+      "html_url": "https://github.com/Evolution-X",
+      "followers": 1355,
+      "following": 0,
+      "public_repos": 98,
+      "location": "United Kingdom",
+      "bio": null,
+      "company": null,
+      "created_at": "2024-03-31T19:11:22Z",
+      "total_stars": 291
     },
     {
       "login": "AztecProtocol",
@@ -3136,25 +3136,6 @@
       "fork": false
     },
     {
-      "full_name": "Effect-TS/effect",
-      "html_url": "https://github.com/Effect-TS/effect",
-      "description": "Build production-ready applications in TypeScript",
-      "stargazers_count": 18050,
-      "forks_count": 1040,
-      "language": "TypeScript",
-      "topics": [
-        "effect",
-        "javascript",
-        "cli",
-        "opentelemetry",
-        "platform"
-      ],
-      "owner_login": "Effect-TS",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/77678942?s=88&v=4",
-      "owner_type": "Organization",
-      "fork": false
-    },
-    {
       "full_name": "playcanvas/engine",
       "html_url": "https://github.com/playcanvas/engine",
       "description": "Open-source web graphics engine built on WebGPU and WebGL2",
@@ -3437,6 +3418,19 @@
       ],
       "owner_login": "playcanvas",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/1030579?s=88&v=4",
+      "owner_type": "Organization",
+      "fork": false
+    },
+    {
+      "full_name": "londonappbrewery/Flutter-Course-Resources",
+      "html_url": "https://github.com/londonappbrewery/Flutter-Course-Resources",
+      "description": "Learn to Code While Building Apps - The Complete Flutter Development Bootcamp",
+      "stargazers_count": 10519,
+      "forks_count": 3075,
+      "language": null,
+      "topics": [],
+      "owner_login": "londonappbrewery",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/6323616?s=88&v=4",
       "owner_type": "Organization",
       "fork": false
     }

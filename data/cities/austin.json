@@ -2,16 +2,16 @@
   "kind": "city",
   "name": "Austin",
   "slug": "austin",
-  "generated_at": "2026-12-27T11:49:28.190Z",
+  "generated_at": "2026-12-28T14:21:08.513Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 169424,
+    "user_followers": 169426,
     "org_followers": 42977,
-    "user_stars": 515297,
+    "user_stars": 515293,
     "org_stars": 508634
   },
   "queries": [
@@ -655,12 +655,12 @@
       "html_url": "https://github.com/dthree",
       "followers": 987,
       "following": 43,
-      "public_repos": 9,
+      "public_repos": 10,
       "location": "Austin",
       "bio": "Co-founder/CTO MindCloud",
       "company": "MindCloud",
       "created_at": "2014-12-27T01:40:22Z",
-      "total_stars": 17302
+      "total_stars": 17299
     },
     {
       "login": "tpolecat",
@@ -737,7 +737,7 @@
       "name": "Brendan Kenny",
       "avatar_url": "https://avatars.githubusercontent.com/u/316891?s=88&u=171a6cd2eeea7ecf7b15d30773e03360678a68a5&v=4",
       "html_url": "https://github.com/brendankenny",
-      "followers": 847,
+      "followers": 848,
       "following": 1,
       "public_repos": 12,
       "location": "Austin, TX",
@@ -758,21 +758,7 @@
       "bio": null,
       "company": null,
       "created_at": "2008-03-06T05:01:32Z",
-      "total_stars": 2169
-    },
-    {
-      "login": "billerickson",
-      "name": "Bill Erickson",
-      "avatar_url": "https://avatars.githubusercontent.com/u/685131?s=88&u=35280979f91d7e7d87c51f575e5eac51c12bcb8f&v=4",
-      "html_url": "https://github.com/billerickson",
-      "followers": 836,
-      "following": 6,
-      "public_repos": 88,
-      "location": "Austin, TX",
-      "bio": null,
-      "company": null,
-      "created_at": "2011-03-23T01:47:07Z",
-      "total_stars": 2019
+      "total_stars": 2168
     },
     {
       "login": "hu-po",
@@ -787,6 +773,20 @@
       "company": null,
       "created_at": "2014-08-19T15:48:30Z",
       "total_stars": 795
+    },
+    {
+      "login": "billerickson",
+      "name": "Bill Erickson",
+      "avatar_url": "https://avatars.githubusercontent.com/u/685131?s=88&u=35280979f91d7e7d87c51f575e5eac51c12bcb8f&v=4",
+      "html_url": "https://github.com/billerickson",
+      "followers": 836,
+      "following": 6,
+      "public_repos": 88,
+      "location": "Austin, TX",
+      "bio": null,
+      "company": null,
+      "created_at": "2011-03-23T01:47:07Z",
+      "total_stars": 2019
     },
     {
       "login": "aaronj1335",
@@ -1227,7 +1227,7 @@
       "name": "Chris Taylor",
       "avatar_url": "https://avatars.githubusercontent.com/u/252193?s=88&u=95fa725b3e0ae4d9cc281ba9d64c2c1035bbbcb7&v=4",
       "html_url": "https://github.com/catid",
-      "followers": 550,
+      "followers": 551,
       "following": 27,
       "public_repos": 140,
       "location": "Austin, TX",
@@ -2894,7 +2894,7 @@
       "full_name": "dthree/cash",
       "html_url": "https://github.com/dthree/cash",
       "description": "Cross-platform Linux commands in ES6",
-      "stargazers_count": 7717,
+      "stargazers_count": 7716,
       "forks_count": 197,
       "language": "JavaScript",
       "topics": [],
@@ -3039,7 +3039,7 @@
       "full_name": "dthree/vorpal",
       "html_url": "https://github.com/dthree/vorpal",
       "description": "Node's framework for interactive CLIs",
-      "stargazers_count": 5615,
+      "stargazers_count": 5613,
       "forks_count": 278,
       "language": "JavaScript",
       "topics": [
