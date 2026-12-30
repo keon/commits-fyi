@@ -2,17 +2,17 @@
   "kind": "country",
   "name": "France",
   "slug": "france",
-  "generated_at": "2026-12-29T13:40:58.995Z",
+  "generated_at": "2026-12-30T12:54:09.088Z",
   "counts": {
     "users": 100,
     "orgs": 80,
     "repos": 50
   },
   "totals": {
-    "user_followers": 336983,
-    "org_followers": 136461,
-    "user_stars": 1468419,
-    "org_stars": 1516621
+    "user_followers": 337070,
+    "org_followers": 136462,
+    "user_stars": 1470871,
+    "org_stars": 1516623
   },
   "queries": [
     {
@@ -1083,6 +1083,20 @@
       "total_stars": 1039
     },
     {
+      "login": "walidboulanouar",
+      "name": "Boulanouar Walid",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72222865?s=88&u=05fdc78dfc064de77ab5d435b409378ce9194113&v=4",
+      "html_url": "https://github.com/walidboulanouar",
+      "followers": 1710,
+      "following": 58,
+      "public_repos": 74,
+      "location": "Paris, France",
+      "bio": "Building agents more than you can count",
+      "company": null,
+      "created_at": "2020-10-01T17:54:05Z",
+      "total_stars": 48293
+    },
+    {
       "login": "GuillaumeGomez",
       "name": "Guillaume Gomez",
       "avatar_url": "https://avatars.githubusercontent.com/u/3050060?s=88&u=6ca85464b07c5464a052250a4fc3e3f9c03c97ed&v=4",
@@ -1165,20 +1179,6 @@
       "company": "@gnolang, @berty, ...",
       "created_at": "2009-06-10T16:36:20Z",
       "total_stars": 13405
-    },
-    {
-      "login": "walidboulanouar",
-      "name": "Boulanouar Walid",
-      "avatar_url": "https://avatars.githubusercontent.com/u/72222865?s=88&u=05fdc78dfc064de77ab5d435b409378ce9194113&v=4",
-      "html_url": "https://github.com/walidboulanouar",
-      "followers": 1623,
-      "following": 58,
-      "public_repos": 74,
-      "location": "Paris, France",
-      "bio": "Building agents more than you can count",
-      "company": null,
-      "created_at": "2020-10-01T17:54:05Z",
-      "total_stars": 45841
     },
     {
       "login": "manekinekko",
@@ -2009,20 +2009,6 @@
       "total_stars": 12169
     },
     {
-      "login": "etalab",
-      "name": "Etalab",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5313610?s=88&v=4",
-      "html_url": "https://github.com/etalab",
-      "followers": 463,
-      "following": 0,
-      "public_repos": 268,
-      "location": "France",
-      "bio": "\"Chief Data Officer\" de l'État, en charge de la politique publique de la donnée et d'accompagner les administrations dans leurs projet d'IA.",
-      "company": null,
-      "created_at": "2013-08-26T16:03:40Z",
-      "total_stars": 2022
-    },
-    {
       "login": "TheHive-Project",
       "name": "TheHive Project",
       "avatar_url": "https://avatars.githubusercontent.com/u/22081224?s=88&v=4",
@@ -2035,6 +2021,20 @@
       "company": null,
       "created_at": "2016-09-08T16:33:47Z",
       "total_stars": 7728
+    },
+    {
+      "login": "etalab",
+      "name": "Etalab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5313610?s=88&v=4",
+      "html_url": "https://github.com/etalab",
+      "followers": 463,
+      "following": 0,
+      "public_repos": 268,
+      "location": "France",
+      "bio": "\"Chief Data Officer\" de l'État, en charge de la politique publique de la donnée et d'accompagner les administrations dans leurs projet d'IA.",
+      "company": null,
+      "created_at": "2013-08-26T16:03:40Z",
+      "total_stars": 2022
     },
     {
       "login": "PHPMailer",
@@ -2545,14 +2545,14 @@
       "name": "Collectif Conception Numérique Responsable",
       "avatar_url": "https://avatars.githubusercontent.com/u/52161143?s=88&v=4",
       "html_url": "https://github.com/cnumr",
-      "followers": 285,
+      "followers": 286,
       "following": 0,
       "public_repos": 26,
       "location": "France",
       "bio": null,
       "company": null,
       "created_at": "2019-06-24T11:25:15Z",
-      "total_stars": 1017
+      "total_stars": 1019
     }
   ],
   "repos": [
@@ -2707,6 +2707,25 @@
       "fork": false
     },
     {
+      "full_name": "walidboulanouar/freefall",
+      "html_url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stargazers_count": 47413,
+      "forks_count": 7747,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm"
+      ],
+      "owner_login": "walidboulanouar",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/72222865?s=88&u=05fdc78dfc064de77ab5d435b409378ce9194113&v=4",
+      "owner_type": "User",
+      "fork": false
+    },
+    {
       "full_name": "LeCoupa/awesome-cheatsheets",
       "html_url": "https://github.com/LeCoupa/awesome-cheatsheets",
       "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know ",
@@ -2741,25 +2760,6 @@
       ],
       "owner_login": "GitSquared",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/24496417?s=88&u=161b0a8aa57c55e6bfff0c1ee6ac59aaeeb774f5&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
-      "full_name": "walidboulanouar/freefall",
-      "html_url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "stargazers_count": 44963,
-      "forks_count": 7417,
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "gemini",
-        "llm"
-      ],
-      "owner_login": "walidboulanouar",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/72222865?s=88&u=05fdc78dfc064de77ab5d435b409378ce9194113&v=4",
       "owner_type": "User",
       "fork": false
     },
