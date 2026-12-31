@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Germany",
   "slug": "germany",
-  "generated_at": "2026-12-30T12:54:07.508Z",
+  "generated_at": "2026-12-31T13:10:42.571Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -2946,25 +2946,6 @@
       "fork": false
     },
     {
-      "full_name": "hagezi/dns-blocklists",
-      "html_url": "https://github.com/hagezi/dns-blocklists",
-      "description": "DNS-Blocklists: For a better internet - keep the internet clean!",
-      "stargazers_count": 30271,
-      "forks_count": 914,
-      "language": "Text",
-      "topics": [
-        "dns",
-        "ads",
-        "blacklist",
-        "blocklist",
-        "coins"
-      ],
-      "owner_login": "hagezi",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/104343908?s=88&u=6f359ce3f632143073ab24b3bc26f5f7ed0f5256&v=4",
-      "owner_type": "User",
-      "fork": false
-    },
-    {
       "full_name": "composer/composer",
       "html_url": "https://github.com/composer/composer",
       "description": "Dependency Manager for PHP",
@@ -3460,6 +3441,25 @@
       "topics": [],
       "owner_login": "CompVis",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/30233788?s=88&v=4",
+      "owner_type": "Organization",
+      "fork": false
+    },
+    {
+      "full_name": "ory/kratos",
+      "html_url": "https://github.com/ory/kratos",
+      "description": "Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Fire",
+      "stargazers_count": 14071,
+      "forks_count": 1226,
+      "language": "Go",
+      "topics": [
+        "identity",
+        "identity-management",
+        "user-management",
+        "users",
+        "user"
+      ],
+      "owner_login": "ory",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/25334553?s=88&v=4",
       "owner_type": "Organization",
       "fork": false
     }

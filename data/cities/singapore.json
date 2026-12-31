@@ -2,7 +2,7 @@
   "kind": "city",
   "name": "Singapore",
   "slug": "singapore",
-  "generated_at": "2026-12-30T12:53:12.974Z",
+  "generated_at": "2026-12-31T13:09:47.875Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -12,7 +12,7 @@
     "user_followers": 367303,
     "org_followers": 100959,
     "user_stars": 1168226,
-    "org_stars": 1280175
+    "org_stars": 1281753
   },
   "queries": [
     {
@@ -1335,20 +1335,6 @@
       "total_stars": 11880
     },
     {
-      "login": "kossnocorp",
-      "name": "Sasha Koss",
-      "avatar_url": "https://avatars.githubusercontent.com/u/52201?s=88&u=b75a9168211d4d80afb556ec534f7dcc7a13006d&v=4",
-      "html_url": "https://github.com/kossnocorp",
-      "followers": 805,
-      "following": 131,
-      "public_repos": 118,
-      "location": "Singapore",
-      "bio": "I make rad things.",
-      "company": "@voidzero-dev × @cloudflare",
-      "created_at": "2009-02-05T23:22:09Z",
-      "total_stars": 3380
-    },
-    {
       "login": "zhouxinyu",
       "name": "yukon",
       "avatar_url": "https://avatars.githubusercontent.com/u/3961183?s=88&u=01582e87de4eed440b07b84786cf348e731cb2b1&v=4",
@@ -1361,6 +1347,20 @@
       "company": "@automq",
       "created_at": "2013-03-25T05:57:47Z",
       "total_stars": 1
+    },
+    {
+      "login": "kossnocorp",
+      "name": "Sasha Koss",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52201?s=88&u=b75a9168211d4d80afb556ec534f7dcc7a13006d&v=4",
+      "html_url": "https://github.com/kossnocorp",
+      "followers": 805,
+      "following": 131,
+      "public_repos": 118,
+      "location": "Singapore",
+      "bio": "I make rad things.",
+      "company": "@voidzero-dev × @cloudflare",
+      "created_at": "2009-02-05T23:22:09Z",
+      "total_stars": 3380
     },
     {
       "login": "stevenhalim",
@@ -2541,18 +2541,18 @@
       "total_stars": 88
     },
     {
-      "login": "graphdeeplearning",
-      "name": "Graph Deep Learning Lab",
-      "avatar_url": "https://avatars.githubusercontent.com/u/59861855?s=88&v=4",
-      "html_url": "https://github.com/graphdeeplearning",
+      "login": "defog-ai",
+      "name": "FactIQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/79135711?s=88&v=4",
+      "html_url": "https://github.com/defog-ai",
       "followers": 216,
       "following": 0,
-      "public_repos": 4,
+      "public_repos": 29,
       "location": "Singapore",
-      "bio": "We investigate fundamental techniques in Graph Deep Learning, a new framework that combines graph theory and deep neural networks.",
+      "bio": "Financial and Economics data for AI agents",
       "company": null,
-      "created_at": "2020-01-14T06:26:01Z",
-      "total_stars": 3711
+      "created_at": "2021-02-16T08:12:13Z",
+      "total_stars": 5289
     }
   ],
   "repos": [
