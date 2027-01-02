@@ -2,7 +2,7 @@
   "kind": "country",
   "name": "Germany",
   "slug": "germany",
-  "generated_at": "2027-01-01T13:47:54.215Z",
+  "generated_at": "2027-01-02T12:18:24.413Z",
   "counts": {
     "users": 100,
     "orgs": 80,
@@ -10,9 +10,9 @@
   },
   "totals": {
     "user_followers": 446027,
-    "org_followers": 124943,
+    "org_followers": 124944,
     "user_stars": 1685950,
-    "org_stars": 1842086
+    "org_stars": 1823931
   },
   "queries": [
     {
@@ -761,20 +761,6 @@
       "total_stars": 9177
     },
     {
-      "login": "normanmaurer",
-      "name": "Norman Maurer",
-      "avatar_url": "https://avatars.githubusercontent.com/u/439362?s=88&u=b3c450ca477263b3a6fdae6fccb7b6163120ca96&v=4",
-      "html_url": "https://github.com/normanmaurer",
-      "followers": 3253,
-      "following": 2,
-      "public_repos": 28,
-      "location": "Germany",
-      "bio": "Norman Maurer is currently employed by Apple as a Distinguished Engineer where he is part of Apple Cloud Services",
-      "company": "@Apple @netty @apache",
-      "created_at": "2010-10-14T13:33:48Z",
-      "total_stars": 2199
-    },
-    {
       "login": "yhilpisch",
       "name": "Dr. Yves Hilpisch",
       "avatar_url": "https://avatars.githubusercontent.com/u/4572544?s=88&u=a3db26c4cd559d333d5d628420d089e0563d3a43&v=4",
@@ -787,6 +773,20 @@
       "company": "The Python Quants | The AI Machine",
       "created_at": "2013-05-30T16:35:44Z",
       "total_stars": 8133
+    },
+    {
+      "login": "normanmaurer",
+      "name": "Norman Maurer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/439362?s=88&u=b3c450ca477263b3a6fdae6fccb7b6163120ca96&v=4",
+      "html_url": "https://github.com/normanmaurer",
+      "followers": 3253,
+      "following": 2,
+      "public_repos": 28,
+      "location": "Germany",
+      "bio": "Norman Maurer is currently employed by Apple as a Distinguished Engineer where he is part of Apple Cloud Services",
+      "company": "@Apple @netty @apache",
+      "created_at": "2010-10-14T13:33:48Z",
+      "total_stars": 2199
     },
     {
       "login": "armancodv",
@@ -1967,20 +1967,6 @@
       "total_stars": 9164
     },
     {
-      "login": "tutao",
-      "name": "Tutao GmbH",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6120691?s=88&v=4",
-      "html_url": "https://github.com/tutao",
-      "followers": 878,
-      "following": 0,
-      "public_repos": 7,
-      "location": "Germany",
-      "bio": "Developers of Tuta - Hiring",
-      "company": null,
-      "created_at": "2013-12-06T07:12:17Z",
-      "total_stars": 8357
-    },
-    {
       "login": "opf",
       "name": "OpenProject",
       "avatar_url": "https://avatars.githubusercontent.com/u/1756674?s=88&v=4",
@@ -1993,6 +1979,20 @@
       "company": null,
       "created_at": "2012-05-20T12:56:12Z",
       "total_stars": 19536
+    },
+    {
+      "login": "tutao",
+      "name": "Tutao GmbH",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6120691?s=88&v=4",
+      "html_url": "https://github.com/tutao",
+      "followers": 878,
+      "following": 0,
+      "public_repos": 7,
+      "location": "Germany",
+      "bio": "Developers of Tuta - Hiring",
+      "company": null,
+      "created_at": "2013-12-06T07:12:17Z",
+      "total_stars": 8357
     },
     {
       "login": "hetznercloud",
@@ -2541,18 +2541,18 @@
       "total_stars": 8913
     },
     {
-      "login": "gitbutlerapp",
-      "name": "GitButler",
-      "avatar_url": "https://avatars.githubusercontent.com/u/123460877?s=88&v=4",
-      "html_url": "https://github.com/gitbutlerapp",
-      "followers": 490,
+      "login": "GIScience",
+      "name": "GIScience Research Group and HeiGIT",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4661504?s=88&v=4",
+      "html_url": "https://github.com/GIScience",
+      "followers": 491,
       "following": 0,
-      "public_repos": 22,
-      "location": "Germany",
-      "bio": "Version Control for your Coding Agents",
+      "public_repos": 148,
+      "location": "Heidelberg, Germany",
+      "bio": "🌍 HeiGIT and GIScience at Heidelberg University are engaged in research and opensource development at the interface between geography and computational science",
       "company": null,
-      "created_at": "2023-01-24T10:14:38Z",
-      "total_stars": 22927
+      "created_at": "2013-06-10T13:45:12Z",
+      "total_stars": 4772
     }
   ],
   "repos": [
@@ -3149,23 +3149,6 @@
       "fork": false
     },
     {
-      "full_name": "gitbutlerapp/gitbutler",
-      "html_url": "https://github.com/gitbutlerapp/gitbutler",
-      "description": "The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte",
-      "stargazers_count": 22173,
-      "forks_count": 1074,
-      "language": "Rust",
-      "topics": [
-        "git",
-        "github",
-        "tauri"
-      ],
-      "owner_login": "gitbutlerapp",
-      "owner_avatar_url": "https://avatars.githubusercontent.com/u/123460877?s=88&v=4",
-      "owner_type": "Organization",
-      "fork": false
-    },
-    {
       "full_name": "lewagon/dotfiles",
       "html_url": "https://github.com/lewagon/dotfiles",
       "description": "Default configuration for Le Wagon's students",
@@ -3460,6 +3443,25 @@
       "topics": [],
       "owner_login": "CompVis",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/30233788?s=88&v=4",
+      "owner_type": "Organization",
+      "fork": false
+    },
+    {
+      "full_name": "ory/kratos",
+      "html_url": "https://github.com/ory/kratos",
+      "description": "Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Fire",
+      "stargazers_count": 14071,
+      "forks_count": 1225,
+      "language": "Go",
+      "topics": [
+        "identity",
+        "identity-management",
+        "user-management",
+        "users",
+        "user"
+      ],
+      "owner_login": "ory",
+      "owner_avatar_url": "https://avatars.githubusercontent.com/u/25334553?s=88&v=4",
       "owner_type": "Organization",
       "fork": false
     }
